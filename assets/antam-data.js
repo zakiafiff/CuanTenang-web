@@ -31,4 +31,5 @@ window.ANTAM_DATA = [
   { "tanggal": "2026-11-28", "jual": 2552000, "buyback": 2218000 },
   { "tanggal": "2026-11-29", "jual": 2552000, "buyback": 2208000 },
   { "tanggal": "2026-11-30", "jual": 2557000, "buyback": 2225000 },
+  { "tanggal": "2026-12-01", "jual": 2535000, "buyback": 2208000 },
 ];
