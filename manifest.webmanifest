@@ -1,0 +1,18 @@
+{
+  "name": "CuanTenang - Atur gaji tanpa ribet",
+  "short_name": "CuanTenang",
+  "description": "Template keuangan, kalkulator pembagian gaji, dan pantauan pasar untuk masyarakat Indonesia.",
+  "lang": "id",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#000000",
+  "theme_color": "#ffffff",
+  "categories": ["finance", "education"],
+  "icons": [
+    { "src": "assets/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "assets/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

@@ -1,0 +1,67 @@
+name: Tayangkan Situs
+
+# Menayangkan web ke GitHub Pages.
+# Jalan otomatis: (1) setiap kamu mengunggah perubahan, (2) setiap jam supaya berita
+# selalu baru, dan (3) dipanggil workflow harga Antam setelah data baru tersimpan.
+# Berita TIDAK disimpan ke repository: diambil saat penayangan, jadi riwayat commit
+# tidak ramai.
+on:
+  push:
+    branches: ["main"]
+  schedule:
+    # tiap jam, menit ke-7 (waktu UTC). Mau lebih jarang? Ganti "*" jadi "*/3" (tiap 3 jam).
+    - cron: "7 * * * *"
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v5
+
+      - name: Setup Pages
+        id: pages
+        uses: actions/configure-pages@v5
+
+      # cadangan: ambil berita yang sedang tayang, supaya kalau semua sumber berita
+      # sedang gangguan, halaman tidak jadi kosong
+      - name: Ambil salinan berita yang sedang tayang
+        continue-on-error: true
+        run: |
+          curl -fsSL --max-time 30 "${{ steps.pages.outputs.base_url }}/assets/news-data.js" -o /tmp/news-prev.js
+          cp /tmp/news-prev.js assets/news-data.js
+
+      - name: Ambil berita terbaru
+        continue-on-error: true
+        run: python3 scripts/update_news.py
+
+      - name: Siapkan folder yang ditayangkan
+        run: |
+          mkdir _site
+          rsync -a \
+            --exclude='/.git' --exclude='/.github' --exclude='/_site' \
+            --exclude='/scripts' --exclude='/data' --exclude='/.vscode' \
+            --exclude='/BACA-DULU.txt' --exclude='/README.md' --exclude='/PANDUAN.txt' \
+            ./ _site/
+
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+      - name: Deploy ke GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
