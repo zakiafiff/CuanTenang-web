@@ -1,305 +1,305 @@
 /* Dibuat otomatis oleh scripts/update_news.py. Jangan diedit manual. */
 window.NEWS_DATA = {
- "updated": "2026-12-26T01:34:15Z",
+ "updated": "2026-12-27T08:20:15Z",
  "items": [
   {
-   "title": "Resmi! Harga BBM di SPBU Pertamina-Shell-BP, Berlaku 26 Desember 2026",
-   "link": "https://www.cnbcindonesia.com/news/20261226064218-4-797274/resmi-harga-bbm-di-spbu-pertamina-shell-bp-berlaku-26-desember-2026",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-26T00:45:06Z",
-   "image": ""
-  },
-  {
-   "title": "Shuttle Bus Gratis Konser BTS Jakarta, Cek Lokasi dan Jam Operasionalnya",
-   "link": "https://www.cnbcindonesia.com/news/20261226063541-4-797273/shuttle-bus-gratis-konser-bts-jakarta-cek-lokasi-jam-operasionalnya",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-26T00:30:01Z",
-   "image": ""
-  },
-  {
-   "title": "Kilas Balik Perry Mundur dari BI, Destry Kini Pegang Kendali",
-   "link": "https://www.cnbcindonesia.com/market/20261226070230-17-797277/kilas-balik-perry-mundur-dari-bi-destry-kini-pegang-kendali",
+   "title": "Video: Alasan MI Minta BEI Kaji Ulang Kebijakan Haircut 100% Saham HSC",
+   "link": "https://www.cnbcindonesia.com/market/20261218112358-19-795364/video-alasan-mi-minta-bei-kaji-ulang-kebijakan-haircut-100-saham-hsc",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-26T00:05:59Z",
+   "published": "2026-12-27T08:00:03Z",
    "image": ""
   },
   {
-   "title": "Cerita Sedih Rupiah 2026: Ramai Orang RI Kini Nabung Dolar di Bank",
-   "link": "https://www.cnbcindonesia.com/market/20261225225047-17-797260/cerita-sedih-rupiah-2026-ramai-orang-ri-kini-nabung-dolar-di-bank",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-26T00:00:48Z",
-   "image": ""
-  },
-  {
-   "title": "AS Mendadak Dilanda Covid-19 dan RSV Selama Libur Nataru, Ada Apa?",
-   "link": "https://www.cnbcindonesia.com/news/20261226061546-4-797271/as-mendadak-dilanda-covid-19-rsv-selama-libur-nataru-ada-apa",
+   "title": "Dukung Swasembada Energi, PLN Operasikan Transmisi Palu 3-Tambu",
+   "link": "https://www.cnbcindonesia.com/news/20261227141506-4-797494/dukung-swasembada-energi-pln-operasikan-transmisi-palu-3-tambu",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-25T23:45:01Z",
+   "published": "2026-12-27T07:30:00Z",
    "image": ""
   },
   {
-   "title": "Wabah Campak Tiba-Tiba Merebak, 73 Orang Sampai Dikarantina",
-   "link": "https://www.cnbcindonesia.com/news/20261226060356-4-797270/wabah-campak-tiba-tiba-merebak-73-orang-sampai-dikarantina",
+   "title": "PLN Percepat Penyelesaian Proyek Gas Insulated Switchgear",
+   "link": "https://www.cnbcindonesia.com/news/20261227140758-4-797493/pln-percepat-penyelesaian-proyek-gas-insulated-switchgear",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-25T23:30:01Z",
+   "published": "2026-12-27T07:14:00Z",
    "image": ""
   },
   {
-   "title": "Darurat! 5 Negara Imbau Warganya Punya Uang Cash dan Simpan Makanan",
-   "link": "https://www.cnbcindonesia.com/news/20261226053908-4-797268/darurat-5-negara-imbau-warganya-punya-uang-cash-simpan-makanan",
+   "title": "Video: BI Sebut Pertumbuhan Ekonomi Jabar 2027 Bisa 6%, Ini Syaratnya",
+   "link": "https://www.cnbcindonesia.com/news/20261218122723-8-795378/video-bi-sebut-pertumbuhan-ekonomi-jabar-2027-bisa-6-ini-syaratnya",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-25T23:15:02Z",
+   "published": "2026-12-27T07:00:04Z",
    "image": ""
   },
   {
-   "title": "Rumah Eks Wamen Digerebek, Rp 368 M Disembunyikan di Botol Air Mineral",
-   "link": "https://www.cnbcindonesia.com/news/20261224210318-4-797117/rumah-eks-wamen-digerebek-rp-368-m-disembunyikan-di-botol-air-mineral",
+   "title": "Prabowo Blak-blakan Sebut Pemimpin Dunia Khawatir Perang Dunia III",
+   "link": "https://www.cnbcindonesia.com/news/20261226050827-4-797265/prabowo-blak-blakan-sebut-pemimpin-dunia-khawatir-perang-dunia-iii",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-25T15:00:00Z",
+   "published": "2026-12-27T07:00:00Z",
    "image": ""
   },
   {
-   "title": "Sampai Malam Natal, 9 Juta Warga Bepergian Naik Angkutan Umum",
-   "link": "https://www.cnbcindonesia.com/news/20261225210641-4-797257/sampai-malam-natal-9-juta-warga-bepergian-naik-angkutan-umum",
+   "title": "718 Orang Berhasil Dievakuasi dari Insiden KMP Tribuana 1",
+   "link": "https://www.cnbcindonesia.com/news/20261227114048-4-797487/718-orang-berhasil-dievakuasi-dari-insiden-kmp-tribuana-1",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-25T14:35:00Z",
+   "published": "2026-12-27T06:45:48Z",
    "image": ""
   },
   {
-   "title": "Kantor, Rumah ASN, dan Toko Terbakar di Yalimo Akan Dibangun Kembali",
-   "link": "https://www.cnbcindonesia.com/news/20261225184334-4-797229/kantor-rumah-asn-dan-toko-terbakar-di-yalimo-akan-dibangun-kembali",
+   "title": "Waspada Modus Penipuan QRIS, Uang di Rekening Bisa Ludes!",
+   "link": "https://www.cnbcindonesia.com/market/20261227113016-17-797485/waspada-modus-penipuan-qris-uang-di-rekening-bisa-ludes",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-27T06:30:16Z",
+   "image": ""
+  },
+  {
+   "title": "Natal di Kongo Berubah Duka, 115 Orang Tewas Diterjang Banjir",
+   "link": "https://www.cnbcindonesia.com/news/20261226174644-7-797384/natal-di-kongo-berubah-duka-115-orang-tewas-diterjang-banjir",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-25T14:20:00Z",
+   "published": "2026-12-27T06:15:43Z",
    "image": ""
   },
   {
-   "title": "Gempar Listyo Sigit Cs Lakukan Penyadapan dan Makar Terhadap Prabowo",
-   "link": "https://www.cnbcindonesia.com/news/20261224210611-4-797119/gempar-listyo-sigit-cs-lakukan-penyadapan-dan-makar-terhadap-prabowo",
+   "title": "Video: 2027, Pemerintah Perkuat Program Unggulan MBG - Kopdes",
+   "link": "https://www.cnbcindonesia.com/news/20261217160052-8-795149/video-2027-pemerintah-perkuat-program-unggulan-mbg--kopdes",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-25T14:00:00Z",
+   "published": "2026-12-27T06:00:28Z",
    "image": ""
   },
   {
-   "title": "Penjualan Toyota Anjlok 7,8%, Tergilas Pasar Mobil EV China",
-   "link": "https://www.cnbcindonesia.com/market/20261225161422-17-797219/penjualan-toyota-anjlok-78-tergilas-pasar-mobil-ev-china",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-25T13:40:08Z",
-   "image": ""
-  },
-  {
-   "title": "DJP Umumkan e-Faktur Web Tak Bisa Diakses 26 Desember, Ini Jadwalnya",
-   "link": "https://www.cnbcindonesia.com/news/20261225163512-4-797221/djp-umumkan-e-faktur-web-tak-bisa-diakses-26-desember-ini-jadwalnya",
+   "title": "\"Neraka\" di Perbatasan, 2 Negara Muslim Asia Terjebak Perang Berdarah",
+   "link": "https://www.cnbcindonesia.com/news/20261227114003-4-797486/neraka-di-perbatasan-2-negara-muslim-asia-terjebak-perang-berdarah",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-25T13:30:12Z",
+   "published": "2026-12-27T06:00:00Z",
    "image": ""
   },
   {
-   "title": "Momen Warga Gaza Berdoa di Gereja, Hadiri Misa Malam Natal 2026",
-   "link": "https://www.cnbcindonesia.com/news/20261225191820-7-797231/momen-warga-gaza-berdoa-di-gereja-hadiri-misa-malam-natal-2026",
+   "title": "Badai Mengamuk, Listrik Padam, Langit dan Darat Lumpuh Total",
+   "link": "https://www.cnbcindonesia.com/news/20261227101145-4-797480/badai-mengamuk-listrik-padam-langit-dan-darat-lumpuh-total",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-25T13:15:00Z",
+   "published": "2026-12-27T05:40:52Z",
    "image": ""
   },
   {
-   "title": "BMKG Ramal 2027 Lebih Basah, 47% Wilayah RI Diguyur Hujan",
-   "link": "https://www.cnbcindonesia.com/news/20261225155655-4-797218/bmkg-ramal-2027-lebih-basah-47-wilayah-ri-diguyur-hujan",
+   "title": "KMP Tribuana I Kandas, ASDP Pastikan Penyeberangan Tetap Lancar",
+   "link": "https://www.cnbcindonesia.com/news/20261227103901-4-797482/kmp-tribuana-i-kandas-asdp-pastikan-penyeberangan-tetap-lancar",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-25T13:10:22Z",
+   "published": "2026-12-27T05:30:05Z",
    "image": ""
   },
   {
-   "title": "Prabowo Resmikan Proyek Kilang BBM Terbesar RI, Bisa Tekan Impor Solar",
-   "link": "https://www.cnbcindonesia.com/news/20261225050340-4-797124/prabowo-resmikan-proyek-kilang-bbm-terbesar-ri-bisa-tekan-impor-solar",
+   "title": "Video: Arah IHSG dan Rupiah 2027 Jika RI \"Selamat\" Dari Penilaian MSCI",
+   "link": "https://www.cnbcindonesia.com/market/20261216160135-19-794839/video-arah-ihsg-rupiah-2027-jika-ri-selamat-dari-penilaian-msci",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-27T05:00:01Z",
+   "image": ""
+  },
+  {
+   "title": "UU Pelindungan Ketenagakerjaan Terbit, Aturan Pesangon-PHK Berubah",
+   "link": "https://www.cnbcindonesia.com/news/20261226174351-4-797383/uu-pelindungan-ketenagakerjaan-terbit-aturan-pesangon-phk-berubah",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-25T13:00:00Z",
+   "published": "2026-12-27T05:00:00Z",
    "image": ""
   },
   {
-   "title": "Petik Timbang Bayar, Pemupukan Membuahkan Petikan Manis buah Melon",
-   "link": "https://www.cnbcindonesia.com/news/20261225151815-7-797205/petik-timbang-bayar-pemupukan-membuahkan-petikan-manis-buah-melon",
+   "title": "Kapal Kandas di Bakauheni, Seluruh Penumpang Berhasil Diselamatkan",
+   "link": "https://www.cnbcindonesia.com/news/20261227100750-7-797472/kapal-kandas-di-bakauheni-seluruh-penumpang-berhasil-diselamatkan",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-25T12:30:05Z",
+   "published": "2026-12-27T04:45:26Z",
    "image": ""
   },
   {
-   "title": "Video: Jurus Pemkot Bogor Gali Potensi Bisnis UMKM dan Pariwisata",
-   "link": "https://www.cnbcindonesia.com/news/20261209160748-8-792471/video-jurus-pemkot-bogor-gali-potensi-bisnis-umkm-pariwisata",
+   "title": "Utang Pinjol Otomatis Hangus Setelah 90 Hari? Cek Dulu Faktanya!",
+   "link": "https://www.cnbcindonesia.com/market/20261227094518-17-797470/utang-pinjol-otomatis-hangus-setelah-90-hari-cek-dulu-faktanya",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-27T04:30:18Z",
+   "image": ""
+  },
+  {
+   "title": "RI Tahan Harga BBM Subsidi di Saat Harga Minyak Dunia Melejit!",
+   "link": "https://www.cnbcindonesia.com/news/20261226123214-4-797305/ri-tahan-harga-bbm-subsidi-di-saat-harga-minyak-dunia-melejit",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-25T12:01:11Z",
+   "published": "2026-12-27T04:00:03Z",
    "image": ""
   },
   {
-   "title": "BI Siapkan Kemudahan Beli Valas Buat Eksportir, Berlaku Februari 2027",
-   "link": "https://www.cnbcindonesia.com/market/20261225145149-17-797197/bi-siapkan-kemudahan-beli-valas-buat-eksportir-berlaku-februari-2027",
+   "title": "Gempa M5,4 Hantam Kepulauan Talaud, Guncangan Terasa di Miangas",
+   "link": "https://www.cnbcindonesia.com/news/20261227103220-4-797481/gempa-m54-hantam-kepulauan-talaud-guncangan-terasa-di-miangas",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-27T03:55:20Z",
+   "image": ""
+  },
+  {
+   "title": "Prabowo Kumpulkan Akademisi Ekonomi di Hambalang, Ini yang Dibahas",
+   "link": "https://www.cnbcindonesia.com/news/20261227090938-4-797468/prabowo-kumpulkan-akademisi-ekonomi-di-hambalang-ini-yang-dibahas",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-27T03:45:38Z",
+   "image": ""
+  },
+  {
+   "title": "MSCI Bikin Geger! Bursa RI Terancam Turun ke Standalone Market",
+   "link": "https://www.cnbcindonesia.com/market/20261226163113-17-797353/msci-bikin-geger-bursa-ri-terancam-turun-ke-standalone-market",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-25T11:10:49Z",
+   "published": "2026-12-27T02:00:15Z",
    "image": ""
   },
   {
-   "title": "Video: Efek Rupiah di Atas Rp 18.000/USD ke Daya Tarik Investasi RI",
-   "link": "https://www.cnbcindonesia.com/market/20261215111121-19-794273/video-efek-rupiah-di-atas-rp-18000-usd-ke-daya-tarik-investasi-ri",
+   "title": "Bank-Bank Batasi Transaksi di Libur Nataru, Ternyata Ini Alasannya",
+   "link": "https://www.cnbcindonesia.com/market/20261227070402-17-797456/bank-bank-batasi-transaksi-di-libur-nataru-ternyata-ini-alasannya",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-25T11:00:04Z",
+   "published": "2026-12-27T01:15:02Z",
    "image": ""
   },
   {
-   "title": "Ciri-Ciri Orang Kelas Menengah, Jumlahnya Makin Berkurang",
-   "link": "https://www.cnbcindonesia.com/market/20261225134635-17-797190/ciri-ciri-orang-kelas-menengah-jumlahnya-makin-berkurang",
+   "title": "Kapan Bank Buka Usai Libur Natal? Cek Jadwal BNI-BRI-BSI",
+   "link": "https://www.cnbcindonesia.com/market/20261226221815-17-797429/kapan-bank-buka-usai-libur-natal-cek-jadwal-bni-bri-bsi",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-25T10:10:14Z",
+   "published": "2026-12-26T23:15:17Z",
    "image": ""
   },
   {
-   "title": "IHSG Sempat Terbang Diatas 9.000 Lalu Terhempas ke 5.000, Ini Kisahnya",
-   "link": "https://www.cnbcindonesia.com/market/20261225070908-17-797135/ihsg-sempat-terbang-diatas-9000-lalu-terhempas-ke-5000-ini-kisahnya",
+   "title": "Serangan Siber AI ke Bank Merajalela, Warga Ramai-Ramai Tarik Tunai",
+   "link": "https://www.cnbcindonesia.com/market/20261226181409-17-797392/serangan-siber-ai-ke-bank-merajalela-warga-ramai-ramai-tarik-tunai",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-25T09:00:21Z",
+   "published": "2026-12-26T11:52:00Z",
    "image": ""
   },
   {
-   "title": "Video:Tantangan Pemerintah Capai Target Pertumbuhan Ekonomi 6% di 2027",
-   "link": "https://www.cnbcindonesia.com/market/20261215111119-19-794271/videotantangan-pemerintah-capai-target-pertumbuhan-ekonomi-6-di-2027",
+   "title": "Maskapai RI Ini Jajal Pakai Avtur Campur Minyak Jelantah, Ini Hasilnya",
+   "link": "https://www.cnbcindonesia.com/market/20261226135043-17-797320/maskapai-ri-ini-jajal-pakai-avtur-campur-minyak-jelantah-ini-hasilnya",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-25T08:00:33Z",
+   "published": "2026-12-26T11:30:00Z",
    "image": ""
   },
   {
-   "title": "Harta Pengusaha Sawit Ciliandra Fangiono Melonjak 21%, Tembus Rp68 T",
-   "link": "https://www.cnbcindonesia.com/market/20261225123513-17-797179/harta-pengusaha-sawit-ciliandra-fangiono-melonjak-21-tembus-rp68-t",
+   "title": "Peristiwa Besar Pasar Modal 2026, 5 Petinggi BEI-OJK Mundur Serentak",
+   "link": "https://www.cnbcindonesia.com/market/20261226010118-17-797262/peristiwa-besar-pasar-modal-2026-5-petinggi-bei-ojk-mundur-serentak",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-25T07:10:14Z",
+   "published": "2026-12-26T09:00:01Z",
    "image": ""
   },
   {
-   "title": "Dikuasai Pengusaha Tambang, Ini Daftar 10 Orang Terkaya Indonesia",
-   "link": "https://www.cnbcindonesia.com/market/20261225102103-17-797159/dikuasai-pengusaha-tambang-ini-daftar-10-orang-terkaya-indonesia",
+   "title": "2 Bank di RI Resmi Tutup Jelang Akhir Tahun, Ini Namanya",
+   "link": "https://www.cnbcindonesia.com/market/20261226114840-17-797299/2-bank-di-ri-resmi-tutup-jelang-akhir-tahun-ini-namanya",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-25T05:40:03Z",
+   "published": "2026-12-26T07:30:02Z",
    "image": ""
   },
   {
-   "title": "Harta Kekayaan 8 Presiden RI: Ini Dia yang Paling Tajir",
-   "link": "https://www.cnbcindonesia.com/market/20261225070632-17-797134/harta-kekayaan-8-presiden-ri-ini-dia-yang-paling-tajir",
+   "title": "Strategi Sekuritas Saat Bisnis Brokerage Sepi di Tengah Sentimen MSCI",
+   "link": "https://www.cnbcindonesia.com/market/20261216160121-19-794832/strategi-sekuritas-saat-bisnis-brokerage-sepi-di-tengah-sentimen-msci",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-25T04:15:00Z",
+   "published": "2026-12-26T07:05:00Z",
    "image": ""
   },
   {
-   "title": "Akhir 2026 Jadi Liburan Termahal Dunia, Ini Tips Hemat Hotel-Pesawat",
-   "link": "https://www.cnbcindonesia.com/market/20261225061816-17-797130/akhir-2026-jadi-liburan-termahal-dunia-ini-tips-hemat-hotel-pesawat",
+   "title": "Video: Jurus Ekspansi Industri Sarden Kaleng - Majukan Nelayan Lokal",
+   "link": "https://www.cnbcindonesia.com/market/20261216121952-19-794700/video-jurus-ekspansi-industri-sarden-kaleng--majukan-nelayan-lokal",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-25T02:30:00Z",
+   "published": "2026-12-26T06:00:01Z",
    "image": ""
   },
   {
-   "title": "Ada 20 Bank Tutup Sepanjang 2026, Tata Kelola Jadi Biang Keladi",
-   "link": "https://www.cnbcindonesia.com/market/20261224200525-17-797098/ada-20-bank-tutup-sepanjang-2026-tata-kelola-jadi-biang-keladi",
+   "title": "Kisah Mendiang Warren Buffett Senang Bagi Kado Natal-THR Rp167 Juta",
+   "link": "https://www.cnbcindonesia.com/market/20261226095725-17-797292/kisah-mendiang-warren-buffett-senang-bagi-kado-natal-thr-rp167-juta",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-25T02:00:26Z",
+   "published": "2026-12-26T05:15:05Z",
    "image": ""
   },
   {
-   "title": "Semen Indonesia Merger 12 Anak Perusahaan",
-   "link": "https://www.cnbcindonesia.com/market/20261225041618-17-797120/semen-indonesia-merger-12-anak-perusahaan",
+   "title": "Orang India Ini Sulap Rp975.000 Jadi Rp94 Triliun, Ini Kisahnya",
+   "link": "https://www.cnbcindonesia.com/market/20261226082542-17-797285/orang-india-ini-sulap-rp975000-jadi-rp94-triliun-ini-kisahnya",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-24T23:05:00Z",
-   "image": ""
-  },
-  {
-   "title": "10 Hal yang Bikin Orang Miskin Susah Kaya Menurut Warren Buffett",
-   "link": "https://www.cnbcindonesia.com/market/20261224181707-17-797066/10-hal-yang-bikin-orang-miskin-susah-kaya-menurut-warren-buffett",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-24T14:10:00Z",
+   "published": "2026-12-26T03:45:03Z",
    "image": ""
   }
  ]
