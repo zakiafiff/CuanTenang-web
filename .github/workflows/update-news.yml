@@ -1,0 +1,58 @@
+name: Update Berita Otomatis
+
+on:
+  # Jalan otomatis setiap 6 jam
+  schedule:
+    - cron: '0 */6 * * *'  # Setiap 6 jam (00:00, 06:00, 12:00, 18:00 UTC)
+  
+  # Bisa juga dijalankan manual dari GitHub Actions tab
+  workflow_dispatch:
+  
+  # Jalan saat ada push ke main (opsional, bisa dihapus kalau ga mau)
+  push:
+    branches: [ main, master ]
+    paths:
+      - 'scripts/update_news.py'
+
+jobs:
+  update-news:
+    runs-on: ubuntu-latest
+    
+    permissions:
+      contents: write  # Izin untuk commit dan push
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      
+      - name: Jalankan script update berita
+        run: python scripts/update_news.py
+        env:
+          GITHUB_REPOSITORY: ${{ github.repository }}
+      
+      - name: Check apakah ada perubahan
+        id: check_changes
+        run: |
+          if [ -n "$(git status --porcelain)" ]; then
+            echo "has_changes=true" >> $GITHUB_OUTPUT
+            echo "✅ Ada berita baru yang perlu di-commit"
+          else
+            echo "has_changes=false" >> $GITHUB_OUTPUT
+            echo "ℹ️  Tidak ada perubahan, skip commit"
+          fi
+      
+      - name: Commit dan push perubahan
+        if: steps.check_changes.outputs.has_changes == 'true'
+        run: |
+          git config --local user.email "github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add assets/news-data.js
+          git commit -m "🤖 Update berita otomatis - $(date +'%Y-%m-%d %H:%M:%S UTC')"
+          git push
