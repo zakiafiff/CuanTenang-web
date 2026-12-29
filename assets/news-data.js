@@ -1,469 +1,306 @@
 /* Dibuat otomatis oleh scripts/update_news.py. Jangan diedit manual. */
 window.NEWS_DATA = {
- "updated": "2026-12-29T06:51:25Z",
+ "updated": "2026-12-29T11:52:15Z",
  "items": [
   {
-   "title": "60% Cuan Tambang Buat Negara, Pengusaha Ramai-Ramai Teriak",
-   "link": "https://www.cnbcindonesia.com/news/20261229130927-4-798069/60-cuan-tambang-buat-negara-pengusaha-ramai-ramai-teriak",
+   "title": "Dolar AS Awal Tahun Rp16.000-an Kini Rp18.400, Ini Penyebab Utamanya!",
+   "link": "https://www.cnbcindonesia.com/market/20261229163216-17-798169/dolar-as-awal-tahun-rp16000-an-kini-rp18400-ini-penyebab-utamanya",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-29T11:50:30Z",
+   "image": "https://awsimages.detik.net.id/visual/2023/05/30/ilustrasi-editorial-rupiah-melemah-1_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Kasus LPG Subsidi Dioplos ke Tabung 50 Kg Bikin Negara Rugi Rp95 Juta",
+   "link": "https://www.cnbcindonesia.com/news/20261229180443-4-798211/kasus-lpg-subsidi-dioplos-ke-tabung-50-kg-bikin-negara-rugi-rp95-juta",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-29T06:45:02Z",
-   "image": ""
+   "published": "2026-12-29T11:45:00Z",
+   "image": "https://akcdn.detik.net.id/visual/2026/12/29/barang-bukti-ditampilkan-saat-konferensi-pers-penegakan-hukum-terkait-penyalahgunaan-bahan-bakar-minyak-bbm-dan-liquid-protell-1798534361661_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "Garuda Indonesia cek layanan di Bali, siapkan 2,2 juta kursi di Nataru",
-   "link": "https://www.antaranews.com/berita/5941049/garuda-indonesia-cek-layanan-di-bali-siapkan-22-juta-kursi-di-nataru",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini",
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T06:42:34Z",
-   "image": ""
-  },
-  {
-   "title": "Korupsi Dinkes Kaltim: Kejagung Panggil Gubernur Rudy Mas'ud Hari Ini",
-   "link": "https://www.cnbcindonesia.com/news/20261229133216-4-798100/korupsi-dinkes-kaltim-kejagung-panggil-gubernur-rudy-masud-hari-ini",
+   "title": "Video: Pemerintah Siapkan Subsidi KPR Kelas Menengah - AS Serang Kuba",
+   "link": "https://www.cnbcindonesia.com/news/20261229170928-8-798192/video-pemerintah-siapkan-subsidi-kpr-kelas-menengah--as-serang-kuba",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-29T06:42:05Z",
-   "image": ""
+   "published": "2026-12-29T11:40:49Z",
+   "image": "https://akcdn.detik.net.id/visual/2026/12/29/pemerintah-siapkan-subsidi-kpr-kelas-menengah-as-serang-kuba-1798542321883_169.png?w=1200&q=90"
   },
   {
-   "title": "Aturan Baru OJK, Bank Bisa Jual Produk Terstruktur Saham-Komoditas",
-   "link": "https://www.cnbcindonesia.com/market/20261229132642-17-798098/aturan-baru-ojk-bank-bisa-jual-produk-terstruktur-saham-komoditas",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T06:40:34Z",
-   "image": ""
-  },
-  {
-   "title": "Video: Konser BTS Berpotensi Putar Ekonomi Hingga Rp 2,8 T",
-   "link": "https://www.cnbcindonesia.com/news/20261229112007-8-798025/video-konser-bts-berpotensi-putar-ekonomi-hingga-rp-28-t",
+   "title": "Dunia Ramai-Ramai Mengecam Tindakan Trump",
+   "link": "https://www.cnbcindonesia.com/news/20261229173720-8-798202/dunia-ramai-ramai-mengecam-tindakan-trump",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-29T06:40:15Z",
-   "image": ""
+   "published": "2026-12-29T11:40:20Z",
+   "image": "https://akcdn.detik.net.id/visual/2026/12/29/dunia-ramai-ramai-mengecam-tindakan-trump-1798540283926_169.png?w=1200&q=90"
   },
   {
-   "title": "Gubernur Banten nilai kehadiran MPP tingkatkan kepuasan masyarakat",
-   "link": "https://www.antaranews.com/berita/5941046/gubernur-banten-nilai-kehadiran-mpp-tingkatkan-kepuasan-masyarakat",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-29T06:35:45Z",
-   "image": ""
-  },
-  {
-   "title": "Menjaga hutan di kaki Gunung Lowo-lowu",
-   "link": "https://www.antaranews.com/berita/5941043/menjaga-hutan-di-kaki-gunung-lowo-lowu",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-29T06:35:17Z",
-   "image": ""
-  },
-  {
-   "title": "Persiapan MBG tahun 2027, BGN tutup permanen SPPG tanpa SLHS",
-   "link": "https://www.antaranews.com/berita/5941040/persiapan-mbg-tahun-2027-bgn-tutup-permanen-sppg-tanpa-slhs",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-29T06:33:44Z",
-   "image": ""
-  },
-  {
-   "title": "Langit Kuba Ditutup AS, Maskapai Ramai-Ramai Batalkan Penerbangan",
-   "link": "https://www.cnbcindonesia.com/news/20261229132825-4-798095/langit-kuba-ditutup-as-maskapai-ramai-ramai-batalkan-penerbangan",
+   "title": "899 Orang Tersangka Penyalahgunaan BBM-LPG Subsidi, Negara Rugi Rp18 M",
+   "link": "https://www.cnbcindonesia.com/news/20261229170214-4-798190/899-orang-tersangka-penyalahgunaan-bbm-lpg-subsidi-negara-rugi-rp18-m",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-29T06:32:07Z",
-   "image": ""
+   "published": "2026-12-29T11:40:02Z",
+   "image": "https://akcdn.detik.net.id/visual/2026/12/29/sejumlah-tersangka-ditampilkan-saat-konferensi-pers-penegakan-hukum-terkait-penyalahgunaan-bahan-bakar-minyak-bbm-dan-liquid-p-1798534569951_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "Video:Regulasi Diperkuat, Bisnis Aset Digital dan Kripto Perangi APU-PPT",
-   "link": "https://www.cnbcindonesia.com/market/20261229125736-19-798056/videoregulasi-diperkuat-bisnis-aset-digital-kripto-perangi-apu-ppt",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T06:30:14Z",
-   "image": ""
-  },
-  {
-   "title": "Penyakit paling banyak sedot klaim BPJS Kesehatan",
-   "link": "https://www.antaranews.com/infografik/5941019/penyakit-paling-banyak-sedot-klaim-bpjs-kesehatan",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-29T06:30:00Z",
-   "image": ""
-  },
-  {
-   "title": "Rafa Nadal Academy gelar tiga turnamen padel internasional pada 2027",
-   "link": "https://www.antaranews.com/berita/5941037/rafa-nadal-academy-gelar-tiga-turnamen-padel-internasional-pada-2027",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-29T06:26:10Z",
-   "image": ""
-  },
-  {
-   "title": "Kalbar tanam 1.050 pohon produktif, pulihkan lahan bekas karhutla",
-   "link": "https://www.antaranews.com/berita/5941034/kalbar-tanam-1050-pohon-produktif-pulihkan-lahan-bekas-karhutla",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-29T06:23:56Z",
-   "image": ""
-  },
-  {
-   "title": "Asing Banyak Lepas Saham Tambang saat IHSG Loyo di Sesi I",
-   "link": "https://www.cnbcindonesia.com/market/20261229131957-17-798086/asing-banyak-lepas-saham-tambang-saat-ihsg-loyo-di-sesi-i",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T06:23:06Z",
-   "image": ""
-  },
-  {
-   "title": "Investor Asing Galau Masuk RI, 4 Hal Ini Jadi Hambatan",
-   "link": "https://www.cnbcindonesia.com/news/20261229131054-4-798072/investor-asing-galau-masuk-ri-4-hal-ini-jadi-hambatan",
+   "title": "Polri Grebek Tambang Emas-Timah Ilegal, 177 Ekskavator Disita!",
+   "link": "https://www.cnbcindonesia.com/news/20261229174552-4-798203/polri-grebek-tambang-emas-timah-ilegal-177-ekskavator-disita",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-29T06:20:54Z",
-   "image": ""
+   "published": "2026-12-29T11:35:00Z",
+   "image": "https://akcdn.detik.net.id/visual/2021/03/19/ilustrasi-tambang-emas_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "Sambut 2027, Tarif KRL dan LRT Jabodebek Cukup Rp1",
-   "link": "https://www.antaranews.com/berita/5941031/sambut-2027-tarif-krl-dan-lrt-jabodebek-cukup-rp1",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-29T06:20:15Z",
-   "image": ""
-  },
-  {
-   "title": "Basmi Truk ODOL di 2027, AHY Usul Denda Hingga 150% Pajak Kendaraan",
-   "link": "https://www.cnbcindonesia.com/news/20261229112005-8-798024/basmi-truk-odol-di-2027-ahy-usul-denda-hingga-150-pajak-kendaraan",
+   "title": "Video:Pemerintah Perkuat Pasokan dan Stabilitas Harga Pangan",
+   "link": "https://www.cnbcindonesia.com/news/20261229145411-8-798134/videopemerintah-perkuat-pasokan-dan-stabilitas-harga-pangan",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-29T06:20:08Z",
-   "image": ""
+   "published": "2026-12-29T11:30:55Z",
+   "image": "https://akcdn.detik.net.id/visual/2026/12/29/pemerintah-perkuat-pasokan-dan-stabilitas-harga-pangan-jelang-pergantian-tahun-1798531305017_169.png?w=1200&q=90"
   },
   {
-   "title": "Seram! Penampakan JPO Taman Semanggi Terbengkalai dan Bolong-bolong",
-   "link": "https://www.cnbcindonesia.com/news/20261229125841-7-798062/seram-penampakan-jpo-taman-semanggi-terbengkalai-dan-bolong-bolong",
+   "title": "Video: Bongkar Kinerja Raksasa Properti RI: Siapa Menangis dan Tertawa?",
+   "link": "https://www.cnbcindonesia.com/news/20261229164907-8-798175/video-bongkar-kinerja-raksasa-properti-ri-siapa-menangis-tertawa",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-29T06:17:00Z",
-   "image": ""
+   "published": "2026-12-29T11:20:22Z",
+   "image": "https://akcdn.detik.net.id/visual/2026/12/29/bongkar-kinerja-raksasa-properti-ri-siapa-menangis-tertawa-1798540386820_169.png?w=1200&q=90"
   },
   {
-   "title": "IHSG Anjlok 1,61% di Sesi I, Saham-Saham Ini Malah Jadi Incaran Asing",
-   "link": "https://www.cnbcindonesia.com/market/20261229130219-17-798061/ihsg-anjlok-161-di-sesi-i-saham-saham-ini-malah-jadi-incaran-asing",
+   "title": "Ekonomi RI Terhimpit dari 2 Sisi: Biaya Hidup dan Ongkos Produksi Naik",
+   "link": "https://www.cnbcindonesia.com/news/20261229161200-4-798160/ekonomi-ri-terhimpit-dari-2-sisi-biaya-hidup-ongkos-produksi-naik",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-29T11:20:00Z",
+   "image": "https://akcdn.detik.net.id/visual/2024/12/13/sejumlah-pekerja-berjalan-pulang-di-kawasan-sudirman-jakarta-jumat-13122024-2_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "2 Bank Tutup di Akhir Tahun, LPS Siapkan Dana Klaim Nasabah Rp17,96 M",
+   "link": "https://www.cnbcindonesia.com/market/20261229164033-17-798171/2-bank-tutup-di-akhir-tahun-lps-siapkan-dana-klaim-nasabah-rp1796-m",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-29T06:08:01Z",
-   "image": ""
+   "published": "2026-12-29T11:15:33Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/11/25/ilustrasi-lps-dok-humas-lps-1795598481595_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "Indef: Stimulus Rp31,7 triliun bantu jaga daya beli dan redam tekanan",
-   "link": "https://www.antaranews.com/berita/5941016/indef-stimulus-rp317-triliun-bantu-jaga-daya-beli-dan-redam-tekanan",
-   "source": "ANTARA",
+   "title": "Emas RI Diselundupkan ke Malaysia, Nilainya Tembus Rp2,7 Triliun",
+   "link": "https://www.cnbcindonesia.com/news/20261229173529-4-798201/emas-ri-diselundupkan-ke-malaysia-nilainya-tembus-rp27-triliun",
+   "source": "CNBC Indonesia",
    "cats": [
-    "Terkini",
-    "Ekonomi"
+    "Terkini"
    ],
-   "published": "2026-12-29T06:04:35Z",
-   "image": ""
+   "published": "2026-12-29T11:15:29Z",
+   "image": "https://akcdn.detik.net.id/visual/2026/12/29/sejumlah-tersangka-ditampilkan-saat-konferensi-pers-penegakan-hukum-terkait-penyalahgunaan-bahan-bakar-minyak-bbm-dan-liquid-p-1798534569951_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "Besok Bareskrim-OJK Bongkar Pelaku Pidana Pasar Modal, Ini Bocorannya",
-   "link": "https://www.cnbcindonesia.com/market/20261229124727-17-798051/besok-bareskrim-ojk-bongkar-pelaku-pidana-pasar-modal-ini-bocorannya",
+   "title": "Transfer dari Pusat Dipangkas, Pembangunan Daerah Terancam Terhambat?",
+   "link": "https://www.cnbcindonesia.com/news/20261229173213-4-798200/transfer-dari-pusat-dipangkas-pembangunan-daerah-terancam-terhambat",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-29T11:15:00Z",
+   "image": "https://akcdn.detik.net.id/visual/2020/10/24/ilustrasi-jalan-tol-1_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Prabowo Geram Banyak Kapal Asing Masuk Perairan RI, Ada Puluhan Ribu",
+   "link": "https://www.cnbcindonesia.com/news/20261229165008-8-798176/prabowo-geram-banyak-kapal-asing-masuk-perairan-ri-ada-puluhan-ribu",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-29T11:10:40Z",
+   "image": "https://akcdn.detik.net.id/visual/2026/12/29/prabowo-geram-banyak-kapal-asing-masuk-perairan-ri-ada-puluhan-ribu-1798540434227_169.png?w=1200&q=90"
+  },
+  {
+   "title": "Ekonomi RI 5,5% Kok Banyak Ngeluh Hidup Makin Sulit, Ini Penjelasannya",
+   "link": "https://www.cnbcindonesia.com/news/20261229150129-4-798137/ekonomi-ri-55-kok-banyak-ngeluh-hidup-makin-sulit-ini-penjelasannya",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-29T11:05:41Z",
+   "image": "https://akcdn.detik.net.id/visual/2023/07/04/suasana-gedung-perkotaan-ibukota-jakarta-selasa-47-indonesia-resmi-naik-kelas-menjadi-negara-berpenghasilan-menengah-atas-alia-1_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Bawa 2,4 Juta Barel Minyak, Pertamina Optimalkan Aset Luar Negeri",
+   "link": "https://www.cnbcindonesia.com/news/20261229175127-4-798204/bawa-24-juta-barel-minyak-pertamina-optimalkan-aset-luar-negeri",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-29T11:01:00Z",
+   "image": "https://akcdn.detik.net.id/visual/2026/12/29/pertamina-1798541950695_169.png?w=1200&q=90"
+  },
+  {
+   "title": "Video: Pejabat-ASN Dapat KRIS A, Presiden Kuba Kecam Serangan AS",
+   "link": "https://www.cnbcindonesia.com/news/20261229170031-8-798189/video-pejabat-asn-dapat-kris-a-presiden-kuba-kecam-serangan-as",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-29T11:00:00Z",
+   "image": "https://akcdn.detik.net.id/visual/2026/12/29/video-pejabat-asn-dapat-kris-a-presiden-kuba-kecam-serangan-as-1798540110034_169.png?w=1200&q=90"
+  },
+  {
+   "title": "NTP di Era Prabowo Pecah Rekor! Nasib Petani RI Berubah Drastis",
+   "link": "https://www.cnbcindonesia.com/news/20261229144934-4-798132/ntp-di-era-prabowo-pecah-rekor-nasib-petani-ri-berubah-drastis",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-29T11:00:00Z",
+   "image": "https://akcdn.detik.net.id/visual/2026/07/30/ilustrasi-gabah-cnbc-indonesiamuhamad-sabki-1785388755025_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Tak Cuma PPN Gratis, Pemerintah Dorong Pemda Diskon BPHTB hingga 50%",
+   "link": "https://www.cnbcindonesia.com/market/20261229153620-17-798142/tak-cuma-ppn-gratis-pemerintah-dorong-pemda-diskon-bphtb-hingga-50",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-29T05:58:02Z",
-   "image": ""
+   "published": "2026-12-29T10:05:16Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/29/menteri-koordinator-bidang-perekonomian-airlangga-hartarto-1798525246499_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "Pelanggan BMW di Shanghai terkatung-katung usai diler resmi tutup",
-   "link": "https://otomotif.antaranews.com/berita/5941001/pelanggan-bmw-di-shanghai-terkatung-katung-usai-diler-resmi-tutup",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini",
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T05:56:19Z",
-   "image": ""
-  },
-  {
-   "title": "OJK Siapkan Aturan Tokenisasi Kripto dan Stablecoin, Ini Isinya",
-   "link": "https://www.cnbcindonesia.com/market/20261229111953-17-798023/ojk-siapkan-aturan-tokenisasi-kripto-dan-stablecoin-ini-isinya",
+   "title": "OJK Cabut Izin China Life Insurance, Ini Alasannya",
+   "link": "https://www.cnbcindonesia.com/market/20261229151526-17-798139/ojk-cabut-izin-china-life-insurance-ini-alasannya",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-29T05:30:53Z",
-   "image": ""
+   "published": "2026-12-29T09:55:26Z",
+   "image": "https://awsimages.detik.net.id/visual/2022/01/05/ilustrasi-asuransi_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "Ekonom Bank Mandiri Ramal BI Rate Bisa Naik ke 6,5% pada 2027",
-   "link": "https://www.cnbcindonesia.com/market/20261229115404-17-798040/ekonom-bank-mandiri-ramal-bi-rate-bisa-naik-ke-65-pada-2027",
+   "title": "Video: OJK Beri Izin Penerbitan Usaha untuk Generali Syariah",
+   "link": "https://www.cnbcindonesia.com/market/20261229131857-19-798083/video-ojk-beri-izin-penerbitan-usaha-untuk-generali-syariah",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-29T05:30:11Z",
-   "image": ""
+   "published": "2026-12-29T09:30:16Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/29/ojk-beri-izin-penerbitan-usaha-untuk-generali-syariah-1798532102539_169.png?w=1200&q=90"
   },
   {
-   "title": "JAC dan Huawei siapkan SUV mewah Maextro pada April 2027",
-   "link": "https://otomotif.antaranews.com/berita/5940950/jac-dan-huawei-siapkan-suv-mewah-maextro-pada-april-2027",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T05:21:37Z",
-   "image": ""
-  },
-  {
-   "title": "Zulhas: Harga pangan relatif terkendali, stok cukup hingga Lebaran",
-   "link": "https://www.antaranews.com/berita/5940941/zulhas-harga-pangan-relatif-terkendali-stok-cukup-hingga-lebaran",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T05:14:20Z",
-   "image": ""
-  },
-  {
-   "title": "Pembayaran Klaim Kesehatan dan Meninggal Dunia MSIG Life Tembus Rp848 M",
-   "link": "https://www.cnbcindonesia.com/market/20261229112300-17-798027/pembayaran-klaim-kesehatan-meninggal-dunia-msig-life-tembus-rp848-m",
+   "title": "ASN hingga Wiraswasta Bisa Dapat KPR Bunga 6%, Ini Syaratnya",
+   "link": "https://www.cnbcindonesia.com/market/20261229145803-17-798133/asn-hingga-wiraswasta-bisa-dapat-kpr-bunga-6-ini-syaratnya",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-29T05:10:00Z",
-   "image": ""
+   "published": "2026-12-29T09:25:10Z",
+   "image": "https://awsimages.detik.net.id/visual/2018/01/04/fb9042b0-cc45-4c2e-90e4-08c3419ab486_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "IHSG Anjlok 1,61% pada Sesi I, Parkir di Level 5.090,4",
-   "link": "https://www.cnbcindonesia.com/market/20261229115623-17-798043/ihsg-anjlok-161-pada-sesi-i-parkir-di-level-50904",
+   "title": "KPR Subsidi Kelas Menengah Bisa untuk Rumah Second, Ini Ketentuannya",
+   "link": "https://www.cnbcindonesia.com/market/20261229142214-17-798123/kpr-subsidi-kelas-menengah-bisa-untuk-rumah-second-ini-ketentuannya",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-29T05:05:03Z",
-   "image": ""
+   "published": "2026-12-29T09:25:04Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/10/02/prabowo-tebar-kpr-bersubsidi-bunga-6-untuk-gaji-rp17-juta-1790910212968_169.png?w=1200&q=90"
   },
   {
-   "title": "Belajar dari Binance, OJK Siapkan Perlindungan Investor Kripto",
-   "link": "https://www.cnbcindonesia.com/market/20261229112255-17-798026/belajar-dari-binance-ojk-siapkan-perlindungan-investor-kripto",
+   "title": "Bos BTN Buka Suara Usai Serangan Siber Ancam Perbankan RI",
+   "link": "https://www.cnbcindonesia.com/market/20261229141709-17-798115/bos-btn-buka-suara-usai-serangan-siber-ancam-perbankan-ri",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-29T04:50:55Z",
-   "image": ""
+   "published": "2026-12-29T09:10:00Z",
+   "image": "https://awsimages.detik.net.id/visual/2025/03/21/direktur-utama-pt-bank-tabungan-negara-persero-tbk-atau-btn-bbtn-nixon-lp-napitupulu-di-istana-negara-jakartajumat-2132025-cnb-1742542115814_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "IHSG bergerak melemah seiring serangan AS ke Kuba",
-   "link": "https://www.antaranews.com/berita/5940827/ihsg-bergerak-melemah-seiring-serangan-as-ke-kuba",
-   "source": "ANTARA",
+   "title": "Bank-Bank Ketar-Ketir di Akhir Tahun, CEO-CEO Bakal Lakukan Ini",
+   "link": "https://www.cnbcindonesia.com/market/20261229160143-17-798156/bank-bank-ketar-ketir-di-akhir-tahun-ceo-ceo-bakal-lakukan-ini",
+   "source": "CNBC Indonesia",
    "cats": [
-    "Bursa"
+    "Ekonomi"
    ],
-   "published": "2026-12-29T03:54:10Z",
-   "image": ""
+   "published": "2026-12-29T09:06:36Z",
+   "image": "https://awsimages.detik.net.id/visual/2018/05/18/a00b7cb8-0c70-4877-be31-d96f8151d80c_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "IHSG Selasa pagi dibuka melemah 0,12 persen ke level 5.167,49",
-   "link": "https://www.antaranews.com/berita/5940725/ihsg-selasa-pagi-dibuka-melemah-012-persen-ke-level-516749",
-   "source": "ANTARA",
+   "title": "IHSG Ditutup Melemah 1,03% ke Level 5.120,6",
+   "link": "https://www.cnbcindonesia.com/market/20261229155006-17-798158/ihsg-ditutup-melemah-103-ke-level-51206",
+   "source": "CNBC Indonesia",
    "cats": [
-    "Bursa"
+    "Ekonomi"
    ],
-   "published": "2026-12-29T02:05:39Z",
-   "image": ""
+   "published": "2026-12-29T09:05:49Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/10/16/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-bursa-efek-indonesia-jakarta-jumat-16102026-cnbc-indonesiamuh-1792123965803_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "IHSG Senin ditutup melemah di tengah ketegangan serangan AS ke Kuba",
-   "link": "https://www.antaranews.com/berita/5940089/ihsg-senin-ditutup-melemah-di-tengah-ketegangan-serangan-as-ke-kuba",
-   "source": "ANTARA",
+   "title": "Nasabah 'Teriak' Tak Bisa Tarik Dana di Bank RI",
+   "link": "https://www.cnbcindonesia.com/market/20261229134225-17-798102/nasabah-teriak-tak-bisa-tarik-dana-di-bank-ri",
+   "source": "CNBC Indonesia",
    "cats": [
-    "Bursa"
+    "Ekonomi"
    ],
-   "published": "2026-12-28T11:09:29Z",
-   "image": ""
+   "published": "2026-12-29T09:00:08Z",
+   "image": "https://awsimages.detik.net.id/visual/2025/07/28/warga-melakukan-transaksi-di-anjungan-tunai-mandiri-atm-jakarta-1753696672446_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "BEI catat masih ada lima perusahaan yang antre IPO per 23 Desember",
-   "link": "https://www.antaranews.com/berita/5939753/bei-catat-masih-ada-lima-perusahaan-yang-antre-ipo-per-23-desember",
-   "source": "ANTARA",
+   "title": "Video: 2026, Bursa Saham RI \"Merana Dihantam\" MSCI",
+   "link": "https://www.cnbcindonesia.com/market/20261229132002-19-798087/video-2026-bursa-saham-ri-merana-dihantam-msci",
+   "source": "CNBC Indonesia",
    "cats": [
-    "Bursa"
+    "Ekonomi"
    ],
-   "published": "2026-12-28T08:14:13Z",
-   "image": ""
+   "published": "2026-12-29T09:00:05Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/29/2026-bursa-saham-ri-merana-dihantam-msci-1798531250075_169.png?w=1200&q=90"
   },
   {
-   "title": "IHSG menguat terbatas di tengah pelemahan bursa Asia pascalibur Natal",
-   "link": "https://www.antaranews.com/berita/5939348/ihsg-menguat-terbatas-di-tengah-pelemahan-bursa-asia-pascalibur-natal",
-   "source": "ANTARA",
+   "title": "Video: Trump Sebut The Fed Musuh Terbesar AS, Bukan China atau Rusia",
+   "link": "https://www.cnbcindonesia.com/market/20261229132028-19-798088/video-trump-sebut-the-fed-musuh-terbesar-as-bukan-china-atau-rusia",
+   "source": "CNBC Indonesia",
    "cats": [
-    "Bursa"
+    "Ekonomi"
    ],
-   "published": "2026-12-28T03:30:49Z",
-   "image": ""
+   "published": "2026-12-29T08:50:37Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/29/trump-sebut-the-fed-musuh-terbesar-as-bukan-china-atau-rusia-1798531340800_169.png?w=1200&q=90"
   },
   {
-   "title": "IHSG Senin dibuka menguat 7 poin ke posisi 5.196,20",
-   "link": "https://ramadhan.antaranews.com/berita/5939291/ihsg-senin-dibuka-menguat-7-poin-ke-posisi-519620",
-   "source": "ANTARA",
+   "title": "Video: Nilai Transaksi Kian Turun, IHSG dan Rupiah Terus Melemah",
+   "link": "https://www.cnbcindonesia.com/market/20261229153541-19-798143/video-nilai-transaksi-kian-turun-ihsg-rupiah-terus-melemah",
+   "source": "CNBC Indonesia",
    "cats": [
-    "Bursa"
+    "Ekonomi"
    ],
-   "published": "2026-12-28T02:07:30Z",
-   "image": ""
+   "published": "2026-12-29T08:44:16Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/29/nilai-transaksi-kian-turun-ihsg-rupiah-terus-melemah-di-akhir-tahun-1798533773803_169.png?w=1200&q=90"
   },
   {
-   "title": "Honor Play 11m hadir dengan baterai 7.500 mAh, ini spesifikasinya",
-   "link": "https://www.antaranews.com/berita/5939192/honor-play-11m-hadir-dengan-baterai-7500-mah-ini-spesifikasinya",
-   "source": "ANTARA",
+   "title": "Empat Indeks Global Depak Saham RI, Transparansi Pasar Jadi Sorotan",
+   "link": "https://www.cnbcindonesia.com/market/20261229131950-19-798085/empat-indeks-global-depak-saham-ri-transparansi-pasar-jadi-sorotan",
+   "source": "CNBC Indonesia",
    "cats": [
-    "Teknologi"
+    "Ekonomi"
    ],
-   "published": "2026-12-27T23:31:36Z",
-   "image": ""
-  },
-  {
-   "title": "20 tokoh paling trending di Google Year in Search 2026",
-   "link": "https://www.antaranews.com/berita/5938949/20-tokoh-paling-trending-di-google-year-in-search-2026",
-   "source": "ANTARA",
-   "cats": [
-    "Teknologi"
-   ],
-   "published": "2026-12-27T12:29:27Z",
-   "image": ""
-  },
-  {
-   "title": "GP Ansor: Indonesia Emas 2045 ditentukan ekonomi tumbuh dan SDM unggul",
-   "link": "https://www.antaranews.com/berita/5935358/gp-ansor-indonesia-emas-2045-ditentukan-ekonomi-tumbuh-dan-sdm-unggul",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-23T17:09:31Z",
-   "image": ""
-  },
-  {
-   "title": "OJK denda Rp10,1 miliar ke 3 perusahaan efek dan 8 pihak terkait DSSA",
-   "link": "https://www.antaranews.com/berita/5934875/ojk-denda-rp101-miliar-ke-3-perusahaan-efek-dan-8-pihak-terkait-dssa",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-23T12:20:18Z",
-   "image": ""
-  },
-  {
-   "title": "IHSG ditutup menguat didorong ekspektasi \"rally\" jelang akhir tahun",
-   "link": "https://www.antaranews.com/berita/5934710/ihsg-ditutup-menguat-didorong-ekspektasi-rally-jelang-akhir-tahun",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-23T10:45:20Z",
-   "image": ""
-  },
-  {
-   "title": "Pekerja penerbangan siap menyukseskan layanan Angkutan Nataru",
-   "link": "https://www.antaranews.com/berita/5934494/pekerja-penerbangan-siap-menyukseskan-layanan-angkutan-nataru",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-23T09:25:02Z",
-   "image": ""
-  },
-  {
-   "title": "BEI temukan indikasi manipulasi transaksi saham FUJI, CASA, dan NSSS",
-   "link": "https://www.antaranews.com/berita/5933888/bei-temukan-indikasi-manipulasi-transaksi-saham-fuji-casa-dan-nsss",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-23T03:45:47Z",
-   "image": ""
-  },
-  {
-   "title": "IHSG Rabu diprediksi melemah terbatas jelang rilis data inflasi PCE AS",
-   "link": "https://www.antaranews.com/berita/5933864/ihsg-rabu-diprediksi-melemah-terbatas-jelang-rilis-data-inflasi-pce-as",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-23T03:29:38Z",
-   "image": ""
-  },
-  {
-   "title": "IHSG Rabu pagi dibuka menguat 11,16 poin ke posisi 5.197,61",
-   "link": "https://www.antaranews.com/berita/5933801/ihsg-rabu-pagi-dibuka-menguat-1116-poin-ke-posisi-519761",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-23T02:05:26Z",
-   "image": ""
-  },
-  {
-   "title": "Putri Indonesia 2026 jadi perajin Sulaman Kapalo Samek Padang Pariaman",
-   "link": "https://www.antaranews.com/berita/5933291/putri-indonesia-2026-jadi-perajin-sulaman-kapalo-samek-padang-pariaman",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-22T13:30:50Z",
-   "image": ""
-  },
-  {
-   "title": "IHSG ditutup melemah seiring terbatasnya transaksi jelang libur Nataru",
-   "link": "https://www.antaranews.com/berita/5932826/ihsg-ditutup-melemah-seiring-terbatasnya-transaksi-jelang-libur-nataru",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-22T10:19:25Z",
-   "image": ""
+   "published": "2026-12-29T08:40:00Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/29/empat-indeks-global-depak-saham-ri-transparansi-pasar-jadi-sorotan-1798531153262_169.png?w=1200&q=90"
   }
  ]
 };

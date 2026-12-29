@@ -36,7 +36,7 @@ FEEDS = [
     ("CNBC Indonesia", "Terkini", "https://www.cnbcindonesia.com/news/rss"),
     ("CNBC Indonesia", "Ekonomi", "https://www.cnbcindonesia.com/market/rss/"),
 ]
-INCLUDE_IMAGES = False  # gambar kecil dimuat langsung dari server media (tidak disalin ke situsmu). False = matikan.
+INCLUDE_IMAGES = True  # gambar kecil dimuat langsung dari server media (tidak disalin ke situsmu). False = matikan.
 PER_FEED = 20         # maksimal berita diambil per feed
 PER_CATEGORY = 15     # berita yang disimpan per kategori
 MAX_AGE_DAYS = 7      # abaikan berita yang lebih tua dari ini
