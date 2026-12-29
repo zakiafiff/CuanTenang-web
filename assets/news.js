@@ -73,14 +73,39 @@
     var items = filterItems(all, state.cat);
     items.slice(0, state.shown).forEach(function (it) {
       var li = el("li", "py-space-md");
+      
+      // Container untuk gambar dan konten
+      var container = el("div", "flex gap-space-md");
+      
+      // Gambar thumbnail (jika ada)
+      if (it.image) {
+        var imgLink = el("a", "flex-shrink-0");
+        imgLink.href = it.link;
+        imgLink.target = "_blank";
+        imgLink.rel = "noopener noreferrer";
+        
+        var img = document.createElement("img");
+        img.src = it.image;
+        img.alt = "";
+        img.className = "w-24 h-24 md:w-32 md:h-32 object-cover rounded-lg";
+        img.loading = "lazy";
+        imgLink.appendChild(img);
+        container.appendChild(imgLink);
+      }
+      
+      // Konten berita
+      var content = el("div", "flex-1 min-w-0");
       var a = el("a", "block hover:underline font-label-lg text-body-lg text-primary", it.title);
       a.href = it.link;
       a.target = "_blank";
       a.rel = "noopener noreferrer";
       var meta = el("span", "block mt-space-xs text-label-md text-on-surface-variant",
         it.source + (it.published ? " \u00b7 " + timeAgo(it.published) : ""));
-      li.appendChild(a);
-      li.appendChild(meta);
+      content.appendChild(a);
+      content.appendChild(meta);
+      container.appendChild(content);
+      
+      li.appendChild(container);
       list.appendChild(li);
     });
     if (items.length > state.shown) more.classList.remove("hidden"); else more.classList.add("hidden");
