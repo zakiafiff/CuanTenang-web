@@ -1,272 +1,381 @@
 /* Dibuat otomatis oleh scripts/update_news.py. Jangan diedit manual. */
 window.NEWS_DATA = {
- "updated": "2026-12-30T05:54:12Z",
+ "updated": "2026-12-30T13:59:22Z",
  "items": [
   {
-   "title": "Creativers 2027 disiapkan untuk dukung pelajar SMK kembangkan gim",
-   "link": "https://www.antaranews.com/berita/5942510/creativers-2027-disiapkan-untuk-dukung-pelajar-smk-kembangkan-gim",
+   "title": "Koops TNI Habema tangkap anggota KEB pimpinan Egianus Kogoya",
+   "link": "https://www.antaranews.com/berita/5943470/koops-tni-habema-tangkap-anggota-keb-pimpinan-egianus-kogoya",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-30T05:51:52Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000698262.jpg"
+   "published": "2026-12-30T13:54:23Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1003272201.jpg"
   },
   {
-   "title": "Isu Harga BBM Pertalite Naik Rp12.000/Liter, Ini Kata Dirut Pertamina",
-   "link": "https://www.cnbcindonesia.com/news/20261230120146-4-798404/isu-harga-bbm-pertalite-naik-rp12000-liter-ini-kata-dirut-pertamina",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-30T05:51:05Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/01/09/dirut-pertamina-simon-aloysius-mantiri-sambangi-kantor-menkeu-purbaya-1767942427209_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "Berkat Investor Ritel, Transaksi Harian Bursa Rp18,9 T di 2026",
-   "link": "https://www.cnbcindonesia.com/market/20261230112715-17-798375/berkat-investor-ritel-transaksi-harian-bursa-rp189-t-di-2026",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-30T05:50:15Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/10/16/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-bursa-efek-indonesia-jakarta-jumat-16102026-cnbc-indonesiamuh-1792123965730_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "Prabowo, Kabinet MP, dan Isu Komunikasi",
-   "link": "https://www.antaranews.com/berita/5942507/prabowo-kabinet-mp-dan-isu-komunikasi",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-30T05:48:51Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/duuuuuhds.jpg"
-  },
-  {
-   "title": "Akhir Sesi I IHSG Hijau, Tapi Asing Banyak Lepas 10 Saham Ini",
-   "link": "https://www.cnbcindonesia.com/market/20261230124339-17-798402/akhir-sesi-i-ihsg-hijau-tapi-asing-banyak-lepas-10-saham-ini",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-30T05:47:13Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/10/28/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-gedung-bursa-efek-indonesia-bei-jakarta-rabu-28102026-1793171038398_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "Airlangga Beberkan Impor Migas Defisit US$27,76 M Jadi Beban Rupiah",
-   "link": "https://www.cnbcindonesia.com/market/20261230111242-17-798364/airlangga-beberkan-impor-migas-defisit-us-2776-m-jadi-beban-rupiah",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-30T05:45:45Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/12/01/rapat-koordinasi-pusat-dan-daerah-rakorpusda-pertumbuhan-ekonomi-tahun-2026-bertajuk-sinergi-kebijakan-pusat-dan-daerah-dalam--1796104245636_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "Video:Karhutla 2026 Bikin 12,5 Juta Warga RI-Singapura Kena Kabut Asap",
-   "link": "https://www.cnbcindonesia.com/news/20261230105606-8-798356/videokarhutla-2026-bikin-125-juta-warga-ri-singapura-kena-kabut-asap",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-30T05:40:05Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/12/30/karhutla-2026-bikin-125-juta-warga-ri-malaysia-singapura-terdampak-kabut-asap-1798603267670_169.png?w=1200&q=90"
-  },
-  {
-   "title": "Asing Catat Net Buy Rp263 M di Sesi I, Saham Bank Jadi Buruan",
-   "link": "https://www.cnbcindonesia.com/market/20261230123243-17-798394/asing-catat-net-buy-rp263-m-di-sesi-i-saham-bank-jadi-buruan",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-30T05:37:01Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/10/19/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-gedung-bursa-efek-indonesia-bei-jakarta-senin-19102026-1792382404350_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "Presiden Brasil desak aksi Dewan Keamanan PBB usai serangan AS ke Kuba",
-   "link": "https://www.antaranews.com/berita/5942504/presiden-brasil-desak-aksi-dewan-keamanan-pbb-usai-serangan-as-ke-kuba",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-30T05:36:22Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/CjkinzN000012_20261229_CBMFN0A001.jpg"
-  },
-  {
-   "title": "Dolar Nyaris Rp18.500, Menko Ekonomi: Kami Paham Kekhawatiran Rakyat",
-   "link": "https://www.cnbcindonesia.com/market/20261230112031-17-798370/dolar-nyaris-rp18500-menko-ekonomi-kami-paham-kekhawatiran-rakyat",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-30T05:35:31Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/11/25/menteri-koordinator-bidang-perekonomian-selaku-ketua-pelaksana-tim-nasional-oecd-airlangga-hartarto-memimpin-rapat-koordinasi--1795591252442_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "PLN IP: Pengembangan PLTP Ulubelu-Lahendong optimalkan panas bumi RI",
-   "link": "https://www.antaranews.com/berita/5942501/pln-ip-pengembangan-pltp-ulubelu-lahendong-optimalkan-panas-bumi-ri",
+   "title": "Kunjungan wisatawan libur Natal di Sarangan Magetan capai 55.987 orang",
+   "link": "https://www.antaranews.com/berita/5943467/kunjungan-wisatawan-libur-natal-di-sarangan-magetan-capai-55987-orang",
    "source": "ANTARA",
    "cats": [
     "Terkini",
     "Ekonomi"
    ],
-   "published": "2026-12-30T05:35:20Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000511355.jpg"
+   "published": "2026-12-30T13:51:41Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/sarangan-libur-natal-1.jpeg"
   },
   {
-   "title": "KAI Commuter larang penumpang bawa petasan dan kembang api",
-   "link": "https://www.antaranews.com/berita/5942498/kai-commuter-larang-penumpang-bawa-petasan-dan-kembang-api",
+   "title": "Mirip Narkoba, Jaringan Rokok Ilegal Jakarta Pakai Sistem Sel Terputus",
+   "link": "https://www.cnbcindonesia.com/news/20261230164339-4-798522/mirip-narkoba-jaringan-rokok-ilegal-jakarta-pakai-sistem-sel-terputus",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-30T13:50:30Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/15/konferensi-pers-pemusnahan-barang-yang-menjadi-milik-negara-bmmn-dan-barang-dikuasai-negara-bdn-hasil-penindakan-di-bidang-cuk-1797313617410_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Jakpus libatkan 83 perusahaan dalam dua kali Job Fair 2026",
+   "link": "https://www.antaranews.com/berita/5943464/jakpus-libatkan-83-perusahaan-dalam-dua-kali-job-fair-2026",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-30T05:33:06Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000952816.jpg"
+   "published": "2026-12-30T13:48:53Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/10/07/jakarta-job-fair-2026-2879662.jpg"
   },
   {
-   "title": "Wapres Amran dijadwalkan kunjungi Papua pada awal Januari",
-   "link": "https://www.antaranews.com/berita/5942495/wapres-amran-dijadwalkan-kunjungi-papua-pada-awal-januari",
+   "title": "Wamendes dorong pengembangan layanan digital desa diperluas",
+   "link": "https://www.antaranews.com/berita/5943461/wamendes-dorong-pengembangan-layanan-digital-desa-diperluas",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-30T05:32:36Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000048990.jpg"
+   "published": "2026-12-30T13:48:32Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/FotoGrid_20261230_204045488.jpg"
   },
   {
-   "title": "NHTSA selidiki jutaan unit kendaraan Tesla akibat gagang pintu",
-   "link": "https://otomotif.antaranews.com/berita/5942492/nhtsa-selidiki-jutaan-unit-kendaraan-tesla-akibat-gagang-pintu",
+   "title": "Ini jalur alternatif untuk hindari kepadatan menuju Pantai Anyer",
+   "link": "https://www.antaranews.com/video/5943422/ini-jalur-alternatif-untuk-hindari-kepadatan-menuju-pantai-anyer",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-30T13:47:07Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/AB_INI-JALUR-ALTERNATIF-UNTUK-HINDARI-KEPADATAN-MENUJU-PANTAI-ANYER.jpg"
+  },
+  {
+   "title": "Prestasi atletik Indonesia dan gaya hidup lari di 2026",
+   "link": "https://www.antaranews.com/berita/5943458/prestasi-atletik-indonesia-dan-gaya-hidup-lari-di-2026",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-30T13:45:20Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/09/23/final-jalan-cepat-setengah-marathon-putra-asian-games-2026-2869260.jpg"
+  },
+  {
+   "title": "Satpol PP Jaksel copot spanduk iklan langganan film dewasa di Pancoran",
+   "link": "https://www.antaranews.com/berita/5943452/satpol-pp-jaksel-copot-spanduk-iklan-langganan-film-dewasa-di-pancoran",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-30T13:43:17Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1001221273.jpg"
+  },
+  {
+   "title": "Beras SPHP Sumsel-Babel disalurkan berkala ke pengecer, demi jaga stok",
+   "link": "https://www.antaranews.com/video/5943401/beras-sphp-sumsel-babel-disalurkan-berkala-ke-pengecer-demi-jaga-stok",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-30T13:37:01Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/SANS_BERAS-SPHP-SUMSEL-BABEL-DISALURKAN-BERKALA-KE-PENGECER-DEMI-JAGA-STOK.jpg"
+  },
+  {
+   "title": "Hujan deras tiga jam, tebing setinggi 8 meter di Tulungagung longsor",
+   "link": "https://www.antaranews.com/berita/5943449/hujan-deras-tiga-jam-tebing-setinggi-8-meter-di-tulungagung-longsor",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-30T13:36:52Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/996813.jpg"
+  },
+  {
+   "title": "Inovasi Microcrack Stimulation, Pertamina Buka Peluang Hidupkan Kembali Sumur Migas Marginal",
+   "link": "https://www.antaranews.com/berita/5943446/inovasi-microcrack-stimulation-pertamina-buka-peluang-hidupkan-kembali-sumur-migas-marginal",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-30T13:35:41Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/WhatsApp-Image-2026-12-30-at-19.37.06.jpeg"
+  },
+  {
+   "title": "Dramatis! Detik-detik 300 Penumpang Dievakuasi dari Kapal KMP Rishel",
+   "link": "https://www.cnbcindonesia.com/news/20261229075244-7-797932/dramatis-detik-detik-300-penumpang-dievakuasi-dari-kapal-kmp-rishel",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-30T13:33:01Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/30/kmp-rishel-yang-kandas-di-perairan-gosong-geni-pulau-rimau-lunik-kecamatan-ketapang-kabupaten-lampung-selatan-rabu-30122026-1798616157694_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Gubernur Sulut dorong turnamen pacuan kuda digelar tiap tiga bulan",
+   "link": "https://www.antaranews.com/video/5943434/gubernur-sulut-dorong-turnamen-pacuan-kuda-digelar-tiap-tiga-bulan",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-30T13:31:05Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/GUBERNUR-SULUT-DORONG-TURNAMEN-PACUAN-KUDA-DIGELAR-TIAP-TIGA-BULAN.jpg"
+  },
+  {
+   "title": "Samsung Galaxy Buds4 Pro dan Buds3 Pro bisa jadi alat bantu dengar",
+   "link": "https://www.antaranews.com/berita/5943443/samsung-galaxy-buds4-pro-dan-buds3-pro-bisa-jadi-alat-bantu-dengar",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-30T13:30:19Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/Galaxy_Buds4_Pro_1.jpg"
+  },
+  {
+   "title": "Kiat terhindar dari penipuan saat membeli tiket konser",
+   "link": "https://www.antaranews.com/berita/5943440/kiat-terhindar-dari-penipuan-saat-membeli-tiket-konser",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-30T13:29:51Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/2b33757b-7829-4a59-927b-ddfa5452e2bf.jpeg"
+  },
+  {
+   "title": "Forkopimda Jatim pantau distribusi BBM hadapi libur Tahun Baru 2027",
+   "link": "https://www.antaranews.com/berita/5943437/forkopimda-jatim-pantau-distribusi-bbm-hadapi-libur-tahun-baru-2027",
    "source": "ANTARA",
    "cats": [
     "Terkini",
     "Ekonomi"
    ],
-   "published": "2026-12-30T05:30:53Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/09/14/HMPZIlvaAAAbWAK.jpg"
+   "published": "2026-12-30T13:29:02Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/panatau-bbm-ngawi.jpeg"
   },
   {
-   "title": "Potret Panggung Megah di Bundaran HI Jelang Perayaan Tahun Baru",
-   "link": "https://www.cnbcindonesia.com/news/20261230102727-7-798338/potret-panggung-megah-di-bundaran-hi-jelang-perayaan-tahun-baru",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-30T05:30:37Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/12/30/suasana-persiapan-perayaan-malam-pergantian-tahun-menuju-2027-mulai-terlihat-di-kawasan-bundaran-hotel-indonesia-hi-jakarta-ra-1798601009718_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "Video: Wapres Amran Ungkap Penyebab Investasi Rp9.800 T Yang Mandek",
-   "link": "https://www.cnbcindonesia.com/news/20261230082246-8-798274/video-wapres-amran-ungkap-penyebab-investasi-rp9800-t-yang-mandek",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-30T05:30:03Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/12/30/wapres-amran-panggil-pimpinan-bp-bumn-dan-dirut-bumn-bahas-investasi-1798604249518_169.png?w=1200&q=90"
-  },
-  {
-   "title": "Kaleidoskop 2026: UU baru yang disahkan",
-   "link": "https://www.antaranews.com/infografik/5942456/kaleidoskop-2026-uu-baru-yang-disahkan",
+   "title": "OJK teruskan reformasi pasar modal perkuat transparansi dan pengawasan",
+   "link": "https://www.antaranews.com/video/5943416/ojk-teruskan-reformasi-pasar-modal-perkuat-transparansi-dan-pengawasan",
    "source": "ANTARA",
    "cats": [
-    "Terkini"
+    "Terkini",
+    "Bursa"
    ],
-   "published": "2026-12-30T05:30:00Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/20261230-Kaleidoskop-2026-UU-baru-yang-disahkan.jpg"
+   "published": "2026-12-30T13:25:57Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/AB_OJK-TERUSKAN-REFORMASI-PASAR-MODAL-PERKUAT-TRANSPARANSI-DAN-PENGAWASAN.jpg"
   },
   {
-   "title": "Gerakan Non-Blok kecam serangan AS terhadap Kuba, serukan penghentian",
-   "link": "https://www.antaranews.com/berita/5942489/gerakan-non-blok-kecam-serangan-as-terhadap-kuba-serukan-penghentian",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-30T05:25:22Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/thumbs_b_c_9ef4d6ad40710dc7ffa9f8578b324df2.jpg"
-  },
-  {
-   "title": "Polisi tutup sejumlah akses jalan di Kuta Utara saat malam Tahun Baru",
-   "link": "https://www.antaranews.com/berita/5942486/polisi-tutup-sejumlah-akses-jalan-di-kuta-utara-saat-malam-tahun-baru",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-30T05:24:33Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1001845109.jpg"
-  },
-  {
-   "title": "Pemerintah jaga 5 juta lapangan kerja lewat penetapan batas tarif AS",
-   "link": "https://www.antaranews.com/berita/5942483/pemerintah-jaga-5-juta-lapangan-kerja-lewat-penetapan-batas-tarif-as",
+   "title": "Pertamina respons keluhan wisman soal takaran SPBU di Kota Malang",
+   "link": "https://www.antaranews.com/berita/5943419/pertamina-respons-keluhan-wisman-soal-takaran-spbu-di-kota-malang",
    "source": "ANTARA",
    "cats": [
     "Terkini",
     "Ekonomi"
    ],
-   "published": "2026-12-30T05:23:09Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000841303.jpg"
+   "published": "2026-12-30T13:15:08Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1001713583.jpg"
   },
   {
-   "title": "Rupiah Terpuruk, Pemerintah Cegah Harga Bahan Pokok Naik Gila-gilaan",
-   "link": "https://www.cnbcindonesia.com/market/20261230110423-17-798361/rupiah-terpuruk-pemerintah-cegah-harga-bahan-pokok-naik-gila-gilaan",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-30T05:20:38Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/12/29/menteri-koordinator-bidang-perekonomian-airlangga-hartarto-1798525246499_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "Ekonom: Ketepatan sasaran subsidi energi perlu diprioritaskan di 2027",
-   "link": "https://www.antaranews.com/berita/5942471/ekonom-ketepatan-sasaran-subsidi-energi-perlu-diprioritaskan-di-2027",
+   "title": "China akan stop subsidi mobil bensin, perluas dukungan untuk NEV",
+   "link": "https://otomotif.antaranews.com/berita/5943413/china-akan-stop-subsidi-mobil-bensin-perluas-dukungan-untuk-nev",
    "source": "ANTARA",
    "cats": [
     "Terkini",
     "Ekonomi"
    ],
-   "published": "2026-12-30T05:17:05Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/10/05/IMG_20261005_091957.jpg"
+   "published": "2026-12-30T13:14:06Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/08/22/Chengdu-Motor-Show-2026-220826-xb-1.jpg"
   },
   {
-   "title": "Jasa Marga: Arus Natal terkendali, Jakarta-Semarang 5 jam 19 menit",
-   "link": "https://www.antaranews.com/berita/5942459/jasa-marga-arus-natal-terkendali-jakarta-semarang-5-jam-19-menit",
+   "title": "Pertamina Patra Niaga pastikan standar pelayanan SPBU selalu terjaga",
+   "link": "https://www.antaranews.com/berita/5943404/pertamina-patra-niaga-pastikan-standar-pelayanan-spbu-selalu-terjaga",
    "source": "ANTARA",
    "cats": [
-    "Terkini",
     "Ekonomi"
    ],
-   "published": "2026-12-30T05:14:05Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000252416.jpg"
+   "published": "2026-12-30T13:08:12Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000511653.jpg"
   },
   {
-   "title": "Nasabah PNM Mekaar manfaatkan Nataru dan KPPS kembangkan usaha",
-   "link": "https://www.antaranews.com/berita/5942453/nasabah-pnm-mekaar-manfaatkan-nataru-dan-kpps-kembangkan-usaha",
+   "title": "KAI Daop 6 berlakukan BLB 30 KA jarak jauh di Stasiun Lempuyangan",
+   "link": "https://www.antaranews.com/berita/5943383/kai-daop-6-berlakukan-blb-30-ka-jarak-jauh-di-stasiun-lempuyangan",
    "source": "ANTARA",
    "cats": [
-    "Terkini",
     "Ekonomi"
    ],
-   "published": "2026-12-30T05:12:57Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/pnmciguha.jpeg"
+   "published": "2026-12-30T12:50:49Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000428913.jpg"
   },
   {
-   "title": "Video: Perdagangan Akhir 2026, IHSG Labil dan Rupiah Dekati Rp18.500/USD",
-   "link": "https://www.cnbcindonesia.com/market/20261230111313-19-798365/video-perdagangan-akhir-2026-ihsg-labil-rupiah-dekati-rp18500-usd",
+   "title": "Warga RI makin melek investasi, jumlah investor pasar modal tembus 35,9 juta hingga akhir 2026",
+   "link": "https://www.antaranews.com/foto/5943371/warga-ri-makin-melek-investasi-jumlah-investor-pasar-modal-tembus-359-juta-hingga-akhir-2026",
+   "source": "ANTARA",
+   "cats": [
+    "Bursa"
+   ],
+   "published": "2026-12-30T12:44:46Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/Penutupan-perdagangan-Bursa-Efek-Indonesia-tahun-2026-301226-MRH-9.jpg"
+  },
+  {
+   "title": "Pemerintah diminta siapkan masa transisi aturan baru PNBP",
+   "link": "https://www.antaranews.com/berita/5943368/pemerintah-diminta-siapkan-masa-transisi-aturan-baru-pnbp",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-30T12:44:25Z",
+   "image": "https://img.antaranews.com/cache/800x533/2020/11/13/InShot_20200910_104834146.jpg"
+  },
+  {
+   "title": "Pupuk Indonesia pasok pupuk subsidi ke 127 KDKMP di Garut",
+   "link": "https://www.antaranews.com/berita/5943344/pupuk-indonesia-pasok-pupuk-subsidi-ke-127-kdkmp-di-garut",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-30T12:28:56Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/IMG_20261230_180635.jpg"
+  },
+  {
+   "title": "Penyaluran KUR di Sulsel capai Rp18,72 triliun per November 2026",
+   "link": "https://www.antaranews.com/berita/5943332/penyaluran-kur-di-sulsel-capai-rp1872-triliun-per-november-2026",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-30T12:27:20Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/ImgResizer_Crop_IMG_20260804_140932_561.jpg"
+  },
+  {
+   "title": "Prabowo Utus Menko Airlangga Buka Perdagangan Bursa di 2027",
+   "link": "https://www.cnbcindonesia.com/market/20261230191328-17-798563/prabowo-utus-menko-airlangga-buka-perdagangan-bursa-di-2027",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-30T05:04:37Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/12/30/hari-perdagangan-terakhir-2026-ihsg-labil-rupiah-dekati-rp-18500-per-usd-1798604090746_169.png?w=1200&q=90"
+   "published": "2026-12-30T12:25:28Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/30/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-saat-sesi-akhir-perdagangan-pasar-modal-tahun-2026-di-gedung-bur-1798626121316_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "IHSG Menguat 0,52% ke Level 5.147,22 pada Akhir Sesi I",
-   "link": "https://www.cnbcindonesia.com/market/20261230114553-17-798391/ihsg-menguat-052-ke-level-514722-pada-akhir-sesi-i",
+   "title": "ASDP: Arus penumpang di penyeberangan nasional meningkat 11 persen",
+   "link": "https://www.antaranews.com/berita/5943326/asdp-arus-penumpang-di-penyeberangan-nasional-meningkat-11-persen",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-30T12:24:17Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/20261230_173214-0.jpg"
+  },
+  {
+   "title": "PMK baru atur Menkeu bisa tetapkan tarif PNBP-blokir layanan penunggak",
+   "link": "https://www.antaranews.com/berita/5943320/pmk-baru-atur-menkeu-bisa-tetapkan-tarif-pnbp-blokir-layanan-penunggak",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-30T12:23:13Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/15/WhatsApp-Image-2026-12-15-at-13.32.05-1.jpeg"
+  },
+  {
+   "title": "PLN Mobile layani 832.879 transaksi pelanggan di Tanah Papua",
+   "link": "https://www.antaranews.com/berita/5943314/pln-mobile-layani-832879-transaksi-pelanggan-di-tanah-papua",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-30T12:19:56Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1002573674.jpg"
+  },
+  {
+   "title": "OJK Buka Peluang Telusuri Dana Rp10,6 T dari Manipulasi Saham DSSA",
+   "link": "https://www.cnbcindonesia.com/market/20261230190328-17-798561/ojk-buka-peluang-telusuri-dana-rp106-t-dari-manipulasi-saham-dssa",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-30T05:00:14Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/10/16/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-bursa-efek-indonesia-jakarta-jumat-16102026-cnbc-indonesiamuh-1792123862066_169.jpeg?w=1200&q=90"
+   "published": "2026-12-30T12:15:08Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/30/kepala-eksekutif-pengawas-pasar-modal-keuangan-derivatif-dan-bursa-karbon-ojk-hasan-fawzi-menyampaikan-laporan-saat-penutupan--1798623323191_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Airlangga bidik investasi KEK Gresik tembus Rp100 triliun pada 2029",
+   "link": "https://www.antaranews.com/berita/5943293/airlangga-bidik-investasi-kek-gresik-tembus-rp100-triliun-pada-2029",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-30T12:12:43Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000841727.jpg"
+  },
+  {
+   "title": "OJK: Tak ada ruang praktik manipulatif di pasar modal RI",
+   "link": "https://www.antaranews.com/berita/5943269/ojk-tak-ada-ruang-praktik-manipulatif-di-pasar-modal-ri",
+   "source": "ANTARA",
+   "cats": [
+    "Bursa"
+   ],
+   "published": "2026-12-30T11:57:27Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/WhatsApp-Image-2026-12-30-at-14.22.38_edit_129725244208329_1.jpg"
+  },
+  {
+   "title": "IHSG Rabu sore ditutup menguat 0,60 persen ke posisi 5.151,49",
+   "link": "https://www.antaranews.com/berita/5943035/ihsg-rabu-sore-ditutup-menguat-060-persen-ke-posisi-515149",
+   "source": "ANTARA",
+   "cats": [
+    "Bursa"
+   ],
+   "published": "2026-12-30T10:06:19Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/10/21/IHSG-di-buka-menguat-20102026-gp-1.jpg"
+  },
+  {
+   "title": "OJK rampungkan 49 subprogram reformasi pasar modal",
+   "link": "https://www.antaranews.com/berita/5942762/ojk-rampungkan-49-subprogram-reformasi-pasar-modal",
+   "source": "ANTARA",
+   "cats": [
+    "Bursa"
+   ],
+   "published": "2026-12-30T08:13:08Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/WhatsApp-Image-2026-12-30-at-14.22.38_edit_129725244208329.jpg"
+  },
+  {
+   "title": "KSEI catat jumlah investor pasar modal tembus 35,97 juta pada 2026",
+   "link": "https://www.antaranews.com/berita/5942648/ksei-catat-jumlah-investor-pasar-modal-tembus-3597-juta-pada-2026",
+   "source": "ANTARA",
+   "cats": [
+    "Bursa"
+   ],
+   "published": "2026-12-30T07:23:44Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/622d358a-64e6-4f02-993c-bde2861bc858.jpeg"
+  },
+  {
+   "title": "Great Institute nilai penegakan hukum kunci pulihkan pasar modal",
+   "link": "https://www.antaranews.com/berita/5942642/great-institute-nilai-penegakan-hukum-kunci-pulihkan-pasar-modal",
+   "source": "ANTARA",
+   "cats": [
+    "Bursa"
+   ],
+   "published": "2026-12-30T07:21:28Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/10/IHSG-Akhir-Pekan-220618-sgd-2.jpg"
+  },
+  {
+   "title": "BEI fokus benahi transparansi hingga tata kelola pasar modal pada 2027",
+   "link": "https://www.antaranews.com/berita/5942573/bei-fokus-benahi-transparansi-hingga-tata-kelola-pasar-modal-pada-2027",
+   "source": "ANTARA",
+   "cats": [
+    "Bursa"
+   ],
+   "published": "2026-12-30T06:48:19Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/bb41b609-5f47-4d65-880d-aa9727abf285.jpeg"
   },
   {
    "title": "OJK: Fondasi pasar modal RI sepanjang 2026 tetap kuat",
@@ -277,16 +386,6 @@ window.NEWS_DATA = {
    ],
    "published": "2026-12-30T04:47:41Z",
    "image": "https://img.antaranews.com/cache/800x533/2026/12/30/WhatsApp-Image-2026-12-30-at-11.25.54_edit_123588731080620.jpg"
-  },
-  {
-   "title": "Pemerintah kawal komitmen investasi Rp9.600 triliun BUMN hingga 2030",
-   "link": "https://www.antaranews.com/berita/5942420/pemerintah-kawal-komitmen-investasi-rp9600-triliun-bumn-hingga-2030",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-30T04:45:39Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000048987.jpg"
   },
   {
    "title": "IHSG Rabu pagi dibuka melemah 0,10 persen di level 5.115,28",
@@ -349,46 +448,6 @@ window.NEWS_DATA = {
    "image": "https://img.antaranews.com/cache/800x533/2026/12/18/ihsg-ditutup-menguat-2932775.jpg"
   },
   {
-   "title": "IHSG Senin ditutup melemah di tengah ketegangan serangan AS ke Kuba",
-   "link": "https://www.antaranews.com/berita/5940089/ihsg-senin-ditutup-melemah-di-tengah-ketegangan-serangan-as-ke-kuba",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-28T11:09:29Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/18/WhatsApp-Image-2026-12-18-at-21.06.38.jpeg"
-  },
-  {
-   "title": "BEI catat masih ada lima perusahaan yang antre IPO per 23 Desember",
-   "link": "https://www.antaranews.com/berita/5939753/bei-catat-masih-ada-lima-perusahaan-yang-antre-ipo-per-23-desember",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-28T08:14:13Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/18/WhatsApp-Image-2026-12-18-at-21.06.38.jpeg"
-  },
-  {
-   "title": "IHSG menguat terbatas di tengah pelemahan bursa Asia pascalibur Natal",
-   "link": "https://www.antaranews.com/berita/5939348/ihsg-menguat-terbatas-di-tengah-pelemahan-bursa-asia-pascalibur-natal",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-28T03:30:49Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/18/ihsg-ditutup-menguat-2932772.jpg"
-  },
-  {
-   "title": "IHSG Senin dibuka menguat 7 poin ke posisi 5.196,20",
-   "link": "https://ramadhan.antaranews.com/berita/5939291/ihsg-senin-dibuka-menguat-7-poin-ke-posisi-519620",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-28T02:07:30Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/18/ihsg-ditutup-menguat-2932775.jpg"
-  },
-  {
    "title": "Honor Play 11m hadir dengan baterai 7.500 mAh, ini spesifikasinya",
    "link": "https://www.antaranews.com/berita/5939192/honor-play-11m-hadir-dengan-baterai-7500-mah-ini-spesifikasinya",
    "source": "ANTARA",
@@ -407,46 +466,6 @@ window.NEWS_DATA = {
    ],
    "published": "2026-12-27T12:29:27Z",
    "image": "https://img.antaranews.com/cache/800x533/2026/12/10/IMG_5626.JPG.jpeg"
-  },
-  {
-   "title": "GP Ansor: Indonesia Emas 2045 ditentukan ekonomi tumbuh dan SDM unggul",
-   "link": "https://www.antaranews.com/berita/5935358/gp-ansor-indonesia-emas-2045-ditentukan-ekonomi-tumbuh-dan-sdm-unggul",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-23T17:09:31Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/23/IMG-20261223-WA0054.jpg"
-  },
-  {
-   "title": "OJK denda Rp10,1 miliar ke 3 perusahaan efek dan 8 pihak terkait DSSA",
-   "link": "https://www.antaranews.com/berita/5934875/ojk-denda-rp101-miliar-ke-3-perusahaan-efek-dan-8-pihak-terkait-dssa",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-23T12:20:18Z",
-   "image": "https://img.antaranews.com/cache/800x533/2025/11/04/logo-ojk.jpg"
-  },
-  {
-   "title": "IHSG ditutup menguat didorong ekspektasi \"rally\" jelang akhir tahun",
-   "link": "https://www.antaranews.com/berita/5934710/ihsg-ditutup-menguat-didorong-ekspektasi-rally-jelang-akhir-tahun",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-23T10:45:20Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/18/ihsg-ditutup-menguat-2932772.jpg"
-  },
-  {
-   "title": "Pekerja penerbangan siap menyukseskan layanan Angkutan Nataru",
-   "link": "https://www.antaranews.com/berita/5934494/pekerja-penerbangan-siap-menyukseskan-layanan-angkutan-nataru",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-23T09:25:02Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/23/1000654298.jpg"
   }
  ]
 };
