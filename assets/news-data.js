@@ -1,276 +1,302 @@
 /* Dibuat otomatis oleh scripts/update_news.py. Jangan diedit manual. */
 window.NEWS_DATA = {
- "updated": "2026-12-29T19:50:08Z",
+ "updated": "2026-12-30T05:54:12Z",
  "items": [
   {
-   "title": "LRT Jakarta catat penumpang sepanjang 2026 capai 2.115.042 orang",
-   "link": "https://www.antaranews.com/berita/5942099/lrt-jakarta-catat-penumpang-sepanjang-2026-capai-2115042-orang",
+   "title": "Creativers 2027 disiapkan untuk dukung pelajar SMK kembangkan gim",
+   "link": "https://www.antaranews.com/berita/5942510/creativers-2027-disiapkan-untuk-dukung-pelajar-smk-kembangkan-gim",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-29T19:32:56Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/28/Stasiun-LRT-Proklamasi-dan-Matraman-resmi-beroperasi-281226-ab-5.jpg"
+   "published": "2026-12-30T05:51:52Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000698262.jpg"
   },
   {
-   "title": "Pemprov Sumbar perkuat kesiapsiagaan wisata jelang tahun baru",
-   "link": "https://www.antaranews.com/video/5942093/pemprov-sumbar-perkuat-kesiapsiagaan-wisata-jelang-tahun-baru",
+   "title": "Isu Harga BBM Pertalite Naik Rp12.000/Liter, Ini Kata Dirut Pertamina",
+   "link": "https://www.cnbcindonesia.com/news/20261230120146-4-798404/isu-harga-bbm-pertalite-naik-rp12000-liter-ini-kata-dirut-pertamina",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-30T05:51:05Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/01/09/dirut-pertamina-simon-aloysius-mantiri-sambangi-kantor-menkeu-purbaya-1767942427209_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Berkat Investor Ritel, Transaksi Harian Bursa Rp18,9 T di 2026",
+   "link": "https://www.cnbcindonesia.com/market/20261230112715-17-798375/berkat-investor-ritel-transaksi-harian-bursa-rp189-t-di-2026",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-30T05:50:15Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/10/16/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-bursa-efek-indonesia-jakarta-jumat-16102026-cnbc-indonesiamuh-1792123965730_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Prabowo, Kabinet MP, dan Isu Komunikasi",
+   "link": "https://www.antaranews.com/berita/5942507/prabowo-kabinet-mp-dan-isu-komunikasi",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-29T19:15:05Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/PEMPROV-SUMBAR-PERKUAT-KESIAPSIAGAAN-WISATA-JELANG-TAHUN-BARU.jpg"
+   "published": "2026-12-30T05:48:51Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/duuuuuhds.jpg"
   },
   {
-   "title": "Sejumlah ARMY antusias live viewing konser BTS di bioskop Jakarta",
-   "link": "https://www.antaranews.com/video/5942081/sejumlah-army-antusias-live-viewing-konser-bts-di-bioskop-jakarta",
+   "title": "Akhir Sesi I IHSG Hijau, Tapi Asing Banyak Lepas 10 Saham Ini",
+   "link": "https://www.cnbcindonesia.com/market/20261230124339-17-798402/akhir-sesi-i-ihsg-hijau-tapi-asing-banyak-lepas-10-saham-ini",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-30T05:47:13Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/10/28/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-gedung-bursa-efek-indonesia-bei-jakarta-rabu-28102026-1793171038398_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Airlangga Beberkan Impor Migas Defisit US$27,76 M Jadi Beban Rupiah",
+   "link": "https://www.cnbcindonesia.com/market/20261230111242-17-798364/airlangga-beberkan-impor-migas-defisit-us-2776-m-jadi-beban-rupiah",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-30T05:45:45Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/01/rapat-koordinasi-pusat-dan-daerah-rakorpusda-pertumbuhan-ekonomi-tahun-2026-bertajuk-sinergi-kebijakan-pusat-dan-daerah-dalam--1796104245636_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Video:Karhutla 2026 Bikin 12,5 Juta Warga RI-Singapura Kena Kabut Asap",
+   "link": "https://www.cnbcindonesia.com/news/20261230105606-8-798356/videokarhutla-2026-bikin-125-juta-warga-ri-singapura-kena-kabut-asap",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-30T05:40:05Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/30/karhutla-2026-bikin-125-juta-warga-ri-malaysia-singapura-terdampak-kabut-asap-1798603267670_169.png?w=1200&q=90"
+  },
+  {
+   "title": "Asing Catat Net Buy Rp263 M di Sesi I, Saham Bank Jadi Buruan",
+   "link": "https://www.cnbcindonesia.com/market/20261230123243-17-798394/asing-catat-net-buy-rp263-m-di-sesi-i-saham-bank-jadi-buruan",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-30T05:37:01Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/10/19/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-gedung-bursa-efek-indonesia-bei-jakarta-senin-19102026-1792382404350_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Presiden Brasil desak aksi Dewan Keamanan PBB usai serangan AS ke Kuba",
+   "link": "https://www.antaranews.com/berita/5942504/presiden-brasil-desak-aksi-dewan-keamanan-pbb-usai-serangan-as-ke-kuba",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-29T19:03:30Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/SEJUMLAH-ARMY-ANTUSIAS-LIVE-VIEWING-KONSER-BTS-DI-BIOSKOP-JAKARTA.jpg"
+   "published": "2026-12-30T05:36:22Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/CjkinzN000012_20261229_CBMFN0A001.jpg"
   },
   {
-   "title": "ARMY Indonesia rasakan keseruan nonton konser BTS di stadion & bioskop",
-   "link": "https://www.antaranews.com/berita/5942090/army-indonesia-rasakan-keseruan-nonton-konser-bts-di-stadion-bioskop",
+   "title": "Dolar Nyaris Rp18.500, Menko Ekonomi: Kami Paham Kekhawatiran Rakyat",
+   "link": "https://www.cnbcindonesia.com/market/20261230112031-17-798370/dolar-nyaris-rp18500-menko-ekonomi-kami-paham-kekhawatiran-rakyat",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-30T05:35:31Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/11/25/menteri-koordinator-bidang-perekonomian-selaku-ketua-pelaksana-tim-nasional-oecd-airlangga-hartarto-memimpin-rapat-koordinasi--1795591252442_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "PLN IP: Pengembangan PLTP Ulubelu-Lahendong optimalkan panas bumi RI",
+   "link": "https://www.antaranews.com/berita/5942501/pln-ip-pengembangan-pltp-ulubelu-lahendong-optimalkan-panas-bumi-ri",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini",
+    "Ekonomi"
+   ],
+   "published": "2026-12-30T05:35:20Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000511355.jpg"
+  },
+  {
+   "title": "KAI Commuter larang penumpang bawa petasan dan kembang api",
+   "link": "https://www.antaranews.com/berita/5942498/kai-commuter-larang-penumpang-bawa-petasan-dan-kembang-api",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-29T18:43:32Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/2a603f78-54e4-4c2d-85c9-cc893a6345f4.jpeg"
+   "published": "2026-12-30T05:33:06Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000952816.jpg"
   },
   {
-   "title": "MA catat pelanggaran hakim dan aparatur turun pada 2026",
-   "link": "https://www.antaranews.com/berita/5942087/ma-catat-pelanggaran-hakim-dan-aparatur-turun-pada-2026",
+   "title": "Wapres Amran dijadwalkan kunjungi Papua pada awal Januari",
+   "link": "https://www.antaranews.com/berita/5942495/wapres-amran-dijadwalkan-kunjungi-papua-pada-awal-januari",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-29T18:07:24Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000047952.jpg"
+   "published": "2026-12-30T05:32:36Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000048990.jpg"
   },
   {
-   "title": "Emery sebut laga kontra Liverpool jadi ujian besar bagi Aston Villa",
-   "link": "https://www.antaranews.com/berita/5942084/emery-sebut-laga-kontra-liverpool-jadi-ujian-besar-bagi-aston-villa",
+   "title": "NHTSA selidiki jutaan unit kendaraan Tesla akibat gagang pintu",
+   "link": "https://otomotif.antaranews.com/berita/5942492/nhtsa-selidiki-jutaan-unit-kendaraan-tesla-akibat-gagang-pintu",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini",
+    "Ekonomi"
+   ],
+   "published": "2026-12-30T05:30:53Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/09/14/HMPZIlvaAAAbWAK.jpg"
+  },
+  {
+   "title": "Potret Panggung Megah di Bundaran HI Jelang Perayaan Tahun Baru",
+   "link": "https://www.cnbcindonesia.com/news/20261230102727-7-798338/potret-panggung-megah-di-bundaran-hi-jelang-perayaan-tahun-baru",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-30T05:30:37Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/30/suasana-persiapan-perayaan-malam-pergantian-tahun-menuju-2027-mulai-terlihat-di-kawasan-bundaran-hotel-indonesia-hi-jakarta-ra-1798601009718_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Video: Wapres Amran Ungkap Penyebab Investasi Rp9.800 T Yang Mandek",
+   "link": "https://www.cnbcindonesia.com/news/20261230082246-8-798274/video-wapres-amran-ungkap-penyebab-investasi-rp9800-t-yang-mandek",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-30T05:30:03Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/30/wapres-amran-panggil-pimpinan-bp-bumn-dan-dirut-bumn-bahas-investasi-1798604249518_169.png?w=1200&q=90"
+  },
+  {
+   "title": "Kaleidoskop 2026: UU baru yang disahkan",
+   "link": "https://www.antaranews.com/infografik/5942456/kaleidoskop-2026-uu-baru-yang-disahkan",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-29T18:05:39Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/26/20261221-unai-emery-01.jpg"
+   "published": "2026-12-30T05:30:00Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/20261230-Kaleidoskop-2026-UU-baru-yang-disahkan.jpg"
   },
   {
-   "title": "Indonesia Raya warnai konser BTS ditayangkan bioskop sejumlah negara",
-   "link": "https://www.antaranews.com/berita/5942078/indonesia-raya-warnai-konser-bts-ditayangkan-bioskop-sejumlah-negara",
+   "title": "Gerakan Non-Blok kecam serangan AS terhadap Kuba, serukan penghentian",
+   "link": "https://www.antaranews.com/berita/5942489/gerakan-non-blok-kecam-serangan-as-terhadap-kuba-serukan-penghentian",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-29T18:00:55Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/4441eef9-b6ef-431a-8160-10524a70711f.jpeg"
+   "published": "2026-12-30T05:25:22Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/thumbs_b_c_9ef4d6ad40710dc7ffa9f8578b324df2.jpg"
   },
   {
-   "title": "Dirjen Imigrasi pastikan kelancaran layanan keimigrasian Bandara Bali",
-   "link": "https://www.antaranews.com/video/5942057/dirjen-imigrasi-pastikan-kelancaran-layanan-keimigrasian-bandara-bali",
+   "title": "Polisi tutup sejumlah akses jalan di Kuta Utara saat malam Tahun Baru",
+   "link": "https://www.antaranews.com/berita/5942486/polisi-tutup-sejumlah-akses-jalan-di-kuta-utara-saat-malam-tahun-baru",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-29T17:54:15Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/SANS_DIRJEN-IMIGRASI-PASTIKAN-KELANCARAN-LAYANAN-KEIMIGRASIAN-BANDARA-BALI.jpg"
+   "published": "2026-12-30T05:24:33Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1001845109.jpg"
   },
   {
-   "title": "Pemko Pariaman salurkan 31 alsintan Kementan untuk 23 kelompok tani",
-   "link": "https://www.antaranews.com/video/5942075/pemko-pariaman-salurkan-31-alsintan-kementan-untuk-23-kelompok-tani",
+   "title": "Pemerintah jaga 5 juta lapangan kerja lewat penetapan batas tarif AS",
+   "link": "https://www.antaranews.com/berita/5942483/pemerintah-jaga-5-juta-lapangan-kerja-lewat-penetapan-batas-tarif-as",
    "source": "ANTARA",
    "cats": [
-    "Terkini"
+    "Terkini",
+    "Ekonomi"
    ],
-   "published": "2026-12-29T17:49:55Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/SANS_PEMKO-PARIAMAN-SALURKAN-31-ALSINTAN-KEMENTAN-UNTUK-23-KELOMPOK-TANI.jpg"
+   "published": "2026-12-30T05:23:09Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000841303.jpg"
   },
   {
-   "title": "Timsel buka pendaftaran calon anggota KPU-Bawaslu, publik bisa awasi",
-   "link": "https://www.antaranews.com/video/5942069/timsel-buka-pendaftaran-calon-anggota-kpu-bawaslu-publik-bisa-awasi",
+   "title": "Rupiah Terpuruk, Pemerintah Cegah Harga Bahan Pokok Naik Gila-gilaan",
+   "link": "https://www.cnbcindonesia.com/market/20261230110423-17-798361/rupiah-terpuruk-pemerintah-cegah-harga-bahan-pokok-naik-gila-gilaan",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-30T05:20:38Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/29/menteri-koordinator-bidang-perekonomian-airlangga-hartarto-1798525246499_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Ekonom: Ketepatan sasaran subsidi energi perlu diprioritaskan di 2027",
+   "link": "https://www.antaranews.com/berita/5942471/ekonom-ketepatan-sasaran-subsidi-energi-perlu-diprioritaskan-di-2027",
    "source": "ANTARA",
    "cats": [
-    "Terkini"
+    "Terkini",
+    "Ekonomi"
    ],
-   "published": "2026-12-29T17:44:06Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/TIMSEL-BUKA-PENDAFTARAN-CALON-ANGGOTA-KPU-BAWASLU-PUBLIK-BISA-AWASI_1.jpg"
+   "published": "2026-12-30T05:17:05Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/10/05/IMG_20261005_091957.jpg"
   },
   {
-   "title": "Chelsea siap hadapi Ipswich Town meski kehilangan tiga pemain belakang",
-   "link": "https://www.antaranews.com/berita/5942072/chelsea-siap-hadapi-ipswich-town-meski-kehilangan-tiga-pemain-belakang",
+   "title": "Jasa Marga: Arus Natal terkendali, Jakarta-Semarang 5 jam 19 menit",
+   "link": "https://www.antaranews.com/berita/5942459/jasa-marga-arus-natal-terkendali-jakarta-semarang-5-jam-19-menit",
    "source": "ANTARA",
    "cats": [
-    "Terkini"
+    "Terkini",
+    "Ekonomi"
    ],
-   "published": "2026-12-29T17:38:16Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/08/08/chelsea-melawan-ac-milan-2837471.jpg"
+   "published": "2026-12-30T05:14:05Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000252416.jpg"
   },
   {
-   "title": "Iraola benahi penyelesaian akhir Liverpool jelang hadapi Aston Villa",
-   "link": "https://www.antaranews.com/berita/5942066/iraola-benahi-penyelesaian-akhir-liverpool-jelang-hadapi-aston-villa",
+   "title": "Nasabah PNM Mekaar manfaatkan Nataru dan KPPS kembangkan usaha",
+   "link": "https://www.antaranews.com/berita/5942453/nasabah-pnm-mekaar-manfaatkan-nataru-dan-kpps-kembangkan-usaha",
    "source": "ANTARA",
    "cats": [
-    "Terkini"
+    "Terkini",
+    "Ekonomi"
    ],
-   "published": "2026-12-29T17:28:41Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/08/17/AFP_20260809_C4A89C9_v1_MidRes_776527817.jpg"
+   "published": "2026-12-30T05:12:57Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/pnmciguha.jpeg"
   },
   {
-   "title": "MU harus tetap tenang meski sudah keluar dari zona degradasi",
-   "link": "https://www.antaranews.com/berita/5942063/mu-harus-tetap-tenang-meski-sudah-keluar-dari-zona-degradasi",
+   "title": "Video: Perdagangan Akhir 2026, IHSG Labil dan Rupiah Dekati Rp18.500/USD",
+   "link": "https://www.cnbcindonesia.com/market/20261230111313-19-798365/video-perdagangan-akhir-2026-ihsg-labil-rupiah-dekati-rp18500-usd",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-30T05:04:37Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/30/hari-perdagangan-terakhir-2026-ihsg-labil-rupiah-dekati-rp-18500-per-usd-1798604090746_169.png?w=1200&q=90"
+  },
+  {
+   "title": "IHSG Menguat 0,52% ke Level 5.147,22 pada Akhir Sesi I",
+   "link": "https://www.cnbcindonesia.com/market/20261230114553-17-798391/ihsg-menguat-052-ke-level-514722-pada-akhir-sesi-i",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-30T05:00:14Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/10/16/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-bursa-efek-indonesia-jakarta-jumat-16102026-cnbc-indonesiamuh-1792123862066_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "OJK: Fondasi pasar modal RI sepanjang 2026 tetap kuat",
+   "link": "https://www.antaranews.com/berita/5942423/ojk-fondasi-pasar-modal-ri-sepanjang-2026-tetap-kuat",
    "source": "ANTARA",
    "cats": [
-    "Terkini"
+    "Bursa"
    ],
-   "published": "2026-12-29T17:24:54Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/25/20261125-mauricio-pochettino-01_1.jpg"
+   "published": "2026-12-30T04:47:41Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/WhatsApp-Image-2026-12-30-at-11.25.54_edit_123588731080620.jpg"
   },
   {
-   "title": "Kepatuhan LHKPN MA capai 100 persen di Tahun 2026",
-   "link": "https://www.antaranews.com/berita/5942060/kepatuhan-lhkpn-ma-capai-100-persen-di-tahun-2026",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-29T17:24:15Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000047951.jpg"
-  },
-  {
-   "title": "Sudan 2026, jutaan warga pulang di tengah perang dan krisis ekonomi",
-   "link": "https://www.antaranews.com/berita/5942054/sudan-2026-jutaan-warga-pulang-di-tengah-perang-dan-krisis-ekonomi",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-29T17:16:25Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/CjkinzN000021_20261229_CBMFN0A001.jpg"
-  },
-  {
-   "title": "Bupati Bogor tiadakan CFN di Puncak demi geliat wisata dan UMKM",
-   "link": "https://www.antaranews.com/berita/5942021/bupati-bogor-tiadakan-cfn-di-puncak-demi-geliat-wisata-dan-umkm",
+   "title": "Pemerintah kawal komitmen investasi Rp9.600 triliun BUMN hingga 2030",
+   "link": "https://www.antaranews.com/berita/5942420/pemerintah-kawal-komitmen-investasi-rp9600-triliun-bumn-hingga-2030",
    "source": "ANTARA",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-29T16:48:03Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/1003635665.jpg"
+   "published": "2026-12-30T04:45:39Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000048987.jpg"
   },
   {
-   "title": "Kemenekraf bekali pelaku ekraf terdampak bencana kuasai pasar digital",
-   "link": "https://www.antaranews.com/berita/5942018/kemenekraf-bekali-pelaku-ekraf-terdampak-bencana-kuasai-pasar-digital",
+   "title": "IHSG Rabu pagi dibuka melemah 0,10 persen di level 5.115,28",
+   "link": "https://www.antaranews.com/berita/5942303/ihsg-rabu-pagi-dibuka-melemah-010-persen-di-level-511528",
    "source": "ANTARA",
    "cats": [
-    "Ekonomi"
+    "Bursa"
    ],
-   "published": "2026-12-29T16:43:37Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/385819.jpg"
-  },
-  {
-   "title": "Wamen ESDM pastikan BBM, LPG, listrik tahun baru di Gorontalo cukup",
-   "link": "https://www.antaranews.com/berita/5942006/wamen-esdm-pastikan-bbm-lpg-listrik-tahun-baru-di-gorontalo-cukup",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T16:31:21Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/WhatsApp-Image-2026-12-29-at-10.42.46-PM.jpeg"
-  },
-  {
-   "title": "Menteri Nusron sebut BPHTB sepanjang 2026 capai Rp24,17 triliun",
-   "link": "https://www.antaranews.com/berita/5941979/menteri-nusron-sebut-bphtb-sepanjang-2026-capai-rp2417-triliun",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T15:57:32Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/IMG_6008.jpeg"
-  },
-  {
-   "title": "Kementerian PU percepat penanganan darurat banjir di Pati dan Kudus",
-   "link": "https://www.antaranews.com/berita/5941961/kementerian-pu-percepat-penanganan-darurat-banjir-di-pati-dan-kudus",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T15:31:23Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/WhatsApp-Image-2026-12-29-at-21.00.02_edited.jpg"
-  },
-  {
-   "title": "Peruri perkuat kompetensi SDM untuk dukung transformasi bisnis digital",
-   "link": "https://www.antaranews.com/berita/5941955/peruri-perkuat-kompetensi-sdm-untuk-dukung-transformasi-bisnis-digital",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T15:27:48Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/7dc6367a-e19c-4512-8310-a2489b40869e.jpeg"
-  },
-  {
-   "title": "Pemerintah terbitkan keputusan bersama penugasan khusus PT SMF",
-   "link": "https://www.antaranews.com/berita/5941949/pemerintah-terbitkan-keputusan-bersama-penugasan-khusus-pt-smf",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T15:23:27Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/kuota-rumah-subsidi-tahun-2027-2938625.jpg"
-  },
-  {
-   "title": "Sebanyak 541 ribu kendaraan masuk Jakarta pada H+1 s.d. H+3 Natal",
-   "link": "https://www.antaranews.com/berita/5941913/sebanyak-541-ribu-kendaraan-masuk-jakarta-pada-h-1-sd-h-3-natal",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T14:56:22Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/WhatsApp-Image-2026-12-29-at-15.23.30_edited.jpg"
-  },
-  {
-   "title": "Pemerintah percepat penataan RTRW guna dukung investasi nasional",
-   "link": "https://www.antaranews.com/berita/5941910/pemerintah-percepat-penataan-rtrw-guna-dukung-investasi-nasional",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T14:51:13Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/IMG_6009.jpeg"
-  },
-  {
-   "title": "PLN Suluttenggo siagakan ratusan kendaraan operasional Tahun Baru",
-   "link": "https://www.antaranews.com/berita/5941907/pln-suluttenggo-siagakan-ratusan-kendaraan-operasional-tahun-baru",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T14:47:24Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/WhatsApp-Image-2026-12-28-at-18.32.42.jpeg"
-  },
-  {
-   "title": "Kementerian ATR/BPN intervensi 423 RDTR pada 2026 permudah perizinan",
-   "link": "https://www.antaranews.com/berita/5941874/kementerian-atr-bpn-intervensi-423-rdtr-pada-2026-permudah-perizinan",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T14:28:04Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/IMG_6520.jpeg"
-  },
-  {
-   "title": "PLN alokasi 6.000 unit bantuan BPBL untuk warga kurang mampu di Aceh",
-   "link": "https://www.antaranews.com/berita/5941871/pln-alokasi-6000-unit-bantuan-bpbl-untuk-warga-kurang-mampu-di-aceh",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T14:27:31Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/385120.jpg"
+   "published": "2026-12-30T02:08:39Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/18/ihsg-ditutup-menguat-2932772.jpg"
   },
   {
    "title": "Mirae Asset proyeksikan IHSG 2027 tembus 5.800",
@@ -281,36 +307,6 @@ window.NEWS_DATA = {
    ],
    "published": "2026-12-29T14:07:38Z",
    "image": "https://img.antaranews.com/cache/800x533/2026/12/19/1491.jpg"
-  },
-  {
-   "title": "Sumbar salurkan POC untuk tingkatkan produktivitas sawah",
-   "link": "https://www.antaranews.com/berita/5941835/sumbar-salurkan-poc-untuk-tingkatkan-produktivitas-sawah",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T14:02:09Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/1001160103.jpg"
-  },
-  {
-   "title": "Kemenperin: Sertifikasi halal upaya pacu nilai tambah produk industri",
-   "link": "https://www.antaranews.com/berita/5941802/kemenperin-sertifikasi-halal-upaya-pacu-nilai-tambah-produk-industri",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T13:38:27Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/2-21.jpeg"
-  },
-  {
-   "title": "Kementan perkuat kemitraan perkebunan demi kesejahteraan pekebun",
-   "link": "https://www.antaranews.com/berita/5941778/kementan-perkuat-kemitraan-perkebunan-demi-kesejahteraan-pekebun",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-29T13:30:09Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/IMG_6185.jpeg"
   },
   {
    "title": "IHSG Selasa sore ditutup melemah 1,03 persen di level 5.120,60",
@@ -451,26 +447,6 @@ window.NEWS_DATA = {
    ],
    "published": "2026-12-23T09:25:02Z",
    "image": "https://img.antaranews.com/cache/800x533/2026/12/23/1000654298.jpg"
-  },
-  {
-   "title": "BEI temukan indikasi manipulasi transaksi saham FUJI, CASA, dan NSSS",
-   "link": "https://www.antaranews.com/berita/5933888/bei-temukan-indikasi-manipulasi-transaksi-saham-fuji-casa-dan-nsss",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-23T03:45:47Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/18/WhatsApp-Image-2026-12-18-at-21.06.38.jpeg"
-  },
-  {
-   "title": "IHSG Rabu diprediksi melemah terbatas jelang rilis data inflasi PCE AS",
-   "link": "https://www.antaranews.com/berita/5933864/ihsg-rabu-diprediksi-melemah-terbatas-jelang-rilis-data-inflasi-pce-as",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-23T03:29:38Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/18/ihsg-ditutup-menguat-2932775.jpg"
   }
  ]
 };
