@@ -1,248 +1,301 @@
 /* Dibuat otomatis oleh scripts/update_news.py. Jangan diedit manual. */
 window.NEWS_DATA = {
- "updated": "2026-12-30T23:28:42Z",
+ "updated": "2026-12-31T05:55:38Z",
  "items": [
   {
-   "title": "2026 Kelabu, Begini Strategi OJK-BEI Bikin Investor Tenang di 2027",
-   "link": "https://www.cnbcindonesia.com/market/20261230231513-17-798589/2026-kelabu-begini-strategi-ojk-bei-bikin-investor-tenang-di-2027",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-30T23:20:13Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/12/30/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-saat-sesi-akhir-perdagangan-pasar-modal-tahun-2026-di-gedung-bur-1798626116960_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "Korea Selatan tetapkan rencana dasar pemajuan humaniora",
-   "link": "https://www.antaranews.com/berita/5943728/korea-selatan-tetapkan-rencana-dasar-pemajuan-humaniora",
+   "title": "BLT Dana Desa 2027: Syarat penerima, nominal, dan cara ceknya",
+   "link": "https://www.antaranews.com/berita/5944070/blt-dana-desa-2027-syarat-penerima-nominal-dan-cara-ceknya",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-30T23:17:01Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/11/25/pembukaan-lintas-bookstore-di-jakarta-2914275.jpg"
+   "published": "2026-12-31T05:54:19Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/10/13/Portal-1200x800-24.jpg"
   },
   {
-   "title": "Kim Jong Un Sebut Serangan AS ke Kuba sebagai Aksi Barbar, tapi...",
-   "link": "https://www.cnbcindonesia.com/news/20261230150409-4-798479/kim-jong-un-sebut-serangan-as-ke-kuba-sebagai-aksi-barbar-tapi",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-30T23:05:00Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/10/24/china-northkorea-1792834643208_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "Liverpool berhasil \"comeback\" 5-2 di kandang Aston Villa",
-   "link": "https://www.antaranews.com/berita/5943725/liverpool-berhasil-comeback-5-2-di-kandang-aston-villa",
+   "title": "Kemkomdigi bentuk tim khusus lindungi paparan ekstremisme digital anak",
+   "link": "https://www.antaranews.com/berita/5944067/kemkomdigi-bentuk-tim-khusus-lindungi-paparan-ekstremisme-digital-anak",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-30T23:04:33Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1000105278.jpg"
+   "published": "2026-12-31T05:53:04Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/28/IMG_8108.jpg"
   },
   {
-   "title": "Kaleidoskop 2026: Optimisme akhir tahun pasar modal Indonesia",
-   "link": "https://www.antaranews.com/infografik/5943722/kaleidoskop-2026-optimisme-akhir-tahun-pasar-modal-indonesia",
+   "title": "8 penyebab seseorang malas membaca menurut psikologi",
+   "link": "https://www.antaranews.com/berita/5944064/8-penyebab-seseorang-malas-membaca-menurut-psikologi",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-31T05:51:41Z",
+   "image": "https://img.antaranews.com/cache/800x533/2024/10/15/pexels-aline-viana-prado-2465877.jpg"
+  },
+  {
+   "title": "Resmi Gelar RUPS, Ini Susunan Terbaru Direksi dan Komisaris PLN",
+   "link": "https://www.cnbcindonesia.com/news/20261231124456-4-798775/resmi-gelar-rups-ini-susunan-terbaru-direksi-komisaris-pln",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-31T05:50:42Z",
+   "image": "https://awsimages.detik.net.id/visual/2025/09/30/gedung-pln-kantor-pusat-di-daerah-kebayoran-baru-jakarta-selatan-1759207719301_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "15 PTN dengan jurusan sains data untuk SNBP 2027, ini daftarnya",
+   "link": "https://www.antaranews.com/berita/5944061/15-ptn-dengan-jurusan-sains-data-untuk-snbp-2027-ini-daftarnya",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-31T05:50:31Z",
+   "image": "https://img.antaranews.com/cache/800x533/2023/05/27/WhatsApp-Image-2023-05-27-at-13.31.11_1.jpg"
+  },
+  {
+   "title": "Video: Subsidi BBM Bengkak, Begini Efeknya ke Likuiditas Pertamina",
+   "link": "https://www.cnbcindonesia.com/news/20261231114637-8-798750/video-subsidi-bbm-bengkak-begini-efeknya-ke-likuiditas-pertamina",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-31T05:50:19Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/31/subsidi-2026-bbm-bengkak-ekonom-ungkap-efeknya-ke-likuiditas-investasi-pertamina-1798692890721_169.png?w=1200&q=90"
+  },
+  {
+   "title": "Bos Pengembang Ungkap Kondisi Pasar Properti RI 2026, Bikin Cuan?",
+   "link": "https://www.cnbcindonesia.com/news/20261231112854-4-798735/bos-pengembang-ungkap-kondisi-pasar-properti-ri-2026-bikin-cuan",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-31T05:50:00Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/23/gambar-udara-memperlihatkan-perumahan-subsidi-yang-diresmikan-presiden-prabowo-subianto-di-perumahan-graha-pesona-lawang-kabup-1798016836182_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Thareq putra bungsu Presiden BJ Habibie wafat",
+   "link": "https://www.antaranews.com/berita/5944058/thareq-putra-bungsu-presiden-bj-habibie-wafat",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-31T05:49:41Z",
+   "image": "https://img.antaranews.com/cache/800x533/2019/09/10/IMG-20190910-WA0056_1.jpg"
+  },
+  {
+   "title": "Pemerintah bidik investasi KEK Kendal capai Rp376 triliun pada 2029",
+   "link": "https://www.antaranews.com/berita/5944055/pemerintah-bidik-investasi-kek-kendal-capai-rp376-triliun-pada-2029",
    "source": "ANTARA",
    "cats": [
     "Terkini",
     "Ekonomi"
    ],
-   "published": "2026-12-30T23:00:00Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/20261231-Optimisme-akhir-tahun-pasar-modal-Indonesia.jpg"
+   "published": "2026-12-31T05:45:39Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/WhatsApp-Image-2026-12-31-at-11.57.09-AM.jpeg"
   },
   {
-   "title": "Rashford satu gol dan assist, Manchester United tekuk Sunderland 2-0",
-   "link": "https://www.antaranews.com/berita/5943719/rashford-satu-gol-dan-assist-manchester-united-tekuk-sunderland-2-0",
+   "title": "Ingin kuliah kriminologi? Ini daftar kampus negeri dan jenjangnya",
+   "link": "https://www.antaranews.com/berita/5944052/ingin-kuliah-kriminologi-ini-daftar-kampus-negeri-dan-jenjangnya",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-30T22:54:44Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1000105270.jpg"
+   "published": "2026-12-31T05:45:29Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/04/1001803779.jpg"
   },
   {
-   "title": "Arsenal tutup 2026 sebagai pemuncak klasemen usai kalahkan Fulham 2-1",
-   "link": "https://www.antaranews.com/berita/5943716/arsenal-tutup-2026-sebagai-pemuncak-klasemen-usai-kalahkan-fulham-2-1",
+   "title": "Spesifikasi ponsel vivo Y700 Pro Max yang rilis awal 2027",
+   "link": "https://www.antaranews.com/berita/5944049/spesifikasi-ponsel-vivo-y700-pro-max-yang-rilis-awal-2027",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini",
+    "Teknologi"
+   ],
+   "published": "2026-12-31T05:45:29Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/gsmarena_002-6.jpg"
+  },
+  {
+   "title": "Sejumlah KA di Jember berhenti luar biasa saat terjadi gempa M 6,8",
+   "link": "https://www.antaranews.com/berita/5944046/sejumlah-ka-di-jember-berhenti-luar-biasa-saat-terjadi-gempa-m-68",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-30T22:48:56Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1000105268.jpg"
+   "published": "2026-12-31T05:41:45Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/WhatsApp-Image-2026-12-31-at-10.53.59.jpeg"
   },
   {
-   "title": "Terminator dan sisi gelap AI",
-   "link": "https://www.antaranews.com/berita/5943713/terminator-dan-sisi-gelap-ai",
+   "title": "Dindik Jatim serap 98,60 persen anggaran dan raih 85 ribu medali",
+   "link": "https://www.antaranews.com/berita/5944043/dindik-jatim-serap-9860-persen-anggaran-dan-raih-85-ribu-medali",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-30T22:46:25Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/15/robot-humanoid-engineai-2931020.jpg"
+   "published": "2026-12-31T05:41:31Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1829477.jpg"
   },
   {
-   "title": "Panas di DK PBB! RI Tolak Keras Serangan ke Kuba, Singgung Bandung",
-   "link": "https://www.cnbcindonesia.com/news/20261230182408-4-798556/panas-di-dk-pbb-ri-tolak-keras-serangan-ke-kuba-singgung-bandung",
+   "title": "Video: Skandal Kuota Tuna Libya-Utang Warga Thailand Tembus Rp8.900 T",
+   "link": "https://www.cnbcindonesia.com/news/20261231113815-8-798739/video-skandal-kuota-tuna-libya-utang-warga-thailand-tembus-rp8900-t",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-30T22:34:09Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/12/30/para-anggota-dewan-keamanan-pbb-menggelar-pertemuan-untuk-membahas-situasi-di-kuba-menyusul-serangan-amerika-serikat-terhadap--1798618375674_169.jpeg?w=1200&q=90"
+   "published": "2026-12-31T05:40:18Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/31/skandal-kuota-tuna-guncang-libya-utang-warga-thailand-tembus-rp8900-t-1798693670232_169.png?w=1200&q=90"
   },
   {
-   "title": "RUU PPRT hingga Perampasan Aset jadi harapan temui realisasi di 2026",
-   "link": "https://www.antaranews.com/berita/5943710/ruu-pprt-hingga-perampasan-aset-jadi-harapan-temui-realisasi-di-2026",
+   "title": "Sudin Gulkarmat kerahkan 22 armada untuk memadamkan kebakaran gudang ekspedisi di Jakarta",
+   "link": "https://www.antaranews.com/foto/5944040/sudin-gulkarmat-kerahkan-22-armada-untuk-memadamkan-kebakaran-gudang-ekspedisi-di-jakarta",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-30T22:20:18Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/11/23/Komisi-III-setuju-RUU-Perampasan-Aset-dibawa-ke-Paripurna-181126-RIV-4.jpg"
+   "published": "2026-12-31T05:38:04Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/Kebakaran-gudang-ekspedisi-di-Jakarta-311226-pma-1.jpg"
   },
   {
-   "title": "Bandara Geger! Pesawat Diancam 6 Bom, Polisi Turun Tangan",
-   "link": "https://www.cnbcindonesia.com/news/20261230202626-7-798574/bandara-geger-pesawat-diancam-6-bom-polisi-turun-tangan",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-30T22:00:00Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/12/30/ancaman-bom-di-dalam-pesawat-frontier-airlines-rute-detroit-menuju-new-york-city-memicu-respons-darurat-di-bandara-laguardia-n-1798636996192_169.png?w=1200&q=90"
-  },
-  {
-   "title": "Timnas Spanyol terpilih sebagai Tim Terbaik AIPS 2026",
-   "link": "https://www.antaranews.com/berita/5943707/timnas-spanyol-terpilih-sebagai-tim-terbaik-aips-2026",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-30T21:45:10Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/07/20/Spanyol-Juara-Piala-Dunia-2026-190726-mik-5_3.jpg"
-  },
-  {
-   "title": "Antonelli dan Putellas terpilih sebagai atlet terbaik AIPS 2026",
-   "link": "https://www.antaranews.com/berita/5943704/antonelli-dan-putellas-terpilih-sebagai-atlet-terbaik-aips-2026",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-30T21:40:29Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1000105266.jpg"
-  },
-  {
-   "title": "Kebakaran rumah konveksi di Tambora, 85 personel dikerahkan",
-   "link": "https://www.antaranews.com/berita/5943701/kebakaran-rumah-konveksi-di-tambora-85-personel-dikerahkan",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-30T20:53:34Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1000182962.jpg"
-  },
-  {
-   "title": "Selama Nataru, Jateng jadi tujuan mayoritas pengguna KAI",
-   "link": "https://www.antaranews.com/video/5943689/selama-nataru-jateng-jadi-tujuan-mayoritas-pengguna-kai",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-30T20:35:22Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/SELAMA-NATARU-JATENG-JADI-TUJUAN-MAYORITAS-PENGGUNA-KAI.jpg"
-  },
-  {
-   "title": "iPhone 20 Pro titanium mungkin sedikit lebih kecil dari iPhone 18 Pro",
-   "link": "https://www.antaranews.com/berita/5943698/iphone-20-pro-titanium-mungkin-sedikit-lebih-kecil-dari-iphone-18-pro",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-30T19:19:26Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/09/21/InShot_20260921_192202625.jpg"
-  },
-  {
-   "title": "Kemenko Perekonomian: Subsidi rumah kelas menengah optimalkan FLPP",
-   "link": "https://www.antaranews.com/berita/5943674/kemenko-perekonomian-subsidi-rumah-kelas-menengah-optimalkan-flpp",
+   "title": "KAI catat okupansi kereta 86 persen, pastikan tiket masih tersedia",
+   "link": "https://www.antaranews.com/berita/5944037/kai-catat-okupansi-kereta-86-persen-pastikan-tiket-masih-tersedia",
    "source": "ANTARA",
    "cats": [
     "Terkini",
     "Ekonomi"
    ],
-   "published": "2026-12-30T17:26:11Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/WhatsApp-Image-2026-12-31-at-00.10.39.jpeg"
+   "published": "2026-12-31T05:37:58Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/IMG_6244tKDXaK.jpg"
   },
   {
-   "title": "Pemprov Sumut: Realisasi pendapatan asli daerah capai Rp6,1 triliun",
-   "link": "https://www.antaranews.com/berita/5943668/pemprov-sumut-realisasi-pendapatan-asli-daerah-capai-rp61-triliun",
+   "title": "MNC Sekuritas Kena Sanksi BEI, Apa Sebabnya?",
+   "link": "https://www.cnbcindonesia.com/market/20261231112634-17-798734/mnc-sekuritas-kena-sanksi-bei-apa-sebabnya",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T05:25:35Z",
+   "image": "https://awsimages.detik.net.id/visual/2018/07/27/95673bf9-a1a7-4d35-aeda-d28d6da8feb0_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Harley-Davidson tawar aset LiveWire 27,5 juta dolar AS",
+   "link": "https://otomotif.antaranews.com/berita/5944022/harley-davidson-tawar-aset-livewire-275-juta-dolar-as",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini",
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T05:19:24Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/11/10/Harley-Davidson-logo.jpg"
+  },
+  {
+   "title": "BPS sebut hilirisasi beri nilai tambah produk ekspor RI di 2026",
+   "link": "https://www.antaranews.com/berita/5944013/bps-sebut-hilirisasi-beri-nilai-tambah-produk-ekspor-ri-di-2026",
    "source": "ANTARA",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-30T16:59:12Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1001242944.jpg"
+   "published": "2026-12-31T05:10:27Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/IMG_3996.jpeg"
   },
   {
-   "title": "Arief Hartawan pimpin BI Sulsel",
-   "link": "https://www.antaranews.com/berita/5943665/arief-hartawan-pimpin-bi-sulsel",
+   "title": "Siaga Dunia, The Fed Beri \"Kado Malam Tahun Baru\" 2027",
+   "link": "https://www.cnbcindonesia.com/market/20261231120710-17-798757/siaga-dunia-the-fed-beri-kado-malam-tahun-baru-2027",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T05:10:00Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/16/usa-economy-1797413248521_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Hanya 1% Saham DSSA Dipegang Publik, 19% Dikuasai Perusahaan BVI",
+   "link": "https://www.cnbcindonesia.com/market/20261231085338-19-798642/hanya-1-saham-dssa-dipegang-publik-19-dikuasai-perusahaan-bvi",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T05:00:06Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/31/hanya-1-saham-dssa-dipegang-publik-19-dikuasai-perusahaan-bvi-1798691988729_169.png?w=1200&q=90"
+  },
+  {
+   "title": "Bandara Soetta dan Ngurah Rai masuk daftar Megahubs 2026",
+   "link": "https://www.antaranews.com/berita/5943998/bandara-soetta-dan-ngurah-rai-masuk-daftar-megahubs-2026",
    "source": "ANTARA",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-30T16:53:37Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1002090780.jpg"
+   "published": "2026-12-31T04:57:40Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/36560747-2598-4a4b-8ef1-435beeb01c95-1_all_17060.jpg"
   },
   {
-   "title": "Bahlil: B50 dan PLTS 100 GWp gebrakan transisi energi pada 2026",
-   "link": "https://www.antaranews.com/berita/5943647/bahlil-b50-dan-plts-100-gwp-gebrakan-transisi-energi-pada-2026",
-   "source": "ANTARA",
+   "title": "Hilirisasi Makin Terasa, Porsi Ekspor Barang Mentah RI Terus Anjlok",
+   "link": "https://www.cnbcindonesia.com/market/20261231113428-17-798738/hilirisasi-makin-terasa-porsi-ekspor-barang-mentah-ri-terus-anjlok",
+   "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-30T16:10:03Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/WhatsApp-Image-2026-12-30-at-20.51.40.jpeg"
+   "published": "2026-12-31T04:54:04Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/31/kepala-bps-amalia-adininggar-widyasanti-kaleidoskop-statistik-indonesia-2026-1798687129931_169.png?w=1200&q=90"
   },
   {
-   "title": "INDEF GTI: Kemenko Hilirisasi dapat selaraskan kebijakan PLTS 100 GWp",
-   "link": "https://www.antaranews.com/berita/5943641/indef-gti-kemenko-hilirisasi-dapat-selaraskan-kebijakan-plts-100-gwp",
-   "source": "ANTARA",
+   "title": "Video: Bareskrim-OJK Ungkap Kasus Manipulasi Saham DSSA Rp10,6 Triliun",
+   "link": "https://www.cnbcindonesia.com/market/20261231085305-19-798641/video-bareskrim-ojk-ungkap-kasus-manipulasi-saham-dssa-rp106-triliun",
+   "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-30T16:08:16Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/09/21/pemanfaatan-plts-untuk-unit-usaha-nelayan-di-batam-2868055.jpg"
+   "published": "2026-12-31T04:50:19Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/31/bareskrim-ojk-ungkap-kasus-manipulasi-saham-dssa-rp106-triliun-1798691942200_169.png?w=1200&q=90"
   },
   {
-   "title": "Bahlil: Pemerintah berhasil tahan harga BBM bersubsidi sepanjang 2026",
-   "link": "https://www.antaranews.com/berita/5943635/bahlil-pemerintah-berhasil-tahan-harga-bbm-bersubsidi-sepanjang-2026",
-   "source": "ANTARA",
+   "title": "Cari Dana Rp38 T Awal 2027, Pemerintah Lelang Perdana 9 Surat Utang",
+   "link": "https://www.cnbcindonesia.com/market/20261231103242-17-798698/cari-dana-rp38-t-awal-2027-pemerintah-lelang-perdana-9-surat-utang",
+   "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-30T15:51:10Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/WhatsApp-Image-2026-12-30-at-20.51.41.jpeg"
+   "published": "2026-12-31T04:50:00Z",
+   "image": "https://awsimages.detik.net.id/visual/2024/01/10/suasana-gedung-kementerian-keuangan-kemenkeu-di-jakarta-rabu-1012024-19_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "Menko Bahlil pastikan energi nasional aman selama tahun baru",
-   "link": "https://www.antaranews.com/berita/5943623/menko-bahlil-pastikan-energi-nasional-aman-selama-tahun-baru",
+   "title": "BPS: Geliat ekonomi daerah topang pertumbuhan ekonomi nasional 2026",
+   "link": "https://www.antaranews.com/berita/5943977/bps-geliat-ekonomi-daerah-topang-pertumbuhan-ekonomi-nasional-2026",
    "source": "ANTARA",
+   "cats": [
+    "Terkini",
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T04:27:04Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/IMG_3998_1.jpeg"
+  },
+  {
+   "title": "OJK Periksa 156 Kasus Pasar Modal di 2026, DSSA-Minna Padi Terungkap",
+   "link": "https://www.cnbcindonesia.com/market/20261231095329-17-798678/ojk-periksa-156-kasus-pasar-modal-di-2026-dssa-minna-padi-terungkap",
+   "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-30T15:41:45Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/WhatsApp-Image-2026-12-30-at-20.51.36.jpeg"
+   "published": "2026-12-31T04:25:29Z",
+   "image": "https://awsimages.detik.net.id/visual/2018/02/06/527255d2-8d26-4bee-b081-df2089cfe9f0_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "PLN perkuat kelistrikan Nusa Penida-Lembongan dukung pariwisata",
-   "link": "https://www.antaranews.com/berita/5943611/pln-perkuat-kelistrikan-nusa-penida-lembongan-dukung-pariwisata",
-   "source": "ANTARA",
+   "title": "BCA Sekuritas Kena Denda Rp2,2 M, Direksi Ikut Disanksi OJK",
+   "link": "https://www.cnbcindonesia.com/market/20261231103702-17-798699/bca-sekuritas-kena-denda-rp22-m-direksi-ikut-disanksi-ojk",
+   "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-30T15:30:55Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1001845338.jpg"
+   "published": "2026-12-31T04:05:02Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/10/19/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-gedung-bursa-efek-indonesia-bei-jakarta-senin-19102026-1792382404475_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Destry Damayanti: Jangan Biarkan RI Stuck dengan Kondisi Global",
+   "link": "https://www.cnbcindonesia.com/market/20261231104419-17-798701/destry-damayanti-jangan-biarkan-ri-stuck-dengan-kondisi-global",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T03:54:19Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/16/gubernur-bank-indonesia-destry-damayanti-saat-konferensi-pers-hasil-rapat-dewan-gubernur-rdg-bulan-desember-2026-di-gedung-tha-1797414982742_169.jpeg?w=1200&q=90"
   },
   {
    "title": "OJK siapkan relaksasi private placement pada awal 2027",
@@ -255,46 +308,6 @@ window.NEWS_DATA = {
    "image": "https://img.antaranews.com/cache/800x533/2026/12/30/penutupan-perdagangan-bursa-efek-indonesia-tahun-2026-2939624.jpg"
   },
   {
-   "title": "Makassar jadi pusat mobilitas laut di Nataru",
-   "link": "https://www.antaranews.com/berita/5943599/makassar-jadi-pusat-mobilitas-laut-di-nataru",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-30T15:19:10Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1002090695.jpg"
-  },
-  {
-   "title": "Paramount kembangkan distrik baru jadi pusat ekonomi Tangerang",
-   "link": "https://www.antaranews.com/berita/5943593/paramount-kembangkan-distrik-baru-jadi-pusat-ekonomi-tangerang",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-30T15:11:43Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/WhatsApp-Image-2026-12-07-at-12.42.03.jpeg"
-  },
-  {
-   "title": "DJPb: Belanja negara Rp30,03 triliun dorong ekonomi NTT",
-   "link": "https://www.antaranews.com/berita/5943584/djpb-belanja-negara-rp3003-triliun-dorong-ekonomi-ntt",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-30T15:01:41Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000007480.jpg"
-  },
-  {
-   "title": "Ini 4 Wanita Terkaya di Indonesia, Hartanya Bikin Geleng-geleng!",
-   "link": "https://www.cnbcindonesia.com/market/20261230144833-17-798463/ini-4-wanita-terkaya-di-indonesia-hartanya-bikin-geleng-geleng",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-30T14:55:33Z",
-   "image": "https://awsimages.detik.net.id/visual/2023/08/10/dewi-kam-perempuan-terkaya-di-indonesia_169.png?w=1200&q=90"
-  },
-  {
    "title": "OJK sebut tiga tersangka manipulasi saham DSSA masih dalam pengejaran",
    "link": "https://www.antaranews.com/berita/5943575/ojk-sebut-tiga-tersangka-manipulasi-saham-dssa-masih-dalam-pengejaran",
    "source": "ANTARA",
@@ -303,16 +316,6 @@ window.NEWS_DATA = {
    ],
    "published": "2026-12-30T14:54:30Z",
    "image": "https://img.antaranews.com/cache/800x533/2026/12/30/WhatsApp-Image-2026-12-30-at-9.28.07-PM.jpeg"
-  },
-  {
-   "title": "Pemprov Banten siapkan tambang rakyat melalui koperasi",
-   "link": "https://www.antaranews.com/berita/5943569/pemprov-banten-siapkan-tambang-rakyat-melalui-koperasi",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-30T14:52:36Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/1000834762.jpg"
   },
   {
    "title": "OJK teruskan reformasi pasar modal perkuat transparansi dan pengawasan",
