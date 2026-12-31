@@ -1,301 +1,380 @@
 /* Dibuat otomatis oleh scripts/update_news.py. Jangan diedit manual. */
 window.NEWS_DATA = {
- "updated": "2026-12-31T05:55:38Z",
+ "updated": "2026-12-31T14:16:54Z",
  "items": [
   {
-   "title": "BLT Dana Desa 2027: Syarat penerima, nominal, dan cara ceknya",
-   "link": "https://www.antaranews.com/berita/5944070/blt-dana-desa-2027-syarat-penerima-nominal-dan-cara-ceknya",
+   "title": "Xi Jinping dan Putin bertukar ucapan selamat Tahun Baru",
+   "link": "https://www.antaranews.com/berita/5945291/xi-jinping-dan-putin-bertukar-ucapan-selamat-tahun-baru",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-31T05:54:19Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/10/13/Portal-1200x800-24.jpg"
+   "published": "2026-12-31T14:14:43Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/CjkinzN000021_20261231_CBMFN0A001.jpg"
   },
   {
-   "title": "Kemkomdigi bentuk tim khusus lindungi paparan ekstremisme digital anak",
-   "link": "https://www.antaranews.com/berita/5944067/kemkomdigi-bentuk-tim-khusus-lindungi-paparan-ekstremisme-digital-anak",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-31T05:53:04Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/28/IMG_8108.jpg"
-  },
-  {
-   "title": "8 penyebab seseorang malas membaca menurut psikologi",
-   "link": "https://www.antaranews.com/berita/5944064/8-penyebab-seseorang-malas-membaca-menurut-psikologi",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-31T05:51:41Z",
-   "image": "https://img.antaranews.com/cache/800x533/2024/10/15/pexels-aline-viana-prado-2465877.jpg"
-  },
-  {
-   "title": "Resmi Gelar RUPS, Ini Susunan Terbaru Direksi dan Komisaris PLN",
-   "link": "https://www.cnbcindonesia.com/news/20261231124456-4-798775/resmi-gelar-rups-ini-susunan-terbaru-direksi-komisaris-pln",
+   "title": "Istana Ungkap Alasan Prabowo Absen Pesta Tahun Baru di Bundaran HI",
+   "link": "https://www.cnbcindonesia.com/news/20261231210702-4-798974/istana-ungkap-alasan-prabowo-absen-pesta-tahun-baru-di-bundaran-hi",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-31T05:50:42Z",
-   "image": "https://awsimages.detik.net.id/visual/2025/09/30/gedung-pln-kantor-pusat-di-daerah-kebayoran-baru-jakarta-selatan-1759207719301_169.jpeg?w=1200&q=90"
+   "published": "2026-12-31T14:13:28Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/30/suasana-persiapan-perayaan-malam-pergantian-tahun-menuju-2027-mulai-terlihat-di-kawasan-bundaran-hotel-indonesia-hi-jakarta-ra-1798601009285_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "15 PTN dengan jurusan sains data untuk SNBP 2027, ini daftarnya",
-   "link": "https://www.antaranews.com/berita/5944061/15-ptn-dengan-jurusan-sains-data-untuk-snbp-2027-ini-daftarnya",
+   "title": "Sambut tahun baru, umat Kristen Sulut ikuti Kebaktian Kunci Tahun 2026",
+   "link": "https://www.antaranews.com/berita/5945287/sambut-tahun-baru-umat-kristen-sulut-ikuti-kebaktian-kunci-tahun-2026",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-31T05:50:31Z",
-   "image": "https://img.antaranews.com/cache/800x533/2023/05/27/WhatsApp-Image-2023-05-27-at-13.31.11_1.jpg"
+   "published": "2026-12-31T14:10:11Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/KGPM-oke.jpg"
   },
   {
-   "title": "Video: Subsidi BBM Bengkak, Begini Efeknya ke Likuiditas Pertamina",
-   "link": "https://www.cnbcindonesia.com/news/20261231114637-8-798750/video-subsidi-bbm-bengkak-begini-efeknya-ke-likuiditas-pertamina",
+   "title": "BTN Siapkan Pembiayaan Rumah Subsidi 2027, FLPP dan Tapera Berlanjut",
+   "link": "https://www.cnbcindonesia.com/market/20261231205536-17-798973/btn-siapkan-pembiayaan-rumah-subsidi-2027-flpp-dan-tapera-berlanjut",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T14:05:36Z",
+   "image": "https://awsimages.detik.net.id/visual/2024/10/14/direktur-finance-and-risk-management-pt-mandiri-utama-finance-rully-setiawan-memberikan-pemaparan-dalam-acara-repnas-national--3_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Kilas Balik: Potret Deretan Tragedi Maut di Indonesia 2026",
+   "link": "https://www.cnbcindonesia.com/news/20261231174007-7-798922/kilas-balik-potret-deretan-tragedi-maut-di-indonesia-2026",
    "source": "CNBC Indonesia",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-31T05:50:19Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/12/31/subsidi-2026-bbm-bengkak-ekonom-ungkap-efeknya-ke-likuiditas-investasi-pertamina-1798692890721_169.png?w=1200&q=90"
+   "published": "2026-12-31T14:05:00Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/10/05/seorang-petugas-penyelamat-dan-dokter-hewan-dari-yayasan-satwa-liar-yayasan-inisiasi-alam-rehabilitasi-indonesia-yiari-membawa-1791173673272_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "Bos Pengembang Ungkap Kondisi Pasar Properti RI 2026, Bikin Cuan?",
-   "link": "https://www.cnbcindonesia.com/news/20261231112854-4-798735/bos-pengembang-ungkap-kondisi-pasar-properti-ri-2026-bikin-cuan",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-31T05:50:00Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/12/23/gambar-udara-memperlihatkan-perumahan-subsidi-yang-diresmikan-presiden-prabowo-subianto-di-perumahan-graha-pesona-lawang-kabup-1798016836182_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "Thareq putra bungsu Presiden BJ Habibie wafat",
-   "link": "https://www.antaranews.com/berita/5944058/thareq-putra-bungsu-presiden-bj-habibie-wafat",
+   "title": "Kapolri: Situasi kamtibmas kondusif jelang perayaan Tahun Baru",
+   "link": "https://www.antaranews.com/berita/5945279/kapolri-situasi-kamtibmas-kondusif-jelang-perayaan-tahun-baru",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-31T05:49:41Z",
-   "image": "https://img.antaranews.com/cache/800x533/2019/09/10/IMG-20190910-WA0056_1.jpg"
+   "published": "2026-12-31T14:00:54Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1000099922.jpg"
   },
   {
-   "title": "Pemerintah bidik investasi KEK Kendal capai Rp376 triliun pada 2029",
-   "link": "https://www.antaranews.com/berita/5944055/pemerintah-bidik-investasi-kek-kendal-capai-rp376-triliun-pada-2029",
+   "title": "KPK Tetapkan Wamen Imigrasi Silmy Karim Tersangka Korupsi Izin WNA",
+   "link": "https://www.cnbcindonesia.com/news/20261231081815-4-798707/kpk-tetapkan-wamen-imigrasi-silmy-karim-tersangka-korupsi-izin-wna",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-31T14:00:00Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/06/04/wakil-menteri-imigrasi-dan-pemasyarakatan-wamen-imipas-silmy-karim-tampak-mengenakan-rompi-tahanan-berwarna-oranye-saat-berada-1780542696540_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Libur tahun baru, Presiden berterima kasih kepada petugas yang bekerja",
+   "link": "https://www.antaranews.com/berita/5945275/libur-tahun-baru-presiden-berterima-kasih-kepada-petugas-yang-bekerja",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-31T13:58:52Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1001222593.jpg"
+  },
+  {
+   "title": "Pemkot Mataram apel terpadu pastikan pengaman malam tahun baru",
+   "link": "https://www.antaranews.com/berita/5945271/pemkot-mataram-apel-terpadu-pastikan-pengaman-malam-tahun-baru",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-31T13:55:28Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/WhatsApp-Image-2026-12-31-at-21.33.03.jpeg"
+  },
+  {
+   "title": "Coby White absen bela Hornets selama minimal dua pekan akibat cedera",
+   "link": "https://www.antaranews.com/berita/5945267/coby-white-absen-bela-hornets-selama-minimal-dua-pekan-akibat-cedera",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-31T13:53:22Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/02/10/1000277255.jpg"
+  },
+  {
+   "title": "Jepang catat rekor tertinggi kasus kekerasan terhadap disabilitas",
+   "link": "https://www.antaranews.com/berita/5945263/jepang-catat-rekor-tertinggi-kasus-kekerasan-terhadap-disabilitas",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-31T13:52:20Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/CjkinzN000020_20261231_CBMFN0A001.jpg"
+  },
+  {
+   "title": "AMRO Wanti-Wanti Harga Barang di RI Kian Mahal",
+   "link": "https://www.cnbcindonesia.com/market/20261231134830-17-798817/amro-wanti-wanti-harga-barang-di-ri-kian-mahal",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T13:50:00Z",
+   "image": "https://awsimages.detik.net.id/visual/2018/08/02/3ca5fbeb-3309-40b2-968d-a376eca81d11_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Lebih dari 65 orang diduga tewas akibat longsor salju di Kashmir",
+   "link": "https://www.antaranews.com/berita/5945259/lebih-dari-65-orang-diduga-tewas-akibat-longsor-salju-di-kashmir",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-31T13:49:01Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/ilustrasi-longsor-salju-India-Kashmir.jpg"
+  },
+  {
+   "title": "Indonesia kembali terpilih sebagai anggota komite perdamaian PBB",
+   "link": "https://www.antaranews.com/video/5945187/indonesia-kembali-terpilih-sebagai-anggota-komite-perdamaian-pbb",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-31T13:48:29Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/AB_INDONESIA-KEMBALI-TERPILIH-SEBAGAI-ANGGOTA-KOMITE-PERDAMAIAN-PBB.jpg"
+  },
+  {
+   "title": "Warga asal Ciawi rela kehujanan demi malam tahun baru di Bundaran HI",
+   "link": "https://www.antaranews.com/berita/5945255/warga-asal-ciawi-rela-kehujanan-demi-malam-tahun-baru-di-bundaran-hi",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-31T13:48:19Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/IMG_20261231_203303.jpg"
+  },
+  {
+   "title": "\"Skena\" ditetapkan sebagai Kata Tahun Ini (KTI) 2026",
+   "link": "https://www.antaranews.com/berita/5945251/skena-ditetapkan-sebagai-kata-tahun-ini-kti-2026",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-31T13:48:13Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/10/22/1000290746.jpg"
+  },
+  {
+   "title": "China bidik pacu konsumsi dan investasi dorong permintaan domestik",
+   "link": "https://www.antaranews.com/berita/5945247/china-bidik-pacu-konsumsi-dan-investasi-dorong-permintaan-domestik",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2026-12-31T13:47:13Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/CjkinzN000026_20261231_CBMFN0A001.jpg"
+  },
+  {
+   "title": "Bulog pastikan harga dan stok pangan stabil jelang tahun baru",
+   "link": "https://www.antaranews.com/video/5945159/bulog-pastikan-harga-dan-stok-pangan-stabil-jelang-tahun-baru",
    "source": "ANTARA",
    "cats": [
     "Terkini",
     "Ekonomi"
    ],
-   "published": "2026-12-31T05:45:39Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/WhatsApp-Image-2026-12-31-at-11.57.09-AM.jpeg"
+   "published": "2026-12-31T13:37:25Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/AB_BULOG-PASTIKAN-HARGA-DAN-STOK-PANGAN-STABIL-JELANG-TAHUN-BARU.jpg"
   },
   {
-   "title": "Ingin kuliah kriminologi? Ini daftar kampus negeri dan jenjangnya",
-   "link": "https://www.antaranews.com/berita/5944052/ingin-kuliah-kriminologi-ini-daftar-kampus-negeri-dan-jenjangnya",
+   "title": "Tutup buku 2026, Menkeu pertegas sinergi APBN-APBD",
+   "link": "https://www.antaranews.com/berita/5945231/tutup-buku-2026-menkeu-pertegas-sinergi-apbn-apbd",
    "source": "ANTARA",
    "cats": [
-    "Terkini"
+    "Terkini",
+    "Ekonomi"
    ],
-   "published": "2026-12-31T05:45:29Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/04/1001803779.jpg"
+   "published": "2026-12-31T13:36:12Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/WhatsApp-Image-2026-12-31-at-14.59.00.jpeg"
+  },
+  {
+   "title": "Pemprov Jateng paparkan capaian program selama 2026",
+   "link": "https://www.antaranews.com/berita/5945219/pemprov-jateng-paparkan-capaian-programselama-2026",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini",
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T13:33:23Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1002501556.jpg"
+  },
+  {
+   "title": "Pertamina tambah 2,74 juta tabung elpiji 3 kg di Jateng",
+   "link": "https://www.antaranews.com/berita/5945195/pertamina-tambah-274-juta-tabung-elpiji-3-kg-di-jateng",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T13:22:45Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1002501539.jpg"
+  },
+  {
+   "title": "Kemenhub mantapkan operasi jelang Zero ODOL 1 Januari 2027",
+   "link": "https://www.antaranews.com/berita/5945191/kemenhub-mantapkan-operasi-jelang-zero-odol-1-januari-2027",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T13:21:05Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/PHOTO-2026-12-31-16-29-44.jpeg"
+  },
+  {
+   "title": "LRT Jabodebek perpanjang jadwal keberangkatan terakhir",
+   "link": "https://www.antaranews.com/berita/5945183/lrt-jabodebek-perpanjang-jadwal-keberangkatan-terakhir",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T13:19:56Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/antarafoto-lrt-tambah-jadwal-05012024-rk-1.jpg"
+  },
+  {
+   "title": "PLN pastikan listrik dan SPKLU siap layani arus balik Nataru",
+   "link": "https://www.antaranews.com/berita/5945171/pln-pastikan-listrik-dan-spklu-siap-layani-arus-balik-nataru",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T13:17:05Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/fbdedc41-68be-4e06-b8d7-ccdffa3a7f60.jpeg"
+  },
+  {
+   "title": "Karantina 2026, menjaga nafkah dan kepercayaan pasar",
+   "link": "https://www.antaranews.com/berita/5945167/karantina-2026-menjaga-nafkah-dan-kepercayaan-pasar",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T13:16:54Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/29/kepala-barantin-sidak-pengawasan-karantina-di-bali-2938802.jpg"
+  },
+  {
+   "title": "Pertamina Jatimbalinus siagakan 3.141 awak mobil tangki layani Nataru",
+   "link": "https://www.antaranews.com/berita/5945147/pertamina-jatimbalinus-siagakan-3141-awak-mobil-tangki-layani-nataru",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T13:09:17Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/IMG_7157.jpeg"
+  },
+  {
+   "title": "BTN tembus Rp10 triliun penyaluran kredit rumah tahun 2026",
+   "link": "https://www.antaranews.com/berita/5945143/btn-tembus-rp10-triliun-penyaluran-kredit-rumah-tahun-2026",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T13:06:22Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/20261231_152443.jpg"
+  },
+  {
+   "title": "KAI Commuter tambah 30 perjalanan Commuter Line pada malam Tahun Baru",
+   "link": "https://www.antaranews.com/berita/5945131/kai-commuter-tambah-30-perjalanan-commuter-line-pada-malam-tahun-baru",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini",
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T13:04:05Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1000952780.jpg"
+  },
+  {
+   "title": "Pemerintah pastikan sejumlah kebijakan ekonomi siap berlaku 1 Januari",
+   "link": "https://www.antaranews.com/berita/5945123/pemerintah-pastikan-sejumlah-kebijakan-ekonomi-siap-berlaku-1-januari",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T13:00:02Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/bd7335f6-ed40-4a05-bc85-60076f745743.jpeg"
+  },
+  {
+   "title": "Kawendra perjuangkan akses listrik bagi 10.841 KK di Jember-Lumajang",
+   "link": "https://www.antaranews.com/berita/5945087/kawendra-perjuangkan-akses-listrik-bagi-10841-kk-di-jember-lumajang",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2026-12-31T12:44:10Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/WhatsApp-Image-2026-12-31-at-18.50.25.jpeg"
+  },
+  {
+   "title": "iPhone 15 masih layak dibeli pada 2027? Ini 8 keunggulannya",
+   "link": "https://www.antaranews.com/berita/5944697/iphone-15-masih-layak-dibeli-pada-2027-ini-8-keunggulannya",
+   "source": "ANTARA",
+   "cats": [
+    "Teknologi"
+   ],
+   "published": "2026-12-31T09:59:18Z",
+   "image": "https://img.antaranews.com/cache/800x533/2024/05/22/iphone.jpg"
+  },
+  {
+   "title": "6 rekomendasi laptop Rp7 jutaan terbaik untuk dibeli pada 2027",
+   "link": "https://www.antaranews.com/berita/5944679/6-rekomendasi-laptop-rp7-jutaan-terbaik-untuk-dibeli-pada-2027",
+   "source": "ANTARA",
+   "cats": [
+    "Teknologi"
+   ],
+   "published": "2026-12-31T09:52:27Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/09/IMG-20261209-WA0076.jpg"
+  },
+  {
+   "title": "Reformasi integritas pasar modal RI 2026 menuju acuan investasi global",
+   "link": "https://www.antaranews.com/berita/5944663/reformasi-integritas-pasar-modal-ri-2026-menuju-acuan-investasi-global",
+   "source": "ANTARA",
+   "cats": [
+    "Bursa"
+   ],
+   "published": "2026-12-31T09:46:07Z",
+   "image": "https://img.antaranews.com/cache/800x533/2021/06/16/57_1.jpg"
+  },
+  {
+   "title": "Ini alasan iPhone 13 masih \"worth it\" untuk tahun 2027",
+   "link": "https://www.antaranews.com/berita/5944627/ini-alasan-iphone-13-masih-worth-it-untuk-tahun-2027",
+   "source": "ANTARA",
+   "cats": [
+    "Teknologi"
+   ],
+   "published": "2026-12-31T09:31:36Z",
+   "image": "https://img.antaranews.com/cache/800x533/2022/08/18/aple.jpg"
+  },
+  {
+   "title": "Daftar iPhone yang masih layak dibeli di tahun 2027",
+   "link": "https://www.antaranews.com/berita/5944586/daftar-iphone-yang-masih-layak-dibeli-di-tahun-2027",
+   "source": "ANTARA",
+   "cats": [
+    "Teknologi"
+   ],
+   "published": "2026-12-31T09:24:43Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/03/26/InShot_20260326_105056249.jpg"
+  },
+  {
+   "title": "Rekomendasi laptop untuk mahasiswa baru di tahun 2027",
+   "link": "https://www.antaranews.com/berita/5944199/rekomendasi-laptop-untuk-mahasiswa-baru-di-tahun-2027",
+   "source": "ANTARA",
+   "cats": [
+    "Teknologi"
+   ],
+   "published": "2026-12-31T07:06:46Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/09/28/WhatsApp-Image-2026-09-28-at-18.42.51.jpeg"
   },
   {
    "title": "Spesifikasi ponsel vivo Y700 Pro Max yang rilis awal 2027",
    "link": "https://www.antaranews.com/berita/5944049/spesifikasi-ponsel-vivo-y700-pro-max-yang-rilis-awal-2027",
    "source": "ANTARA",
    "cats": [
-    "Terkini",
     "Teknologi"
    ],
    "published": "2026-12-31T05:45:29Z",
    "image": "https://img.antaranews.com/cache/800x533/2026/12/29/gsmarena_002-6.jpg"
-  },
-  {
-   "title": "Sejumlah KA di Jember berhenti luar biasa saat terjadi gempa M 6,8",
-   "link": "https://www.antaranews.com/berita/5944046/sejumlah-ka-di-jember-berhenti-luar-biasa-saat-terjadi-gempa-m-68",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-31T05:41:45Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/WhatsApp-Image-2026-12-31-at-10.53.59.jpeg"
-  },
-  {
-   "title": "Dindik Jatim serap 98,60 persen anggaran dan raih 85 ribu medali",
-   "link": "https://www.antaranews.com/berita/5944043/dindik-jatim-serap-9860-persen-anggaran-dan-raih-85-ribu-medali",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-31T05:41:31Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1829477.jpg"
-  },
-  {
-   "title": "Video: Skandal Kuota Tuna Libya-Utang Warga Thailand Tembus Rp8.900 T",
-   "link": "https://www.cnbcindonesia.com/news/20261231113815-8-798739/video-skandal-kuota-tuna-libya-utang-warga-thailand-tembus-rp8900-t",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-31T05:40:18Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/12/31/skandal-kuota-tuna-guncang-libya-utang-warga-thailand-tembus-rp8900-t-1798693670232_169.png?w=1200&q=90"
-  },
-  {
-   "title": "Sudin Gulkarmat kerahkan 22 armada untuk memadamkan kebakaran gudang ekspedisi di Jakarta",
-   "link": "https://www.antaranews.com/foto/5944040/sudin-gulkarmat-kerahkan-22-armada-untuk-memadamkan-kebakaran-gudang-ekspedisi-di-jakarta",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-31T05:38:04Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/Kebakaran-gudang-ekspedisi-di-Jakarta-311226-pma-1.jpg"
-  },
-  {
-   "title": "KAI catat okupansi kereta 86 persen, pastikan tiket masih tersedia",
-   "link": "https://www.antaranews.com/berita/5944037/kai-catat-okupansi-kereta-86-persen-pastikan-tiket-masih-tersedia",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini",
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T05:37:58Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/IMG_6244tKDXaK.jpg"
-  },
-  {
-   "title": "MNC Sekuritas Kena Sanksi BEI, Apa Sebabnya?",
-   "link": "https://www.cnbcindonesia.com/market/20261231112634-17-798734/mnc-sekuritas-kena-sanksi-bei-apa-sebabnya",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T05:25:35Z",
-   "image": "https://awsimages.detik.net.id/visual/2018/07/27/95673bf9-a1a7-4d35-aeda-d28d6da8feb0_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "Harley-Davidson tawar aset LiveWire 27,5 juta dolar AS",
-   "link": "https://otomotif.antaranews.com/berita/5944022/harley-davidson-tawar-aset-livewire-275-juta-dolar-as",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini",
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T05:19:24Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/11/10/Harley-Davidson-logo.jpg"
-  },
-  {
-   "title": "BPS sebut hilirisasi beri nilai tambah produk ekspor RI di 2026",
-   "link": "https://www.antaranews.com/berita/5944013/bps-sebut-hilirisasi-beri-nilai-tambah-produk-ekspor-ri-di-2026",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T05:10:27Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/IMG_3996.jpeg"
-  },
-  {
-   "title": "Siaga Dunia, The Fed Beri \"Kado Malam Tahun Baru\" 2027",
-   "link": "https://www.cnbcindonesia.com/market/20261231120710-17-798757/siaga-dunia-the-fed-beri-kado-malam-tahun-baru-2027",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T05:10:00Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/12/16/usa-economy-1797413248521_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "Hanya 1% Saham DSSA Dipegang Publik, 19% Dikuasai Perusahaan BVI",
-   "link": "https://www.cnbcindonesia.com/market/20261231085338-19-798642/hanya-1-saham-dssa-dipegang-publik-19-dikuasai-perusahaan-bvi",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T05:00:06Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/12/31/hanya-1-saham-dssa-dipegang-publik-19-dikuasai-perusahaan-bvi-1798691988729_169.png?w=1200&q=90"
-  },
-  {
-   "title": "Bandara Soetta dan Ngurah Rai masuk daftar Megahubs 2026",
-   "link": "https://www.antaranews.com/berita/5943998/bandara-soetta-dan-ngurah-rai-masuk-daftar-megahubs-2026",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T04:57:40Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/36560747-2598-4a4b-8ef1-435beeb01c95-1_all_17060.jpg"
-  },
-  {
-   "title": "Hilirisasi Makin Terasa, Porsi Ekspor Barang Mentah RI Terus Anjlok",
-   "link": "https://www.cnbcindonesia.com/market/20261231113428-17-798738/hilirisasi-makin-terasa-porsi-ekspor-barang-mentah-ri-terus-anjlok",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T04:54:04Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/12/31/kepala-bps-amalia-adininggar-widyasanti-kaleidoskop-statistik-indonesia-2026-1798687129931_169.png?w=1200&q=90"
-  },
-  {
-   "title": "Video: Bareskrim-OJK Ungkap Kasus Manipulasi Saham DSSA Rp10,6 Triliun",
-   "link": "https://www.cnbcindonesia.com/market/20261231085305-19-798641/video-bareskrim-ojk-ungkap-kasus-manipulasi-saham-dssa-rp106-triliun",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T04:50:19Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/12/31/bareskrim-ojk-ungkap-kasus-manipulasi-saham-dssa-rp106-triliun-1798691942200_169.png?w=1200&q=90"
-  },
-  {
-   "title": "Cari Dana Rp38 T Awal 2027, Pemerintah Lelang Perdana 9 Surat Utang",
-   "link": "https://www.cnbcindonesia.com/market/20261231103242-17-798698/cari-dana-rp38-t-awal-2027-pemerintah-lelang-perdana-9-surat-utang",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T04:50:00Z",
-   "image": "https://awsimages.detik.net.id/visual/2024/01/10/suasana-gedung-kementerian-keuangan-kemenkeu-di-jakarta-rabu-1012024-19_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "BPS: Geliat ekonomi daerah topang pertumbuhan ekonomi nasional 2026",
-   "link": "https://www.antaranews.com/berita/5943977/bps-geliat-ekonomi-daerah-topang-pertumbuhan-ekonomi-nasional-2026",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini",
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T04:27:04Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/IMG_3998_1.jpeg"
-  },
-  {
-   "title": "OJK Periksa 156 Kasus Pasar Modal di 2026, DSSA-Minna Padi Terungkap",
-   "link": "https://www.cnbcindonesia.com/market/20261231095329-17-798678/ojk-periksa-156-kasus-pasar-modal-di-2026-dssa-minna-padi-terungkap",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T04:25:29Z",
-   "image": "https://awsimages.detik.net.id/visual/2018/02/06/527255d2-8d26-4bee-b081-df2089cfe9f0_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "BCA Sekuritas Kena Denda Rp2,2 M, Direksi Ikut Disanksi OJK",
-   "link": "https://www.cnbcindonesia.com/market/20261231103702-17-798699/bca-sekuritas-kena-denda-rp22-m-direksi-ikut-disanksi-ojk",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T04:05:02Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/10/19/layar-menampilkan-pergerakan-indeks-harga-saham-gabungan-ihsg-di-gedung-bursa-efek-indonesia-bei-jakarta-senin-19102026-1792382404475_169.jpeg?w=1200&q=90"
-  },
-  {
-   "title": "Destry Damayanti: Jangan Biarkan RI Stuck dengan Kondisi Global",
-   "link": "https://www.cnbcindonesia.com/market/20261231104419-17-798701/destry-damayanti-jangan-biarkan-ri-stuck-dengan-kondisi-global",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T03:54:19Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/12/16/gubernur-bank-indonesia-destry-damayanti-saat-konferensi-pers-hasil-rapat-dewan-gubernur-rdg-bulan-desember-2026-di-gedung-tha-1797414982742_169.jpeg?w=1200&q=90"
   },
   {
    "title": "OJK siapkan relaksasi private placement pada awal 2027",
@@ -436,16 +515,6 @@ window.NEWS_DATA = {
    ],
    "published": "2026-12-29T09:57:58Z",
    "image": "https://img.antaranews.com/cache/800x533/2026/10/20/ihsg-dibuka-menguat-2888805.jpg"
-  },
-  {
-   "title": "BEI perketat aturan larangan gratifikasi",
-   "link": "https://www.antaranews.com/berita/5941211/bei-perketat-aturan-larangan-gratifikasi",
-   "source": "ANTARA",
-   "cats": [
-    "Bursa"
-   ],
-   "published": "2026-12-29T08:20:42Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/11/ihsg-ditutup-melemah-2928591.jpg"
   },
   {
    "title": "Honor Play 11m hadir dengan baterai 7.500 mAh, ini spesifikasinya",
