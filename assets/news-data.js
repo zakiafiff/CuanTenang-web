@@ -1,288 +1,282 @@
 /* Dibuat otomatis oleh scripts/update_news.py. Jangan diedit manual. */
 window.NEWS_DATA = {
- "updated": "2026-12-31T23:23:27Z",
+ "updated": "2027-01-01T06:22:32Z",
  "items": [
   {
-   "title": "41 rumah dan 7 fasilitas umum di Lumajang rusak akibat gempa",
-   "link": "https://www.antaranews.com/video/5945519/41-rumah-dan-7-fasilitas-umum-di-lumajang-rusak-akibat-gempa",
+   "title": "Farke ambil keputusan menit akhir soal skuad Leeds kontra Everton",
+   "link": "https://www.antaranews.com/berita/5946047/farke-ambil-keputusan-menit-akhir-soal-skuad-leeds-kontra-everton",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2027-01-01T05:00:00Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/AB_41-RUMAH-DAN-7-FASILITAS-UMUM-DI-LUMAJANG-RUSAK-AKIBAT-GEMPA.jpg"
+   "published": "2027-01-01T06:17:45Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/02/07/IMG_20260207_141002.jpg.jpeg"
   },
   {
-   "title": "6 manfaat beras kencur, jamu tradisional yang kaya khasiatnya",
-   "link": "https://www.antaranews.com/berita/5945699/6-manfaat-beras-kencur-jamu-tradisional-yang-kaya-khasiatnya",
+   "title": "Iran akan adakan pertemuan menlu enam negara bahas keamanan regional",
+   "link": "https://www.antaranews.com/berita/5946043/iran-akan-adakan-pertemuan-menlu-enam-negara-bahas-keamanan-regional",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-31T23:20:11Z",
-   "image": "https://img.antaranews.com/cache/800x533/2023/11/07/antarafoto-inovasi-perkuat-ekspor-produk-jamu-6112023-hdk-2.jpg"
+   "published": "2027-01-01T06:11:40Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/07/21/iran.jpg"
   },
   {
-   "title": "10 makanan untuk memperkuat tulang dan mencegah osteoporosis",
-   "link": "https://www.antaranews.com/berita/5945695/10-makanan-untuk-memperkuat-tulang-dan-mencegah-osteoporosis",
+   "title": "Garudayaksa FC lepas Aldo Claudio ke Persipura demi jam terbang",
+   "link": "https://www.antaranews.com/berita/5946039/garudayaksa-fc-lepas-aldo-claudio-ke-persipura-demi-jam-terbang",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-31T23:18:20Z",
-   "image": "https://img.antaranews.com/cache/800x533/2021/01/23/WhatsApp-Image-2021-01-23-at-10.28.51-1.jpeg"
+   "published": "2027-01-01T06:10:03Z",
+   "image": "https://img.antaranews.com/cache/800x533/2022/06/06/F4174B12-53E8-4A07-88C9-8D8549FBA69E.jpeg"
   },
   {
-   "title": "6 penyebab kekurangan magnesium yang perlu diwaspadai",
-   "link": "https://www.antaranews.com/berita/5945691/6-penyebab-kekurangan-magnesium-yang-perlu-diwaspadai",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-31T23:16:15Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/07/07/IMG-20260707-WA0022.jpg"
-  },
-  {
-   "title": "Bus Wisata Tahun Baru Terpental ke Jurang, 23 Orang Meninggal Dunia",
-   "link": "https://www.cnbcindonesia.com/news/20270101055004-4-799009/bus-wisata-tahun-baru-terpental-ke-jurang-23-orang-meninggal-dunia",
-   "source": "CNBC Indonesia",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-31T23:15:04Z",
-   "image": "https://awsimages.detik.net.id/visual/2026/11/02/sebuah-bus-terjun-ke-lereng-curam-setelah-bertabrakan-dengan-mobil-di-dekat-barcelona-spanyol-minggu-25102026-1793584372264_169.png?w=1200&q=90"
-  },
-  {
-   "title": "Magnesium bisa membantu menurunkan tekanan darah? Ini faktanya",
-   "link": "https://www.antaranews.com/berita/5945687/magnesium-bisa-membantu-menurunkan-tekanan-darah-ini-faktanya",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-31T23:13:25Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/08/capaian-cek-kesehatan-gratis-di-kupang-2925155.jpeg"
-  },
-  {
-   "title": "7 tanda kekurangan magnesium yang perlu diwaspadai",
-   "link": "https://www.antaranews.com/berita/5945683/7-tanda-kekurangan-magnesium-yang-perlu-diwaspadai",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-31T23:11:22Z",
-   "image": "https://img.antaranews.com/cache/800x533/2024/04/02/lelah1.jpg"
-  },
-  {
-   "title": "Magnesium bisa atasi insomnia, mitos atau fakta?",
-   "link": "https://www.antaranews.com/berita/5945679/magnesium-bisa-atasi-insomnia-mitos-atau-fakta",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-31T23:08:13Z",
-   "image": "https://img.antaranews.com/cache/800x533/2022/03/18/pexels-shvets-production-8410726.jpg"
-  },
-  {
-   "title": "Keseruan perayaan malam tahun baru 2027 di gedung tertinggi Jakarta",
-   "link": "https://www.antaranews.com/berita/5945675/keseruan-perayaan-malam-tahun-baru-2027-di-gedung-tertinggi-jakarta",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-31T23:07:46Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/782a4225-2500-4d3b-8c53-42f8210ecfaa.jpeg"
-  },
-  {
-   "title": "5 manfaat magnesium untuk otot, dari kontraksi hingga performa",
-   "link": "https://www.antaranews.com/berita/5945671/5-manfaat-magnesium-untuk-otot-dari-kontraksi-hingga-performa",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2026-12-31T23:06:09Z",
-   "image": "https://img.antaranews.com/cache/800x533/2012/01/20120116magnesium.jpg"
-  },
-  {
-   "title": "6 risiko mobil menerobos banjir, mesin bisa rusak parah",
-   "link": "https://otomotif.antaranews.com/berita/5945667/6-risiko-mobil-menerobos-banjir-mesin-bisa-rusak-parah",
+   "title": "Bandara Soetta layani 2,27 juta penumpang selama periode Nataru",
+   "link": "https://www.antaranews.com/berita/5946035/bandara-soetta-layani-227-juta-penumpang-selama-periode-nataru",
    "source": "ANTARA",
    "cats": [
     "Terkini",
     "Ekonomi"
    ],
-   "published": "2026-12-31T23:03:44Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/03/08/banjir-di-jalan-raya-ciledug-2746487.jpg"
+   "published": "2027-01-01T06:08:26Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/1000655608.jpg"
   },
   {
-   "title": "Lama tidak olahraga saat liburan? Ini cara memulainya lagi",
-   "link": "https://www.antaranews.com/berita/5945663/lama-tidak-olahraga-saat-liburan-ini-cara-memulainya-lagi",
+   "title": "AI tunjukkan kemampuan munculkan gagasan baru dalam matematika",
+   "link": "https://www.antaranews.com/berita/5946031/ai-tunjukkan-kemampuan-munculkan-gagasan-baru-dalam-matematika",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-31T22:59:33Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/19/964503.jpg"
+   "published": "2027-01-01T06:06:53Z",
+   "image": "https://img.antaranews.com/cache/800x533/2019/10/06/geometry-1023846_960_720.jpg"
   },
   {
-   "title": "Mengapa Kuba masih dipenuhi mobil klasik Amerika era 1950-an?",
-   "link": "https://otomotif.antaranews.com/berita/5945659/mengapa-kuba-masih-dipenuhi-mobil-klasik-amerika-era-1950-an",
+   "title": "Video: Jurus Investasi Saat Tantangan Berat Bayangi IHSG-Rupiah 2027",
+   "link": "https://www.cnbcindonesia.com/market/20261231163528-19-798901/video-jurus-investasi-saat-tantangan-berat-bayangi-ihsg-rupiah-2027",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2027-01-01T06:00:26Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/31/tantangan-berat-membayangi-ihsg-rupiah-apbn-di-2027-apa-strategi-investasi-terbaik-1798711777649_169.png?w=1200&q=90"
+  },
+  {
+   "title": "Borneo FC umumkan lepas empat pemain asing",
+   "link": "https://www.antaranews.com/berita/5946027/borneo-fc-umumkan-lepas-empat-pemain-asing",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2027-01-01T05:53:30Z",
+   "image": "https://img.antaranews.com/cache/800x533/2025/07/10/Pemain-asing-baru-Borneo-FC-Samarinda-10072025-MRH-10.jpg"
+  },
+  {
+   "title": "Bencana alam mendera warga di Tanah Datar dan Kerinci pada awal Tahun 2027",
+   "link": "https://www.antaranews.com/foto/5946023/bencana-alam-mendera-warga-di-tanah-datar-dan-kerinci-pada-awal-tahun-2027",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2027-01-01T05:47:17Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/Longsor-dan-banjir-bandang-di-Tanah-Datar-010127-Ief-5.jpg"
+  },
+  {
+   "title": "Ekspor Satu Pintu via NADI Resmi Berlaku, DSI Cek 58.000 Ton Batu Bara",
+   "link": "https://www.cnbcindonesia.com/market/20270101121203-17-799063/ekspor-satu-pintu-via-nadi-resmi-berlaku-dsi-cek-58000-ton-batu-bara",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2027-01-01T05:45:03Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/04/ceo-danantara-sumberdaya-indonesia-luke-thomas-mahony-saat-menghadiri-new-asia-forum-di-nusa-dua-bali-jumat-4122026-1796375761425_169.png?w=1200&q=90"
+  },
+  {
+   "title": "Makanan khas tahun baru di Asia",
+   "link": "https://www.antaranews.com/infografik/5946011/makanan-khas-tahun-baru-di-asia",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2027-01-01T05:45:00Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/20270101-Makanan-khas-tahun-baru-di-Asia.jpg"
+  },
+  {
+   "title": "Arus lalu lintas di Gerbang Tol Cikatama ramai lancar saat tahun baru",
+   "link": "https://www.antaranews.com/video/5946007/arus-lalu-lintas-di-gerbang-tol-cikatama-ramai-lancar-saat-tahun-baru",
    "source": "ANTARA",
    "cats": [
     "Terkini",
     "Ekonomi"
    ],
-   "published": "2026-12-31T22:55:13Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/26/Kuba-masih-diembargo-AS-ekonomi.jpg"
+   "published": "2027-01-01T05:44:37Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/AYM_ARUS-LALU-LINTAS-DI-GERBANG-TOL.jpg"
   },
   {
-   "title": "Berhenti merokok 2027: Cara mengelola stres tanpa rokok",
-   "link": "https://www.antaranews.com/berita/5945655/berhenti-merokok-2027-cara-mengelola-stres-tanpa-rokok",
+   "title": "Dengan hanbok, wisatawan abadikan momen salju di Istana Gyeongbokgung",
+   "link": "https://www.antaranews.com/berita/5946019/dengan-hanbok-wisatawan-abadikan-momen-salju-di-istana-gyeongbokgung",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-31T22:50:39Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/07/1001529875.jpg"
+   "published": "2027-01-01T05:42:39Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/CjkinzN000002_20270101_CBMFN0A001.jpg"
   },
   {
-   "title": "Potret kehidupan di Kuba: Sulit pangan, listrik, dan bahan bakar",
-   "link": "https://www.antaranews.com/berita/5945651/potret-kehidupan-di-kuba-sulit-pangan-listrik-dan-bahan-bakar",
+   "title": "Wisata matahari terbit di Candi Borobudur",
+   "link": "https://www.antaranews.com/foto/5946015/wisata-matahari-terbit-di-candi-borobudur",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2026-12-31T22:48:03Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/30/thumbs_b_c_9ef4d6ad40710dc7ffa9f8578b324df2.jpg"
+   "published": "2027-01-01T05:42:26Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/wisata-matahari-terbit-di-borobudur-010127-aez-6.jpg"
   },
   {
-   "title": "2027, Jabar larang parkir komersial-pungutan reklame di jalan provinsi",
-   "link": "https://www.antaranews.com/berita/5945559/2027-jabar-larang-parkir-komersial-pungutan-reklame-di-jalan-provinsi",
+   "title": "Operasi Lilin hari ke-9, angka kecelakaan dan korban jiwa menurun",
+   "link": "https://www.antaranews.com/berita/5946003/operasi-lilin-hari-ke-9-angka-kecelakaan-dan-korban-jiwa-menurun",
    "source": "ANTARA",
    "cats": [
-    "Ekonomi"
+    "Terkini"
    ],
-   "published": "2026-12-31T17:22:19Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1000041467.jpg"
+   "published": "2027-01-01T05:30:38Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/1000100030.jpg"
   },
   {
-   "title": "Jasamarga prediksi 54.844 kendaraan kembali ke Jakarta pada 3 Januari",
-   "link": "https://www.antaranews.com/berita/5945531/jasamarga-prediksi-54844-kendaraan-kembali-ke-jakarta-pada-3-januari",
+   "title": "Basarnas: Korban banjir bandang di Parimo bertambah jadi lima orang",
+   "link": "https://www.antaranews.com/berita/5945999/basarnas-korban-banjir-bandang-di-parimo-bertambah-jadi-lima-orang",
    "source": "ANTARA",
    "cats": [
-    "Ekonomi"
+    "Terkini"
    ],
-   "published": "2026-12-31T17:01:18Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1000642658.jpg"
+   "published": "2027-01-01T05:27:06Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/1000684673.jpg"
   },
   {
-   "title": "Tanpa CFN, mayoritas hotel di Puncak hampir penuh",
-   "link": "https://www.antaranews.com/berita/5945527/tanpa-cfn-mayoritas-hotel-di-puncak-hampir-penuh",
+   "title": "Pemkab Siak Riau sambut baik temuan minyak PT BSP 2.820 barel per hari",
+   "link": "https://www.antaranews.com/berita/5945995/pemkab-siak-riau-sambut-baik-temuan-minyak-pt-bsp-2820-barel-per-hari",
    "source": "ANTARA",
    "cats": [
+    "Terkini",
     "Ekonomi"
    ],
-   "published": "2026-12-31T17:00:01Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1003639463.jpg"
+   "published": "2027-01-01T05:24:32Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/1000882295.jpg"
   },
   {
-   "title": "Sebanyak 946.629 kendaraan lintasi Tol Cikampek Utama hingga H-1 2027",
-   "link": "https://www.antaranews.com/berita/5945511/sebanyak-946629-kendaraan-lintasi-tol-cikampek-utama-hingga-h-1-2027",
+   "title": "Menjaga wajah Jakarta tetap bersih setelah pesta tahun baru usai",
+   "link": "https://www.antaranews.com/berita/5945991/menjaga-wajah-jakarta-tetap-bersih-setelah-pesta-tahun-baru-usai",
    "source": "ANTARA",
    "cats": [
-    "Ekonomi"
+    "Terkini"
    ],
-   "published": "2026-12-31T16:43:00Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1000642636.jpg"
+   "published": "2027-01-01T05:21:48Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/WhatsApp-Image-2027-01-01-at-03.36.25.jpeg"
   },
   {
-   "title": "Sebanyak 331 ribu kendaraan keluar Jakarta jelang Tahun Baru",
-   "link": "https://www.antaranews.com/berita/5945467/sebanyak-331-ribu-kendaraan-keluar-jakarta-jelang-tahun-baru",
+   "title": "Kementerian PU: Zero ODOL tekan laju kerusakan jalan nasional dan tol",
+   "link": "https://www.antaranews.com/berita/5945975/kementerian-pu-zero-odol-tekan-laju-kerusakan-jalan-nasional-dan-tol",
    "source": "ANTARA",
    "cats": [
+    "Terkini",
     "Ekonomi"
    ],
-   "published": "2026-12-31T16:17:15Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/721521.jpg"
+   "published": "2027-01-01T04:42:10Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/WhatsApp-Image-2027-01-01-at-11.15.42_edited.jpg"
   },
   {
-   "title": "Swara Prambanan 2026 angkat konsep retro dan libatkan musisi lokal",
-   "link": "https://www.antaranews.com/berita/5945431/swara-prambanan-2026-angkat-konsep-retro-dan-libatkan-musisi-lokal",
+   "title": "Kemenhub catat 16,8 juta orang gunakan angkutan umum hingga H+5 Natal",
+   "link": "https://www.antaranews.com/berita/5945967/kemenhub-catat-168-juta-orang-gunakan-angkutan-umum-hingga-h-5-natal",
    "source": "ANTARA",
    "cats": [
+    "Terkini",
     "Ekonomi"
    ],
-   "published": "2026-12-31T15:52:19Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/319015.jpg"
+   "published": "2027-01-01T04:33:33Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/Jumlah-penumpang-kereta-api-saat-libur-Nataru-211226-ard-7.jpg"
   },
   {
-   "title": "Pertamina siagakan 1.487 SPBU layani kebutuhan energi saat Tahun Baru",
-   "link": "https://www.antaranews.com/berita/5945395/pertamina-siagakan-1487-spbu-layani-kebutuhan-energi-saat-tahun-baru",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T15:18:16Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/IMG_7164.jpeg"
-  },
-  {
-   "title": "Jabar pastikan lepas Kertajati ke Kemhan 9 Januari tanpa tukar guling",
-   "link": "https://www.antaranews.com/berita/5945367/jabar-pastikan-lepas-kertajati-ke-kemhan-9-januari-tanpa-tukar-guling",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T15:06:08Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1000041481.jpg"
-  },
-  {
-   "title": "ITDC targetkan 10.000 warga rayakan malam Tahun Baru 2027 di Mandalika",
-   "link": "https://www.antaranews.com/berita/5945351/itdc-targetkan-10000-warga-rayakan-malam-tahun-baru-2027-di-mandalika",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T14:55:09Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/1000125807.jpg"
-  },
-  {
-   "title": "Menteri Dody siapkan pelebaran jalur maut Muaro Bungo-Jambi 4 lajur",
-   "link": "https://www.antaranews.com/berita/5945319/menteri-dody-siapkan-pelebaran-jalur-maut-muaro-bungo-jambi-4-lajur",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T14:22:38Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/PHOTO-2026-12-31-20-31-47.jpeg"
-  },
-  {
-   "title": "Pemprov Kalsel optimalkan 33 BUMDes untuk kembangkan wisata desa",
-   "link": "https://www.antaranews.com/berita/5945307/pemprov-kalsel-optimalkan-33-bumdes-untuk-kembangkan-wisata-desa",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2026-12-31T14:19:07Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/IMG_7744.jpeg"
-  },
-  {
-   "title": "BTN Siapkan Pembiayaan Rumah Subsidi 2027, FLPP dan Tapera Berlanjut",
-   "link": "https://www.cnbcindonesia.com/market/20261231205536-17-798973/btn-siapkan-pembiayaan-rumah-subsidi-2027-flpp-dan-tapera-berlanjut",
+   "title": "Langgar Aturan Pasar Modal, Ini Daftar Bos Sekuritas yang Kena Sanksi",
+   "link": "https://www.cnbcindonesia.com/market/20270101095452-17-799053/langgar-aturan-pasar-modal-ini-daftar-bos-sekuritas-yang-kena-sanksi",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-31T14:05:36Z",
-   "image": "https://awsimages.detik.net.id/visual/2024/10/14/direktur-finance-and-risk-management-pt-mandiri-utama-finance-rully-setiawan-memberikan-pemaparan-dalam-acara-repnas-national--3_169.jpeg?w=1200&q=90"
+   "published": "2027-01-01T04:00:00Z",
+   "image": "https://awsimages.detik.net.id/visual/2024/03/26/ilustrasi-ojk-cnbc-indonesiafaisal-rahman-1_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "AMRO Wanti-Wanti Harga Barang di RI Kian Mahal",
-   "link": "https://www.cnbcindonesia.com/market/20261231134830-17-798817/amro-wanti-wanti-harga-barang-di-ri-kian-mahal",
+   "title": "PNM perkuat komitmen 2027 buka kesempatan perempuan kembangkan usaha",
+   "link": "https://www.antaranews.com/berita/5945931/pnm-perkuat-komitmen-2027-buka-kesempatan-perempuan-kembangkan-usaha",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2027-01-01T03:58:32Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/pnmlagi.jpeg"
+  },
+  {
+   "title": "Wamentan Saleh: Produksi bawang putih capai 30.350 ton sepanjang 2026",
+   "link": "https://www.antaranews.com/berita/5945923/wamentan-saleh-produksi-bawang-putih-capai-30350-ton-sepanjang-2026",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2027-01-01T03:51:04Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/IMG_6352.jpeg"
+  },
+  {
+   "title": "Jangan Asal Pakai AI! Data Pribadi dan Isi Rekening Taruhannya",
+   "link": "https://www.cnbcindonesia.com/market/20270101085058-17-799041/jangan-asal-pakai-ai-data-pribadi-dan-isi-rekening-taruhannya",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2026-12-31T13:50:00Z",
-   "image": "https://awsimages.detik.net.id/visual/2018/08/02/3ca5fbeb-3309-40b2-968d-a376eca81d11_169.jpeg?w=1200&q=90"
+   "published": "2027-01-01T03:50:00Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/18/ilustrasi-ai-1797568139803_169.png?w=1200&q=90"
+  },
+  {
+   "title": "Modernisasi pertanian, Kementan salurkan 86 ribu alsintan selama 2026",
+   "link": "https://www.antaranews.com/berita/5945883/modernisasi-pertanian-kementan-salurkan-86-ribu-alsintan-selama-2026",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2027-01-01T02:37:38Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/PHOTO-2026-12-31-13-46-28.jpeg"
+  },
+  {
+   "title": "Harga cabai rawit Rp104.000/kg, telur ayam Rp30.150/kg 1 Januari",
+   "link": "https://www.antaranews.com/berita/5945859/harga-cabai-rawit-rp104000-kg-telur-ayam-rp30150-kg-1-januari",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2027-01-01T02:05:04Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/28/IMG_5793.jpeg"
+  },
+  {
+   "title": "Ekspor produk Banyuwangi terus meningkat dalam kurun waktu empat tahun",
+   "link": "https://www.antaranews.com/berita/5945847/ekspor-produk-banyuwangi-terus-meningkat-dalam-kurun-waktu-empat-tahun",
+   "source": "ANTARA",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2027-01-01T01:33:03Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/20260828_111732.jpg"
+  },
+  {
+   "title": "Hari pertama 2027 harga emas Antam kini dibanderol Rp2,427 juta/gram",
+   "link": "https://www.antaranews.com/berita/5945815/hari-pertama-2027-harga-emas-antam-kini-dibanderol-rp2427-juta-gram",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini",
+    "Ekonomi"
+   ],
+   "published": "2027-01-01T00:21:20Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/10/31/harga-emas-antam-turun-2829983.jpg"
   },
   {
    "title": "iPhone 15 masih layak dibeli pada 2027? Ini 8 keunggulannya",
