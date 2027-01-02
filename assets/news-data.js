@@ -1,297 +1,281 @@
 /* Dibuat otomatis oleh scripts/update_news.py. Jangan diedit manual. */
 window.NEWS_DATA = {
- "updated": "2027-01-01T19:42:39Z",
+ "updated": "2027-01-02T05:46:35Z",
  "items": [
   {
-   "title": "CEO ingin Bayern Muenchen tetap di level elit Eropa",
-   "link": "https://www.antaranews.com/berita/5946723/ceo-ingin-bayern-muenchen-tetap-di-level-elit-eropa",
+   "title": "Iran memastikan Penasihat Saeed Jalili gugur dalam serangan AS",
+   "link": "https://www.antaranews.com/berita/5947015/iran-memastikan-penasihat-saeed-jalili-gugur-dalam-serangan-as",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2027-01-01T17:56:12Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/19/image-2026-12-19T053916.103.jpg"
+   "published": "2027-01-02T05:41:27Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/02/Saeed-Jalili-Penasehat-Iran.jpg"
   },
   {
-   "title": "Pochettino pantau empat pemain jelang hadapi Brighton",
-   "link": "https://www.antaranews.com/berita/5946719/pochettino-pantau-empat-pemain-jelang-hadapi-brighton",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2027-01-01T17:44:22Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/28/1000104487.jpg"
-  },
-  {
-   "title": "Jersei spesial 100 tahun Roma diluncurkan",
-   "link": "https://www.antaranews.com/berita/5946715/jersei-spesial-100-tahun-roma-diluncurkan",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2027-01-01T17:31:03Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/02/ac4b53a25d7f-red-matchwear-jerseystill-life000616x9-1.jpg"
-  },
-  {
-   "title": "Liverpool ingin rekrut pemain baru",
-   "link": "https://www.antaranews.com/berita/5946711/liverpool-ingin-rekrut-pemain-baru",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2027-01-01T17:21:56Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/31/Liverpool.jpg"
-  },
-  {
-   "title": "Dedikasi petugas Jasa Marga, rela lewatkan libur bersama keluarga",
-   "link": "https://www.antaranews.com/video/5946635/dedikasi-petugas-jasa-marga-rela-lewatkan-libur-bersama-keluarga",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2027-01-01T17:20:04Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/DEDIKASI-PETUGAS-JASA-MARGA-RELA-LEWATKAN-LIBUR-BERSAMA-KELUARGA.jpg"
-  },
-  {
-   "title": "Usai cetak triple-double, Cooper Flagg diragukan tampil lawan Rockets",
-   "link": "https://www.antaranews.com/berita/5946707/usai-cetak-triple-double-cooper-flagg-diragukan-tampil-lawan-rockets",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2027-01-01T17:01:45Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/09/01/1000505229.jpg"
-  },
-  {
-   "title": "BPBD Parigi Moutong dirikan posko induk sebagai pusat informasi",
-   "link": "https://www.antaranews.com/berita/5946703/bpbd-parigi-moutong-dirikan-posko-induk-sebagai-pusat-informasi",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2027-01-01T16:59:15Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/1000684746.jpg"
-  },
-  {
-   "title": "Jadwal Liga Prancis: Verdonk dkk jamu Strasbourg, PSG diuji Lens",
-   "link": "https://www.antaranews.com/berita/5946699/jadwal-liga-prancis-verdonk-dkk-jamu-strasbourg-psg-diuji-lens",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2027-01-01T16:38:23Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/11/04/fbl-eur-c1-bodoe_glimt-lille-1-1-1.jpg"
-  },
-  {
-   "title": "Jadwal Liga Italia: Inter hadapi Jay Idzes dkk, Lazio diuji Fiorentina",
-   "link": "https://www.antaranews.com/berita/5946695/jadwal-liga-italia-inter-hadapi-jay-idzes-dkk-lazio-diuji-fiorentina",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2027-01-01T16:24:56Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/23/XxjpbeE000033_20261223_PEPFN0A001.jpg"
-  },
-  {
-   "title": "TNI ungkap hasil operasi Papua, amankan 113 Senpi KEB sepanjang 2026",
-   "link": "https://www.antaranews.com/video/5946659/tni-ungkap-hasil-operasi-papua-amankan-113-senpi-keb-sepanjang-2026",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2027-01-01T16:23:09Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/SANS_TNI-UNGKAP-HASIL-OPERASI-PAPUA-AMANKAN-113-SENPI-KEB-SEPANJANG-2026.jpg"
-  },
-  {
-   "title": "Pelarian tiga bulan napi Lapas Dompu berakhir di Kabupaten Sumbawa",
-   "link": "https://www.antaranews.com/berita/5946691/pelarian-tiga-bulan-napi-lapas-dompu-berakhir-di-kabupaten-sumbawa",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2027-01-01T16:14:36Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/1002282997.jpg"
-  },
-  {
-   "title": "DLH Kota Jambi sebut volume sampah meningkat saat malam Tahun Baru",
-   "link": "https://www.antaranews.com/berita/5946687/dlh-kota-jambi-sebut-volume-sampah-meningkat-saat-malam-tahun-baru",
-   "source": "ANTARA",
-   "cats": [
-    "Terkini"
-   ],
-   "published": "2027-01-01T16:08:21Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/899566.jpg"
-  },
-  {
-   "title": "Menteri PU targetkan akses jalan menuju SDN di Nagekeo rampung Agustus",
-   "link": "https://www.antaranews.com/berita/5946679/menteri-pu-targetkan-akses-jalan-menuju-sdn-di-nagekeo-rampung-agustus",
+   "title": "Waskita Sriwijaya Tol percepat perbaikan jalan Tol Kayuagung-Palembang",
+   "link": "https://www.antaranews.com/berita/5947011/waskita-sriwijaya-tol-percepat-perbaikan-jalan-tol-kayuagung-palembang",
    "source": "ANTARA",
    "cats": [
     "Terkini",
     "Ekonomi"
    ],
-   "published": "2027-01-01T16:02:19Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/WhatsApp-Image-2570-01-01-at-23.19.31.jpeg"
+   "published": "2027-01-02T05:39:21Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/02/1001898180.jpg"
   },
   {
-   "title": "Jadwal Liga Inggris: MU diuji Brighton, Arsenal jamu Ipswich",
-   "link": "https://www.antaranews.com/berita/5946675/jadwal-liga-inggris-mu-diuji-brighton-arsenal-jamu-ipswich",
+   "title": "Lamine Yamal siap kembali saat Barcelona hadapi Espanyol",
+   "link": "https://www.antaranews.com/berita/5947007/lamine-yamal-siap-kembali-saat-barcelona-hadapi-espanyol",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2027-01-01T15:58:32Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/12/09/image-2026-12-09T054535.604.jpg"
+   "published": "2027-01-02T05:35:39Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/04/1000095146.jpg"
   },
   {
-   "title": "Iran bantah tudingan Trump soal pasokan senjata ke Kuba",
-   "link": "https://www.antaranews.com/berita/5946671/iran-bantah-tudingan-trump-soal-pasokan-senjata-ke-kuba",
+   "title": "Militer Iran balas serang pangkalan AS di Timur Tengah",
+   "link": "https://www.antaranews.com/berita/5947003/militer-iran-balas-serang-pangkalan-as-di-timur-tengah",
    "source": "ANTARA",
    "cats": [
     "Terkini"
    ],
-   "published": "2027-01-01T15:58:24Z",
-   "image": "https://img.antaranews.com/cache/800x533/2026/05/24/XxjpbeE000079_20260512_PEPFN0A001.jpg"
+   "published": "2027-01-02T05:31:06Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/17/thumbs_b_c_910d963ad383e629a522563d3c3393df.jpg"
   },
   {
-   "title": "Bandara Bali: Pergerakan pesawat 14 hari lampaui Nataru tahun lalu",
-   "link": "https://www.antaranews.com/berita/5946631/bandara-bali-pergerakan-pesawat-14-hari-lampaui-nataru-tahun-lalu",
+   "title": "Kemlu Iran sebut serangan AS-Israel langgar Piagam PBB",
+   "link": "https://www.antaranews.com/berita/5946999/kemlu-iran-sebut-serangan-as-israel-langgar-piagam-pbb",
    "source": "ANTARA",
    "cats": [
-    "Ekonomi"
+    "Terkini"
    ],
-   "published": "2027-01-01T15:29:36Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/IMG_7995.jpeg"
+   "published": "2027-01-02T05:28:15Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/02/thumbs_b_a1a66a1cd7c5010a90e010f18f81e931.jpg"
   },
   {
-   "title": "Kepri siapkan strategi tingkatkan masa tinggal wisman di 2027",
-   "link": "https://www.antaranews.com/berita/5946627/kepri-siapkan-strategi-tingkatkan-masa-tinggal-wisman-di-2027",
+   "title": "Hari kedua 2027, arus lalu lintas di GT Cikatama ramai lancar",
+   "link": "https://www.antaranews.com/video/5946979/hari-kedua-2027-arus-lalu-lintas-di-gt-cikatama-ramai-lancar",
    "source": "ANTARA",
    "cats": [
-    "Ekonomi"
+    "Terkini"
    ],
-   "published": "2027-01-01T15:21:47Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/IMG-20270101-WA0030.jpg"
+   "published": "2027-01-02T05:25:14Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/AYM_ARUS-LALIN-GT-CIKATAMA-RAMAI.jpg"
   },
   {
-   "title": "Realisasi belanja Aceh 2026 capai 96 persen dan tak tinggalkan utang",
-   "link": "https://www.antaranews.com/berita/5946619/realisasi-belanja-aceh-2026-capai-96-persen-dan-tak-tinggalkan-utang",
+   "title": "Jelang Berakhirnya Angkutan Nataru, Penjualan Tiket Kereta Api Tembus 4,29 Juta, Lampaui Capaian Tahun Sebelumnya",
+   "link": "https://www.antaranews.com/berita/5946995/jelang-berakhirnya-angkutan-nataru-penjualan-tiket-kereta-api-tembus-429-juta-lampaui-capaian-tahun-sebelumnya",
    "source": "ANTARA",
    "cats": [
-    "Ekonomi"
+    "Terkini"
    ],
-   "published": "2027-01-01T15:10:02Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/392955.jpg"
+   "published": "2027-01-02T05:24:11Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/02/arus-balik-KAI-2.jpg"
   },
   {
-   "title": "Binance Wallet Stop Sementara Pengirimin Kripto Pasca Insiden Relay",
-   "link": "https://www.cnbcindonesia.com/market/20270101203356-17-799126/binance-wallet-stop-sementara-pengirimin-kripto-pasca-insiden-relay",
+   "title": "OKI kecam berlanjutnya agresi Israel di Jalur Gaza",
+   "link": "https://www.antaranews.com/berita/5946991/oki-kecam-berlanjutnya-agresi-israel-di-jalur-gaza",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2027-01-02T05:23:39Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/AA-20261231-43504099-43504086-PALESTINIAN_ARTISTS_WELCOME_2027_WITH_A_MURAL_PAINTED_ON_A_WALL_BEARING_THE_SCARS_OF_ISRAELI_ATTACKS.jpg"
+  },
+  {
+   "title": "Antisipasi Arus Balik Tahun Baru, KAI Perpanjang Operasional 28 Perjalanan KA Tambahan hingga 5 Januari 2027",
+   "link": "https://www.antaranews.com/berita/5946987/antisipasi-arus-balik-tahun-baru-kai-perpanjang-operasional-28-perjalanan-ka-tambahan-hingga-5-januari-2027",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2027-01-02T05:22:48Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/02/arus-balik-KAI.jpg"
+  },
+  {
+   "title": "Iran nyatakan siap hadapi serangan lanjutan AS-Israel",
+   "link": "https://www.antaranews.com/berita/5946983/iran-nyatakan-siap-hadapi-serangan-lanjutan-as-israel",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2027-01-02T05:20:29Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/02/28/XxjpbeE000279_20260228_PEPFN0A001A.jpg"
+  },
+  {
+   "title": "AS-Israel Serang Iran, Bandara dan Penerbangan di Timteng Kacau Balau",
+   "link": "https://www.cnbcindonesia.com/news/20270102112620-4-799178/as-israel-serang-iran-bandara-dan-penerbangan-di-timteng-kacau-balau",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2027-01-02T05:20:00Z",
+   "image": "https://awsimages.detik.net.id/visual/2027/01/02/iran-crisisusa-1798848737668_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "AS siapkan opsi serangan lanjutan terhadap Kuba",
+   "link": "https://www.antaranews.com/berita/5946975/as-siapkan-opsi-serangan-lanjutan-terhadap-kuba",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2027-01-02T05:17:26Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/AA-20261231-43504426-43504411-MILITARY_PRESENCE_ON_LAST_DAY_OF_2026_IN_HAVANA.jpg"
+  },
+  {
+   "title": "Pemkot Depok gratiskan layanan BisKita Trans Depok koridor 2",
+   "link": "https://www.antaranews.com/berita/5946971/pemkot-depok-gratiskan-layanan-biskita-trans-depok-koridor-2",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini",
+    "Ekonomi"
+   ],
+   "published": "2027-01-02T05:13:57Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/02/IMG-20261204-WA0042-1.jpg"
+  },
+  {
+   "title": "Diduga mengantuk, sopir truk sampah tabrak separator Busway di Jakbar",
+   "link": "https://www.antaranews.com/berita/5946967/diduga-mengantuk-sopir-truk-sampah-tabrak-separator-busway-di-jakbar",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini"
+   ],
+   "published": "2027-01-02T05:01:31Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/02/126464.jpg"
+  },
+  {
+   "title": "Penerimaan pajak daerah Kudus melampaui target",
+   "link": "https://www.antaranews.com/berita/5946963/penerimaan-pajak-daerah-kudus-melampaui-target",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini",
+    "Ekonomi"
+   ],
+   "published": "2027-01-02T05:00:01Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/02/pbb-elektronik.jpg.jpeg"
+  },
+  {
+   "title": "Tentara Terbukti Cuan Rp7,3 M Usai Taruhan Presiden Bakal Ditangkap",
+   "link": "https://www.cnbcindonesia.com/market/20270102111638-17-799177/tentara-terbukti-cuan-rp73-m-usai-taruhan-presiden-bakal-ditangkap",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2027-01-01T14:45:57Z",
-   "image": "https://awsimages.detik.net.id/visual/2027/01/01/binance-reutersdado-ruvicillustrationfile-photo-1798809097376_169.jpeg?w=1200&q=90"
+   "published": "2027-01-02T05:00:00Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/01/05/aksi-rdemonstrasi-menentang-tindakan-as-di-venezuela-setelah-presiden-as-donald-trump-mengatakan-as-telah-menyerang-venezuela--1767571626732_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "Warga perbatasan Krayan sambut tahun baru dengan listrik PLN",
-   "link": "https://www.antaranews.com/berita/5946603/warga-perbatasan-krayan-sambut-tahun-baru-dengan-listrik-pln",
+   "title": "Pertamina Patra Niaga: Ketahanan energi terjaga selama periode Nataru",
+   "link": "https://www.antaranews.com/berita/5946951/pertamina-patra-niaga-ketahanan-energi-terjaga-selama-periode-nataru",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini",
+    "Ekonomi"
+   ],
+   "published": "2027-01-02T04:51:03Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/02/1000514803.jpg"
+  },
+  {
+   "title": "PLN EPI lestarikan ekosistem laut di Pulau Pemping, Kepri",
+   "link": "https://www.antaranews.com/berita/5946919/pln-epi-lestarikan-ekosistem-laut-di-pulau-pemping-kepri",
    "source": "ANTARA",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2027-01-01T14:38:45Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/IMG_7316.jpeg"
+   "published": "2027-01-02T04:00:32Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/02/1000512627.jpg"
   },
   {
-   "title": "Telkom Indonesia (TLKM) Merger Dua Anak Usahanya Ini",
-   "link": "https://www.cnbcindonesia.com/market/20270101184903-17-799118/telkom-indonesia--tlkm--merger-dua-anak-usahanya-ini",
+   "title": "Video: Tahun 2026 Jadi Awal Era Suku Bunga Tinggi",
+   "link": "https://www.cnbcindonesia.com/market/20261231151951-19-798860/video-tahun-2026-jadi-awal-era-suku-bunga-tinggi",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2027-01-01T14:15:04Z",
-   "image": "https://awsimages.detik.net.id/visual/2025/06/05/grapari-telkom-group-cnbc-indonesiafaisal-rahman-1749113200708_169.jpeg?w=1200&q=90"
+   "published": "2027-01-02T03:45:51Z",
+   "image": "https://awsimages.detik.net.id/visual/2026/12/31/tahun-2026-jadi-awal-era-suku-bunga-tinggi-1798711843253_169.png?w=1200&q=90"
   },
   {
-   "title": "IDM sambut lima wisatawan pertama pertunjukan Legenda Roro Jonggrang",
-   "link": "https://www.antaranews.com/berita/5946571/idm-sambut-lima-wisatawan-pertama-pertunjukan-legenda-roro-jonggrang",
+   "title": "Surabaya, libur yang menjelajah",
+   "link": "https://www.antaranews.com/berita/5946915/surabaya-libur-yang-menjelajah",
    "source": "ANTARA",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2027-01-01T14:04:04Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/321186.jpg"
+   "published": "2027-01-02T03:40:26Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/02/IMG_5418.jpg"
   },
   {
-   "title": "Wamenpar liburan tahun baru di Jember untuk dukung sektor pariwisata",
-   "link": "https://www.antaranews.com/berita/5946551/wamenpar-liburan-tahun-baru-di-jember-untuk-dukung-sektor-pariwisata",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2027-01-01T13:31:07Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/WhatsApp-Image-2027-01-01-at-19.25.30-1.jpeg"
-  },
-  {
-   "title": "Pajak Denpasar tembus Rp2,094 triliun lampaui target 110,36 persen",
-   "link": "https://www.antaranews.com/berita/5946527/pajak-denpasar-tembus-rp2094-triliun-lampaui-target-11036-persen",
-   "source": "ANTARA",
-   "cats": [
-    "Ekonomi"
-   ],
-   "published": "2027-01-01T13:04:07Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/1001849456_1.jpg"
-  },
-  {
-   "title": "Dirut PTBA Blak-blakan Soal Ekspor Batu Bara Perdana Diawasi DSI",
-   "link": "https://www.cnbcindonesia.com/market/20270101172439-17-799106/dirut-ptba-blak-blakan-soal-ekspor-batu-bara-perdana-diawasi-dsi",
+   "title": "Ekonom Sebut Rupiah Jadi Penyerap Guncangan Ekonomi Nasional",
+   "link": "https://www.cnbcindonesia.com/market/20270102102618-17-799165/ekonom-sebut-rupiah-jadi-penyerap-guncangan-ekonomi-nasional",
    "source": "CNBC Indonesia",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2027-01-01T12:45:05Z",
-   "image": "https://awsimages.detik.net.id/visual/2027/01/01/pt-bukit-asam-persero-tbk-ptba-anggota-holding-industri-pertambangan-mind-id-menandai-dimulainya-implementasi-resmi-sistem-nat-1798796589009_169.jpeg?w=1200&q=90"
+   "published": "2027-01-02T03:29:36Z",
+   "image": "https://awsimages.detik.net.id/visual/2022/11/07/ilustrasi-dolar-dan-rupiah_169.jpeg?w=1200&q=90"
   },
   {
-   "title": "Kereta api jadi pilihan warga libur Nataru 2027, hindari macet jalan",
-   "link": "https://www.antaranews.com/berita/5946511/kereta-api-jadi-pilihan-warga-libur-nataru-2027-hindari-macet-jalan",
+   "title": "Jumlah mobil yang melintasi Cikampek Utama turun pada pagi kedua 2027",
+   "link": "https://www.antaranews.com/berita/5946871/jumlah-mobil-yang-melintasi-cikampek-utama-turun-pada-pagi-kedua-2027",
+   "source": "ANTARA",
+   "cats": [
+    "Terkini",
+    "Ekonomi"
+   ],
+   "published": "2027-01-02T02:51:27Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/02/14534.jpg"
+  },
+  {
+   "title": "PIHPS catat harga cabai rawit Rp86.850/kg, telur ayam Rp29.400/kg",
+   "link": "https://www.antaranews.com/berita/5946843/pihps-catat-harga-cabai-rawit-rp86850-kg-telur-ayam-rp29400-kg",
    "source": "ANTARA",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2027-01-01T12:42:27Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/IMG_6647.jpeg"
+   "published": "2027-01-02T02:04:54Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/12/28/IMG_5793.jpeg"
   },
   {
-   "title": "Trafik lalin Tol Tangerang-Merak capai 2,23 juta kendaraan saat Nataru",
-   "link": "https://www.antaranews.com/berita/5946507/trafik-lalin-tol-tangerang-merak-capai-223-juta-kendaraan-saat-nataru",
+   "title": "Aturan Terkini Saldo Minimal Nasabah Prioritas Bank Mandiri-BRI-BNI",
+   "link": "https://www.cnbcindonesia.com/market/20270102083838-17-799156/aturan-terkini-saldo-minimal-nasabah-prioritas-bank-mandiri-bri-bni",
+   "source": "CNBC Indonesia",
+   "cats": [
+    "Ekonomi"
+   ],
+   "published": "2027-01-02T02:00:02Z",
+   "image": "https://awsimages.detik.net.id/visual/2024/04/22/nasabah-prioritas-pexels_169.jpeg?w=1200&q=90"
+  },
+  {
+   "title": "Mengunci swasembada 2026, menata stabilitas pangan 2027",
+   "link": "https://www.antaranews.com/berita/5946783/mengunci-swasembada-2026-menata-stabilitas-pangan-2027",
    "source": "ANTARA",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2027-01-01T12:42:16Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/36560747-2598-4a4b-8ef1-435beeb01c95-1_all_1931_1.jpg"
+   "published": "2027-01-02T00:20:30Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/IMG_6443.jpeg"
   },
   {
-   "title": "Hannah Asa Indonesia jangkau 10.850 peserta edukasi keuangan pada 2026",
-   "link": "https://www.antaranews.com/berita/5946483/hannah-asa-indonesia-jangkau-10850-peserta-edukasi-keuangan-pada-2026",
+   "title": "Sabtu ini harga emas Antam tak bergerak di angka Rp2,427 juta/gr",
+   "link": "https://www.antaranews.com/berita/5946779/sabtu-ini-harga-emas-antam-tak-bergerak-di-angka-rp2427-juta-gr",
    "source": "ANTARA",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2027-01-01T12:24:14Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/IMG-20261105-WA0018-1.jpg"
+   "published": "2027-01-02T00:09:11Z",
+   "image": "https://img.antaranews.com/cache/800x533/2026/11/10/DSC06456.jpg"
   },
   {
-   "title": "BMW 328xi Touring dimodifikasi menjadi M3 wagon, dijual Rp1,6 miliar",
-   "link": "https://otomotif.antaranews.com/berita/5946459/bmw-328xi-touring-dimodifikasi-menjadi-m3-wagon-dijual-rp16-miliar",
+   "title": "Simak selengkapnya harga emas tiga jenama Pegadaian pada Sabtu ini",
+   "link": "https://www.antaranews.com/berita/5946767/simak-selengkapnya-harga-emas-tiga-jenama-pegadaian-pada-sabtu-ini",
    "source": "ANTARA",
    "cats": [
     "Ekonomi"
    ],
-   "published": "2027-01-01T12:03:00Z",
-   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/Untitled-Design-112.jpg"
+   "published": "2027-01-01T23:36:04Z",
+   "image": "https://img.antaranews.com/cache/800x533/2027/01/01/atm-emas-pertama-di-medan-09112026-yudi-4.jpg"
   },
   {
    "title": "iPhone 15 masih layak dibeli pada 2027? Ini 8 keunggulannya",
