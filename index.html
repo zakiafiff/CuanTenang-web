@@ -12,6 +12,7 @@
 <script src="https://cdn.tailwindcss.com"></script>
 <script src="assets/tw-config.js"></script>
 <link rel="icon" type="image/jpeg" href="assets/icons/CuanTenang.jpg">
+<link rel="stylesheet" href="assets/animations.css">
 <style>
 html{scroll-behavior:smooth}
 body{overscroll-behavior-y:none}
@@ -34,49 +35,49 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #006c
 
 <section class="relative overflow-hidden bg-gradient-to-b from-surface-container-low to-surface">
 <div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-2xl lg:py-space-3xl grid lg:grid-cols-2 gap-space-xl items-center">
-<div>
-<span class="inline-flex items-center gap-space-xs rounded-lg bg-secondary-container text-on-secondary-container px-space-sm py-space-xs text-label-md">Gratis &middot; tanpa daftar &middot; data tetap di perangkatmu</span>
+<div class="animate-slide-in-left">
+<span class="inline-flex items-center gap-space-xs rounded-lg bg-secondary-container text-on-secondary-container px-space-sm py-space-xs text-label-md badge-pulse">Gratis &middot; tanpa daftar &middot; data tetap di perangkatmu</span>
 <h1 class="font-display text-display-mobile md:text-display text-primary mt-space-md">Atur gaji <span class="text-secondary">tanpa ribet</span></h1>
 <p class="text-body-lg text-on-surface-variant mt-space-md max-w-xl">Template Excel dan Google Sheets siap pakai untuk mengatur gaji bulanan, mengendalikan cicilan, dan membangun dana darurat. Pilih sesuai besar gajimu.</p>
-<div class="flex flex-wrap gap-space-sm mt-space-lg"><a href="template.html" class="inline-flex items-center justify-center gap-space-xs rounded-lg bg-secondary text-on-secondary px-space-lg py-space-sm font-label-lg text-label-lg hover:opacity-90 transition">Pilih template <span class="material-symbols-outlined">arrow_forward</span></a><a href="belajar.html" class="inline-flex items-center justify-center gap-space-xs rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface px-space-lg py-space-sm font-label-lg text-label-lg hover:bg-surface-container transition"><span class="material-symbols-outlined">calculate</span> Coba kalkulator gaji</a></div>
-<ul class="mt-space-lg flex flex-wrap gap-x-space-lg gap-y-space-xs text-body-sm text-on-surface-variant">
+<div class="flex flex-wrap gap-space-sm mt-space-lg"><a href="template.html" class="btn-ripple inline-flex items-center justify-center gap-space-xs rounded-lg bg-secondary text-on-secondary px-space-lg py-space-sm font-label-lg text-label-lg hover:opacity-90 smooth-transition">Pilih template <span class="material-symbols-outlined">arrow_forward</span></a><a href="belajar.html" class="btn-ripple inline-flex items-center justify-center gap-space-xs rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface px-space-lg py-space-sm font-label-lg text-label-lg hover:bg-surface-container smooth-transition"><span class="material-symbols-outlined">calculate</span> Coba kalkulator gaji</a></div>
+<ul class="mt-space-lg flex flex-wrap gap-x-space-lg gap-y-space-xs text-body-sm text-on-surface-variant" data-stagger>
 <li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary">check_circle</span> Tanpa registrasi</li>
 <li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary">check_circle</span> Format .xlsx</li>
 <li class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-secondary">check_circle</span> Rumus otomatis</li></ul>
 </div>
-<div class="bg-surface-container-lowest rounded-xl shadow-lg border border-outline-variant/40 p-space-lg">
+<div class="bg-surface-container-lowest rounded-xl shadow-lg border border-outline-variant/40 p-space-lg animate-slide-in-right hover-lift">
 <div class="flex items-center justify-between"><span class="font-label-lg text-label-lg text-on-surface-variant">Contoh pembagian gaji</span><span class="rounded-lg bg-surface-container px-space-sm py-space-xs text-label-md text-on-surface-variant">Contoh</span></div>
 <p class="mt-space-md text-label-md uppercase tracking-wide text-on-surface-variant">Gaji bersih per bulan</p>
 <p class="font-display text-currency-display text-primary">Rp 8.500.000</p>
 <div class="mt-space-md space-y-space-md">
-<div><div class="flex justify-between text-body-sm"><span>Kebutuhan (60%)</span><span class="font-bold">Rp 5.100.000</span></div><div class="mt-space-xs h-2 rounded bg-surface-container"><div class="h-2 rounded bg-primary-container" style="width:60%"></div></div></div>
-<div><div class="flex justify-between text-body-sm"><span>Keinginan (20%)</span><span class="font-bold">Rp 1.700.000</span></div><div class="mt-space-xs h-2 rounded bg-surface-container"><div class="h-2 rounded bg-primary-fixed-dim" style="width:20%"></div></div></div>
-<div><div class="flex justify-between text-body-sm"><span>Tabungan &amp; investasi (20%)</span><span class="font-bold">Rp 1.700.000</span></div><div class="mt-space-xs h-2 rounded bg-surface-container"><div class="h-2 rounded bg-secondary" style="width:20%"></div></div></div>
+<div><div class="flex justify-between text-body-sm"><span>Kebutuhan (60%)</span><span class="font-bold">Rp 5.100.000</span></div><div class="mt-space-xs h-2 rounded bg-surface-container"><div class="h-2 rounded bg-primary-container progress-bar-animate" style="width:60%" data-progress="60%"></div></div></div>
+<div><div class="flex justify-between text-body-sm"><span>Keinginan (20%)</span><span class="font-bold">Rp 1.700.000</span></div><div class="mt-space-xs h-2 rounded bg-surface-container"><div class="h-2 rounded bg-primary-fixed-dim progress-bar-animate" style="width:20%" data-progress="20%"></div></div></div>
+<div><div class="flex justify-between text-body-sm"><span>Tabungan &amp; investasi (20%)</span><span class="font-bold">Rp 1.700.000</span></div><div class="mt-space-xs h-2 rounded bg-surface-container"><div class="h-2 rounded bg-secondary progress-bar-animate" style="width:20%" data-progress="20%"></div></div></div>
 </div>
 <p class="mt-space-md text-label-md text-on-surface-variant">Contoh perhitungan dari template Tier 1 (gaji sampai Rp10 juta). Persentase menyesuaikan dengan gajimu.</p>
 </div>
 </div></section>
 
 <section class="max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-2xl">
-<div class="text-center max-w-2xl mx-auto"><h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-primary">Dirancang untuk gaji dan kebiasaan nyata</h2>
+<div class="text-center max-w-2xl mx-auto scroll-reveal"><h2 class="font-display text-headline-lg-mobile md:text-headline-lg text-primary">Dirancang untuk gaji dan kebiasaan nyata</h2>
 <p class="text-body-lg text-on-surface-variant mt-space-sm">Bukan sekadar rumus kaku. Template menyesuaikan dengan besar gajimu dan kondisi keuanganmu.</p></div>
 <div class="grid md:grid-cols-3 gap-gutter mt-space-xl">
-<article class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-space-lg"><span class="material-symbols-outlined text-secondary" style="font-size:28px">tune</span>
+<article class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-space-lg scroll-reveal hover-lift card-interactive"><span class="material-symbols-outlined text-secondary" style="font-size:28px">tune</span>
 <h3 class="font-display text-headline-sm text-primary mt-space-sm">Sesuai rentang gaji</h3>
 <p class="text-body-md text-on-surface-variant mt-space-xs">Ada 4 tier gaji. Di dalam tiap file, persentase alokasi berubah otomatis mengikuti gaji yang kamu isi.</p>
 <a href="template.html" class="inline-block mt-space-md font-label-lg text-label-lg text-secondary hover:underline">Lihat semua tier</a></article>
-<article class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-space-lg"><span class="material-symbols-outlined text-secondary" style="font-size:28px">credit_score</span>
+<article class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-space-lg scroll-reveal hover-lift card-interactive"><span class="material-symbols-outlined text-secondary" style="font-size:28px">credit_score</span>
 <h3 class="font-display text-headline-sm text-primary mt-space-sm">Fokus cicilan atau pengeluaran</h3>
 <p class="text-body-md text-on-surface-variant mt-space-xs">Pilih versi Banyak Cicilan (ada rasio dan urutan pelunasan) atau Banyak Pengeluaran (anggaran dan rekap per kategori).</p>
 <a href="template.html#isi-file" class="inline-block mt-space-md font-label-lg text-label-lg text-secondary hover:underline">Lihat isi file</a></article>
-<article class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-space-lg"><span class="material-symbols-outlined text-secondary" style="font-size:28px">lock</span>
+<article class="bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-space-lg scroll-reveal hover-lift card-interactive"><span class="material-symbols-outlined text-secondary" style="font-size:28px">lock</span>
 <h3 class="font-display text-headline-sm text-primary mt-space-sm">Datamu tetap di perangkatmu</h3>
 <p class="text-body-md text-on-surface-variant mt-space-xs">Tanpa login. File diunduh dan diisi di perangkatmu, jadi datamu tidak dikirim ke situs ini.</p>
 <a href="tentang.html#privasi" class="inline-block mt-space-md font-label-lg text-label-lg text-secondary hover:underline">Baca kebijakan privasi</a></article>
 </div></section>
 
 <section class="bg-surface-container-low"><div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin py-space-2xl grid lg:grid-cols-5 gap-space-xl">
-<div class="lg:col-span-3 bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-space-lg">
+<div class="lg:col-span-3 bg-surface-container-lowest rounded-xl border border-outline-variant/40 p-space-lg scroll-reveal-scale hover-lift">
 <p class="text-label-md uppercase tracking-wide text-secondary font-bold">Simulasi cepat</p>
 <h2 class="font-display text-headline-md text-primary mt-space-xs mb-space-md">Berapa pembagian gajimu?</h2>
 <div id="mini-calc" data-calc data-mode="pengeluaran">
@@ -131,5 +132,6 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:2px solid #006c
 </div></footer>
 <nav class="md:hidden fixed bottom-0 left-0 right-0 z-50 bg-surface-container-lowest/95 backdrop-blur-md border-t border-outline-variant/60" aria-label="Menu bawah"><div class="grid grid-cols-5"><a href="index.html" aria-current="page" class="flex flex-col items-center justify-center min-h-[56px] gap-0.5 text-secondary font-bold"><span class="material-symbols-outlined" style="font-size:24px">home</span><span class="font-label-md text-[11px]">Beranda</span></a><a href="template.html" class="flex flex-col items-center justify-center min-h-[56px] gap-0.5 text-on-surface-variant"><span class="material-symbols-outlined" style="font-size:24px">description</span><span class="font-label-md text-[11px]">Template</span></a><a href="belajar.html" class="flex flex-col items-center justify-center min-h-[56px] gap-0.5 text-on-surface-variant"><span class="material-symbols-outlined" style="font-size:24px">calculate</span><span class="font-label-md text-[11px]">Belajar</span></a><a href="pasar.html" class="flex flex-col items-center justify-center min-h-[56px] gap-0.5 text-on-surface-variant"><span class="material-symbols-outlined" style="font-size:24px">show_chart</span><span class="font-label-md text-[11px]">Pasar</span></a><a href="berita.html" class="flex flex-col items-center justify-center min-h-[56px] gap-0.5 text-on-surface-variant"><span class="material-symbols-outlined" style="font-size:24px">newspaper</span><span class="font-label-md text-[11px]">Berita</span></a></div></nav>
 <script src="assets/app.js"></script>
+<script src="assets/animations.js"></script>
 </body>
 </html>
